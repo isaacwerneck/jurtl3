@@ -1,0 +1,19 @@
+---
+estado: brainstorm
+---
+
+# Próxima rodada sobre biomas e hub
+
+Registro das perguntas levantadas após a [rodada original](perguntas-da-proposta.md). A sequência de trabalho está reunida na [pauta de decisões em aberto](decisoes-em-aberto.md).
+
+| Tema | Pergunta | Decisão que sai da resposta |
+| --- | --- | --- |
+| Iniciante e custo | Como manter pelo menos um portal público elegível para iniciantes quando a média do servidor é alta? Quantas saídas comuns devem pagar um item para abrir outro portal? | Definir a oferta para iniciantes e uma meta de acessibilidade para o preço. |
+| Sorteio e raridade | O que torna um bioma raro interessante e quando o destino é revelado? O nível basta para liberar outro mundo e incluir seus biomas no sorteio? | Definir o valor da raridade, o momento da revelação e a lista de biomas elegíveis. |
+| Entrada em grupo | Como amigos de níveis muito diferentes escolhem um bioma em que ambos atendam ao teto de entrada? | Definir o fluxo para entrar com amigos e como os níveis afetam a experiência do grupo. |
+| Portais públicos | Quais jogadores entram na média da rotação horária? Se um portal fechar cedo, como garantir a oferta até a próxima rotação? | Definir as faixas oferecidas e a reposição entre rodadas. |
+| Meta e recompensa | Que ações contam para chamar o chefe, inclusive dentro de masmorras? Como ajustar o mínimo de dano pela vida máxima do inimigo, o número de atacantes e seus níveis? | Definir a contribuição coletiva e calibrar o limiar de dano para XP e saque individual. |
+| Caminho pelo hub | Quais áreas devem ficar perto da chegada e da saída para biomas? O que o jogador precisa achar rapidamente quando voltar com loot? | Fazer um esboço do hub com o trajeto de partida e retorno. |
+| Vida social no hub | Qual interação você quer que aconteça naturalmente entre expedições? Trocar itens, encontrar amigos e abrir a casa podem ter lugares diferentes. | Escolher o primeiro fluxo social a detalhar e onde ele acontece. |
+
+[Expedições procedurais e portais](../fases/expedicoes-em-biomas.md) · [Hub e vida social](../mundo/hub-e-vida-social.md)
