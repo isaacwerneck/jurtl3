@@ -42,6 +42,22 @@ O orçamento compara o dano dos básicos, dos pesados e da habilidade na **mesma
 
 A diferença desse cenário é de cerca de **0,7% por alvo**. O Mago concentra dano numa explosão. O Cavaleiro precisa manter o alvo na área para acertar os quatro pulsos. A comparação usa uma janela curta. As próximas rotações devem aplicar também as condições de DPS sustentado da [regra de DPS entre classes](../mecanicas/dano-e-defesas.md#regra-de-dps-entre-classes).
 
+## Cenários para rever os números da árvore
+
+Medir builds de mesmo nível, arma equivalente e mesmo total de pontos ofensivos. Usar os perfis do [Mago](../personagens/mago/ficha.md#perfis-de-build-para-comparar) e do [Cavaleiro](../personagens/cavaleiro/ficha.md#perfis-de-build-para-comparar). A comparação de 8 s já registrada acima continua como referência, com suas condições originais.
+
+| Cenário proposto | Registro |
+| --- | --- |
+| Níveis 3, 15, 25, 35 e 50, janela curta de 8 s | DPS por alvo e mana restante, com um alvo regular, acertos garantidos e regeneração pausada. |
+| Mesmos estágios, janela de 60 s | DPS sustentado, mana gasta e regenerada, tempo sem mana e tempo em alcance. Repetir com janelas em que o alvo sai do alcance. |
+| Alvo único e três alvos, com e sem agrupamento | DPS por alvo, dano total, número de alvos acertados e valor da melhoria de área em relação à de foco. |
+| Alternativa defensiva ou de controle | Dano efetivamente evitado, duração útil do controle, tempo em que aliados puderam atacar e custo em mana. |
+| Ao criar fichas de inimigos | Golpes e tempo para derrotar um alvo equivalente, golpes para o personagem cair e variação por nível e raridade. |
+
+Um primeiro cálculo de 8 s usa as armas do nível 1 só como escala e aplica +3% da raiz de cada classe. Com 10 básicos, 2 pesados e uma ativa em ambos os lados, o Orbe resulta em **22,12 DPS** com 36 mana gasta. Guarda e Réplica resulta em **21,65 DPS** com 28 mana gasta se a guarda receber um golpe e a réplica acertar. Sem acionar a réplica, o Cavaleiro fica em **20,88 DPS**. É um teste de uma rotação fixa, sem críticos nem mitigação, e usa os tempos propostos das ativas. A duração real do combate, os erros de mira, os golpes bloqueados e o dano evitado precisam entrar em testes jogáveis.
+
+Como ponto de partida para revisão, investigar uma diferença maior que **5%** de DPS por alvo entre builds de investimento ofensivo equivalente no mesmo cenário. Evidência de jogo ainda será necessária para aprovar a margem e os efeitos. A skill [RPG Progression and Combat](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/genres/rpg/SKILL.md) orienta a registrar resultados por nível e validar a retirada de modificadores. As curvas e os alvos de duração continuam definidos pelo Jurtl3.
+
 ## Âncora do catálogo
 
 O básico de uma arma Ruim no nível 1 fica perto de **20 DPS por alvo**. As curvas de equipamentos por raridade e de inimigos por nível partem dessa referência depois de definir [tipos de dano e defesas](../mecanicas/dano-e-defesas.md). O Cavaleiro calcula seus ataques pelo acerto da onda da espada.

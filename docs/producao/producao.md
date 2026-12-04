@@ -5,6 +5,9 @@
 - [Roadmap de design](roadmap.md) acompanha os percentuais por pilar e os marcos da documentação.
 - [Pauta de decisões em aberto](decisoes-em-aberto.md) reúne as próximas decisões e os sistemas que dependem delas.
 - [Balanceamento inicial](balanceamento-inicial.md) compara os atributos, as armas e as rotações de Mago e Cavaleiro.
+- [Plano do relatório visual de árvores](plano-relatorio-visual.md) especifica o visualizador e simulador local de Mago e Cavaleiro.
+- [Plano da Central de decisões](plano-central-de-decisoes.md) descreve o fluxo de resposta por texto ou voz e a gravação no Markdown.
+- [Requisitos da Central de decisões](requisitos-central-de-decisoes.md) detalham a navegação, a persistência e o ditado local.
 
 ## Rodadas de decisões
 

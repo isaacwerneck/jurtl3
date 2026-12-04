@@ -15,3 +15,10 @@ O começo oferece tempo para pensar na criação e liberdade para chegar rápido
 No primeiro retorno com um item repetido, o jogador pode inspecionar valor e raridade e decidir se vende ou negocia. Pelo caminho, vê pessoas conversando, oferecendo itens, comprando no comércio e abrindo portas para festas em casa. O formato do catálogo segue em aberto. [Primeiro item repetido](../itens/economia-e-itens.md#primeiro-item-repetido)
 
 [Voltar à produção](producao.md)
+
+## Respostas da Central
+
+<!-- central:tutorial-prioridade -->
+### O que o jogador precisa aprender por conta própria nos primeiros dez minutos, e em que momento oferecemos ajuda?
+> Não oferecemos ajuda, é se vira nos 30. No máximo podemos ter umas setas apontando na primeira vez. Ele vai abrir o jogo, vai criar o personagem, vai escolher a classe. vai entrar no mundo já vai ter uma seta apontando pra... o mapa que ele tem que entrar, né, o bioma, aí ele vai entrar Aí é isso, não precisa ter mais nada, ele vai ser jogado no mapa, automaticamente o cérebro dele já vai relacionar. Tenho que matar bichos. e coletar itens para ficar mais forte.
+<!-- /central:tutorial-prioridade -->

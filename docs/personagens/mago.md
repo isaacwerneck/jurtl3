@@ -1,47 +1,12 @@
----
-estado: rascunho
----
-
 # Mago
 
-Classe-base de magia à distância. A varinha simples de raridade **Ruim** é o item inicial e o item primário que volta no renascimento, com um pequeno ajuste de dano pelo nível restante. O jogador pode encontrar outras varinhas, cajados, livros e opções de magia com as mãos. Os itens posteriores podem variar dano e oferecer elementos, efeitos especiais ou encantamentos.
+Classe-base do Jurtl3. As habilidades do primeiro recorte estão aprovadas como base. Os números novos seguem como propostas para balanceamento.
 
-## Varinha simples
+| Documento | Conteúdo |
+| --- | --- |
+| [Ficha técnica](mago/ficha.md) | Atributos, arma inicial, renascimento, ataques e parâmetros de combate. |
+| [Árvore de habilidades](mago/arvore.md) | Raízes, caminhos, ligações, níveis e custo das ativas. |
+| [Catálogo de nós](mago/nos.md) | Os 45 passivos com custo, pré-requisito e benefício. |
+| [Habilidades e melhorias](mago/habilidades.md) | As seis ativas, suas alternativas e os ramais de especialização propostos. |
 
-- **Básico escolhido.** Dispara um projétil com dano mágico básico.
-- **Pesado escolhido.** Um disparo carregado com preparação visível, mais dano por tiro e custo de mana. Varinhas posteriores podem mudar o pesado ou acrescentar propriedades especiais.
-- **Base de balanceamento.** A ficha usa 80 de vida, 60 de mana e 7 de Inteligência. Com ela, a varinha causa 9,68 no básico e 25,41 no pesado antes de críticos e mitigação. Os valores e tempos estão no [balanceamento inicial](../producao/balanceamento-inicial.md).
-
-## Habilidades da árvore
-
-Os coeficientes ofensivos usam o dano regular de um projétil básico da arma compatível. O resultado acompanha nível, arma, Inteligência e proficiência. As escolhas abaixo criam builds da classe-base. As subclasses terão ramificações e habilidades próprias depois. [Escala de dano](../mecanicas/dano-e-defesas.md#escala-percentual)
-
-| Habilidade | Papel e efeito | Melhoria A | Melhoria B |
-| --- | --- | --- | --- |
-| Orbe Arcano | Dispara uma esfera que explode no impacto e causa **250% do básico** em dano mágico a cada alvo na área. | **Expansão.** Aumenta o raio em 30%. | **Eco Arcano.** Gera uma segunda explosão após uma pausa, com **80% do básico** em dano mágico para quem estiver na área. |
-| Barreira Arcana | Cria uma proteção pessoal que absorve até **20% da vida máxima** durante 3 s. | **Barreira Densa.** Absorve até 30% da vida máxima. | **Barreira Ágil.** Reduz a recarga da habilidade em 25%. |
-| Selo de Contenção | Cria por 3 s uma área que reduz em 25% o movimento de inimigos dentro dela. | **Selo Amplo.** Aumenta o raio em 30%. | **Selo Firme.** A redução de movimento sobe para 40%. |
-| Marca Arcana | Os projéteis básicos do próprio Mago ganham **+25% de dano** contra o alvo marcado por 4 s. | **Marca Duradoura.** A duração sobe para 6 s. | **Marca Precisa.** O bônus dos primeiros dois projéteis sobe para **+45%** durante a marca. |
-
-O Mago começa com o básico e o pesado da arma. **Orbe Arcano** é a primeira habilidade-base a desbloquear, com a meta perto do nível 2 e custo indicativo de 2 pontos. O voo e a explosão devem ter animações legíveis e marcantes. A explosão dá dano em área e tem um custo relevante em mana. Uma primeira melhoria pode custar mais 2 pontos. As próximas habilidades aparecem como metas perto dos níveis 15, 25 e 35. A ordem das três restantes e os pré-requisitos específicos ainda serão desenhados. [Regras de evolução](sistema-de-classes.md)
-
-Os caminhos do Mago podem incluir nós pequenos de mana, dano mágico, absorção de dano mágico, fogo, gelo e ganhos menores de vida. A classe usa mana e tem uma reserva maior que a do Cavaleiro.
-
-## Opções de movimentação
-
-- **Teleporte.** Reposicionar o próprio Mago.
-- **Magia de velocidade.** Aumentar a velocidade do Mago ou de um aliado conforme a mira ao conjurar.
-
-Essas são duas opções para a escolha de movimentação do Mago. Alcance, duração, custo e a regra de alvo ficam para detalhar na ficha de habilidade.
-
-## Builds dentro da classe-base
-
-- **Pressão ofensiva.** Eco Arcano aumenta o dano potencial da área. Marca Precisa recompensa acertar a sequência de básicos no alvo importante.
-- **Controle de grupos.** Selo Firme segura inimigos na área da explosão. Expansão do Orbe ajuda a pegar um grupo mais espalhado.
-- **Defesa e controle.** Barreira Densa dá margem para sobreviver à pressão. Selo Amplo cobre mais espaço para recuar ou reposicionar.
-
-O [orçamento de DPS](../producao/balanceamento-inicial.md#dps-total-por-rotação) usa o Orbe base com um custo proposto de 12 mana, recarga de 8 s e uma ocupação de 0,75 s. As demais habilidades e as melhorias entram nas comparações quando seus custos e tempos estiverem definidos.
-
-Ficam para calibrar o custo de mana, a recarga, a disponibilidade de habilidades e a força das melhorias. Mudanças de build seguem a [regra de reset](sistema-de-classes.md#reset-e-perda-de-nível).
-
-[Sistema de classes](sistema-de-classes.md) · [Rodada 2](../producao/rodada-2-combate-e-classes.md)
+[Personagens](personagens.md) · [Sistema de classes](sistema-de-classes.md)

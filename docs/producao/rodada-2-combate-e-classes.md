@@ -9,7 +9,7 @@ A primeira rodada fechou o percurso entre hub, bioma, recompensa e retorno. Nest
 ## Respostas registradas
 
 - Atributos e árvore têm saldos separados. São três pontos de atributo e um de árvore por nível. As escolhas ficam fixas até usar o item de reset daquele saldo.
-- A árvore tem nós passivos, quatro habilidades e caminhos de melhoria. Os níveis 2, 15, 25 e 35 orientam a liberação das habilidades. O nível 40 fecha o recorte inicial da árvore.
+- A primeira versão da árvore vai até o nível 50 e o teto planejado do personagem é 100. O [padrão compartilhado](../personagens/sistema-de-classes.md#pontos-e-caminhos-da-árvore) propõe posições, custos e requisitos iguais para as classes.
 - Força, Inteligência, Agilidade, Vitalidade e Destreza são os atributos iniciais. Mago e Cavaleiro têm valores base próprios. A Vitalidade aumenta a vida máxima e a Destreza aumenta chance e dano crítico.
 - O Mago segue com as quatro habilidades da ficha e pesado carregado na varinha. Mago e Cavaleiro usam mana, com uma reserva maior para o Mago.
 - A esquiva comum é pelo posicionamento. Cada classe escolhe uma habilidade de movimentação entre duas ou três opções. [Sistema de classes](../personagens/sistema-de-classes.md) · [Ficha do Mago](../personagens/mago.md)
@@ -20,10 +20,21 @@ A primeira rodada fechou o percurso entre hub, bioma, recompensa e retorno. Nest
 
 ## Para quando retomarmos
 
-A etapa atual é a [ficha do Cavaleiro](perguntas-cavaleiro.md), usando a [base de balanceamento das duas classes](balanceamento-inicial.md). Depois voltam as escolhas pendentes na árvore e nos recursos do Mago.
+- A árvore ramificada e as seleções de habilidades abaixo estão aprovadas como base do primeiro recorte. O [Mago](../personagens/mago.md) e o [Cavaleiro](../personagens/cavaleiro.md) têm ficha técnica, árvore, catálogo passivo e habilidades em notas próprias.
+- A próxima revisão compara os benefícios propostos, as melhorias e as especializações com investimento ofensivo equivalente. Medir a rotação, a mana gasta e a frequência com que a habilidade aplica seu efeito completo. [Cenários de balanceamento](balanceamento-inicial.md#cenários-para-rever-os-números-da-árvore)
 
-1. Desenhar o caminho até o Orbe e sua primeira melhoria. Definir o saldo inicial de árvore, os nós obrigatórios, a ordem das outras três habilidades e os custos.
-2. Fechar quantas habilidades adquiridas ficam equipadas e onde entra a escolha de movimentação. Calibrar custo de mana, recargas e efeito por ponto.
-3. Aprovar as quatro habilidades e a movimentação do Cavaleiro e fechar os nós iniciais das duas árvores. [Cavaleiro](../personagens/cavaleiro.md) · [Controles](../mecanicas/controles-e-combate.md)
+## Primeira revisão das habilidades
+
+A seleção e a ordem abaixo formam a base atual. Cada linha indica o ponto a revisar nos efeitos ou parâmetros da habilidade.
+
+| Posição | [Mago](../personagens/mago.md) | [Cavaleiro](../personagens/cavaleiro.md) |
+| --- | --- | --- |
+| Nível 3 | **Orbe Arcano.** Ensina a atingir grupos cedo. Comparar a área maior de Expansão com a chance de acertar a segunda explosão de Eco Arcano. | **Guarda e Réplica.** Ensina a ler o golpe e responder com a onda básica. Verificar se Guarda Firme e Réplica Forte têm usos claros sem incentivar o jogador a tomar dano evitável. |
+| Nível 15 | **Barreira Arcana.** Abre uma opção defensiva cedo. Comparar absorção por uso com a frequência de uso da recarga menor. | **Estocada Perfurante.** Abre uma opção de dano em linha. Comparar Ponta Focada contra um alvo com Linha Longa contra grupos alinhados. |
+| Nível 25 | **Selo de Contenção.** Dá controle de espaço. Diferenciar a área maior do Selo Amplo da desaceleração mais forte do Selo Firme. | **Desafio.** Abre uma opção de proteção em grupo. Verificar quais ações de chefes podem mudar de alvo e se Duelo e Chamado da Guarda atendem bem ao jogo solo e em grupo. |
+| Nível 35 | **Marca Arcana.** Recompensa acertar projéteis básicos sucessivos no alvo marcado. Comparar a janela longa com o bônus concentrado nos dois primeiros básicos. | **Giro de Ondas.** Dá dano em volta do Cavaleiro enquanto ocupa sua janela de ataque. Comparar Giro Amplo com Giro Cerrado em alvos que entram e saem da área. |
+| Nível 5 · movimento | **Teleporte** ou **Magia de velocidade**. Para o Teleporte, testar alcance maior ou recarga menor. Para a Magia de velocidade, testar duração maior ou bônus de velocidade mais forte. Verificar o uso em aliados. | **Arrancada Curta** ou **Passo Lateral**. Para a Arrancada, testar alcance maior ou recarga menor. Para o Passo, testar deslocamento lateral maior ou recarga menor. Avaliar Avanço em Guarda como alternativa na escolha do segundo movimento. |
+
+As melhorias de movimentação da tabela são ideias para revisão. Os valores, as recargas e os custos de mana continuam em aberto. A análise de dano deve incluir a primeira habilidade de cada classe quando ficar disponível. A rotação que usa Giro de Ondas pertence a um estágio posterior nessa ordem.
 
 [Roadmap de design](roadmap.md) · [Voltar à produção](producao.md)

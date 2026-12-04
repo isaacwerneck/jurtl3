@@ -8,9 +8,8 @@ O [roadmap](roadmap.md) acompanha o design por pilar. O [percurso de jogo](percu
 
 ## Etapa atual
 
-- **Cavaleiro.** Confirmar o primeiro desbloqueio, as melhorias alternativas e as opções de movimentação. [Perguntas do Cavaleiro](perguntas-cavaleiro.md)
-- **Mago.** Confirmar a ordem após o Orbe Arcano e fechar custos, recargas e regras de movimentação. [Ficha do Mago](../personagens/mago.md)
-- **Árvore compartilhada.** Fechar a quantidade de nós por trecho, os custos, os pré-requisitos e como aplicar a perda de níveis aos desbloqueios. [Sistema de classes](../personagens/sistema-de-classes.md)
+- **Mago e Cavaleiro.** Seleções de habilidades aprovadas como base. Revisar valores dos passivos, parâmetros das ativas e os ramais de especialização propostos. [Mago](../personagens/mago.md) · [Cavaleiro](../personagens/cavaleiro.md)
+- **Árvore compartilhada.** Aprovar o desenho até o nível 50, testar a perda de níveis e calibrar os efeitos dos nós por classe. [Sistema de classes](../personagens/sistema-de-classes.md#pontos-e-caminhos-da-árvore)
 - **Balanceamento.** Usar a meta comum de DPS por alvo. Definir duração das janelas de referência, margem de equivalência, curvas por nível e efeito da defesa contra crítico. [Dano, defesas e DPS](../mecanicas/dano-e-defesas.md)
 
 ## Pendências que afetam vários sistemas
@@ -26,7 +25,7 @@ O [roadmap](roadmap.md) acompanha o design por pilar. O [percurso de jogo](percu
 
 ## Depois das classes
 
-1. **Dano e catálogo.** Definir as curvas de equipamentos e inimigos. Especificar armas, armaduras, acessórios, encantamentos, consumíveis, cosméticos, montarias e suas fontes. [Itens](../itens/itens.md) · [Armas](../armas/armas-e-equipamentos.md)
+1. **Catálogo de itens e drops.** Primeiro especificar itens e raridades, começando pela arma primária que define básico e pesado, armaduras, anéis e acessórios. Depois criar as fichas de inimigos e encontros. Por último ligar o catálogo a fontes, regiões e tabelas de drop. [Itens](../itens/itens.md) · [Armas](../armas/armas-e-equipamentos.md) · [Inimigos](../inimigos/inimigos.md)
 2. **Biomas e encontros.** Fechar a rotação pública, o sorteio dos portais de jogador, a progressão entre mundos e os encontros temáticos. [Perguntas sobre biomas e hub](perguntas-sobre-biomas-e-hub.md)
 3. **Hub e economia.** Definir a organização das áreas, as ofertas entre jogadores, as casas, os preços e o estoque da loja. [Hub](../mundo/hub-e-vida-social.md) · [Casa](../mundo/casa-do-jogador.md) · [Economia](../itens/economia-e-itens.md)
 4. **Mundo e apresentação.** Fechar premissa, personagens, escala dos sprites, paleta, câmera e direção sonora. [História](../historia/historia.md) · [Arte](../arte/referencias-visuais.md) · [Áudio](../audio/audio.md)

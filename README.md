@@ -10,6 +10,25 @@ Você mira e ataca à distância enquanto se move para desviar dos projéteis. D
 - **Risco nas expedições.** Portais levam a biomas temporários com encontros e masmorras. Na regra base, morrer derruba os itens carregados e custa 20% do XP total. [Expedições](docs/fases/expedicoes-em-biomas.md) · [Morte e retorno](docs/mecanicas/morte-e-retorno.md)
 - **Dano total equivalente entre classes.** Builds ofensivas comparáveis têm a mesma meta de DPS por alvo ao longo de uma rotação. Cada classe pode distribuir esse dano de um jeito entre arma, habilidades e outros efeitos. [Regra de DPS](docs/mecanicas/dano-e-defesas.md#regra-de-dps-entre-classes)
 
+## Relatório visual de árvores
+
+Abra [relatorio-visual/index.html](relatorio-visual/index.html) direto no navegador. O visualizador funciona offline e abre no Mago. Alterne para o Cavaleiro, ajuste o nível de 1 a 50 e arraste o fundo ou use a roda para explorar. Comece em um dos dois talentos da base e suba pelos caminhos que ele libera. Clique com o botão esquerdo para comprar um nó e com o direito para devolver os pontos. Pelo teclado ou toque, inspecione o nó e use **Comprar** ou **Remover** no painel.
+
+As builds ficam na sessão aberta. O painel indica os valores em revisão e os efeitos a definir. As regras, os requisitos e os casos de aceite estão no [plano do visualizador](docs/producao/plano-relatorio-visual.md).
+
+## Central de decisões
+
+A [Central](http://127.0.0.1:8177/decisoes/) reúne as pendências do roadmap e grava respostas na nota Markdown responsável. No Windows x64 com Node.js 24, execute a partir da raiz do projeto.
+
+```powershell
+node relatorio-visual/decisoes/preparar-voz.mjs small
+node relatorio-visual/decisoes/servidor.mjs
+```
+
+A preparação do Whisper precisa de internet para baixar o binário e o modelo. Depois, o ditado funciona por um serviço na própria máquina. Para testar com o modelo mais leve, prepare `base`, defina `$env:JURTL3_VOZ_PERFIL = "base"` no terminal e reinicie o servidor. O editor de texto funciona mesmo sem preparar o modelo. O diagnóstico do equipamento está em `node relatorio-visual/decisoes/diagnostico.mjs`.
+
+[Plano](docs/producao/plano-central-de-decisoes.md) · [Requisitos e testes](docs/producao/requisitos-central-de-decisoes.md)
+
 ## Documentação
 
 O projeto está na fase de design. A documentação reúne as regras já definidas, as propostas em discussão e o que falta fechar antes do planejamento técnico.

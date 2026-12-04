@@ -36,7 +36,7 @@ Encantamentos, acessórios como colares e anéis e possíveis perks entram na di
 ## Detalhes para definir
 
 - Por quanto tempo o saque fica disponível no local da morte.
-- Quais habilidades dependem do nível atual.
+- Validar as regras propostas de perda de nível para habilidades, melhorias e nós dependentes. [Sistema de classes](../personagens/sistema-de-classes.md#reset-e-perda-de-nível)
 - Como escolher os itens perdidos na perda parcial, como as proteções se combinam e se alguma delas é consumida ao ativar.
 - O que acontece com a moeda carregada na morte.
 

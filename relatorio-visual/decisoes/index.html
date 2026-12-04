@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Responda às pendências do Jurtl3 e salve as respostas nas notas do projeto.">
+  <title>Central de decisões · Jurtl3</title>
+  <link rel="stylesheet" href="central.css">
+  <script type="module" src="central.js"></script>
+</head>
+<body>
+  <header class="topo">
+    <a href="../relatorio-visual/index.html" class="marca" aria-label="Voltar à árvore do Jurtl3"><span aria-hidden="true">✧</span> Jurtl3</a>
+    <nav aria-label="Relatório visual"><a href="../relatorio-visual/index.html">Árvore</a><a href="./" aria-current="page">Decisões</a></nav>
+    <span id="progresso" class="progresso"></span>
+  </header>
+  <main class="espaco">
+    <aside class="indice" aria-label="Áreas do roadmap">
+      <h1>Decisões</h1>
+      <label for="busca">Buscar perguntas</label>
+      <input id="busca" type="search" placeholder="Ex. Mago ou portais">
+      <div class="filtros" role="group" aria-label="Filtrar perguntas">
+        <button type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+        <button type="button" data-filtro="pendentes" aria-pressed="false">Pendentes</button>
+        <button type="button" data-filtro="respondidas" aria-pressed="false">Respondidas</button>
+      </div>
+      <div id="indice"></div>
+    </aside>
+    <section class="trabalho" aria-labelledby="pergunta-titulo">
+      <p id="erro" role="alert" class="erro" hidden></p>
+      <noscript>Ative o JavaScript para consultar as decisões.</noscript>
+      <div id="vazio" class="vazio">Abrindo o catálogo do projeto… <a href="http://127.0.0.1:8177/decisoes/">Abrir pelo servidor local</a></div>
+      <article id="pergunta" hidden>
+        <p id="trilha" class="trilha"></p>
+        <h2 id="pergunta-titulo"></h2>
+        <a id="fonte" class="fonte" target="_blank" rel="noopener">Abrir nota de origem <span aria-hidden="true">↗</span></a>
+        <div class="editor">
+          <div class="editor-topo">
+            <label for="resposta">Sua resposta</label>
+            <button id="microfone" type="button" class="mic" aria-pressed="false" disabled>Ditado local</button>
+          </div>
+          <textarea id="resposta" spellcheck="true" maxlength="20000" placeholder="Escreva sua resposta ou acione o ditado local." aria-describedby="estado-voz estado-salvo"></textarea>
+          <div class="editor-base"><span id="estado-salvo" role="status" aria-live="polite"></span><button id="tentar" type="button" hidden>Tentar salvar</button></div>
+          <p id="estado-voz" class="estado-voz" role="status" aria-live="polite"></p>
+        </div>
+        <section id="conflito" class="conflito" hidden aria-labelledby="conflito-titulo">
+          <h3 id="conflito-titulo">A nota foi alterada</h3>
+          <p>Seu rascunho continua no editor. Compare com a versão salva.</p>
+          <pre id="texto-conflito"></pre>
+          <button id="usar-salva" type="button">Usar versão salva</button>
+          <button id="usar-rascunho" type="button">Salvar meu rascunho</button>
+        </section>
+        <div class="navegacao"><button id="proxima" type="button">Próxima pendente <span aria-hidden="true">→</span></button></div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

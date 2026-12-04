@@ -1,0 +1,373 @@
+[
+  {
+    "id": "tutorial-prioridade",
+    "area": "Primeira sessão",
+    "topico": "Criação e chegada",
+    "fonte": "docs/producao/primeiros-dez-minutos.md",
+    "pergunta": "O que o jogador precisa aprender por conta própria nos primeiros dez minutos, e em que momento oferecemos ajuda?"
+  },
+  {
+    "id": "conteudo-primeira-saida",
+    "area": "Primeira sessão",
+    "topico": "Criação e chegada",
+    "fonte": "docs/producao/primeiros-dez-minutos.md",
+    "pergunta": "Quais inimigos, decisões e sinais de retorno entram na primeira expedição jogável?"
+  },
+  {
+    "id": "catalogo-primeiro-retorno",
+    "area": "Primeira sessão",
+    "topico": "Criação e chegada",
+    "fonte": "docs/producao/primeiros-dez-minutos.md",
+    "pergunta": "Como apresentar o catálogo, a raridade e o valor oficial do primeiro item repetido?"
+  },
+  {
+    "id": "portal-iniciante",
+    "area": "Primeira sessão",
+    "topico": "Acesso inicial",
+    "fonte": "docs/fases/expedicoes-em-biomas.md",
+    "pergunta": "Como manter pelo menos um portal público elegível para iniciantes quando a média do servidor é alta?"
+  },
+  {
+    "id": "limite-especializacao",
+    "area": "Builds e combate",
+    "topico": "Árvore compartilhada",
+    "fonte": "docs/personagens/sistema-de-classes.md",
+    "pergunta": "Aprovamos usar até 12 dos 50 pontos nos ramais de especialização ou ajustamos esse limite e os custos?"
+  },
+  {
+    "id": "combos-posicoes",
+    "area": "Builds e combate",
+    "topico": "Árvore compartilhada",
+    "fonte": "docs/personagens/sistema-de-classes.md",
+    "pergunta": "Onde entram os combos na árvore e quais são seus custos e pré-requisitos?"
+  },
+  {
+    "id": "tecla-movimento",
+    "area": "Builds e combate",
+    "topico": "Árvore compartilhada",
+    "fonte": "docs/personagens/sistema-de-classes.md",
+    "pergunta": "Qual tecla aciona o espaço dedicado à habilidade de movimento?"
+  },
+  {
+    "id": "mago-tempos",
+    "area": "Builds e combate",
+    "topico": "Mago",
+    "fonte": "docs/personagens/mago/habilidades.md",
+    "pergunta": "Quais parâmetros iniciais de mana, preparo, recarga e alcance do Mago precisam mudar?"
+  },
+  {
+    "id": "mago-melhorias",
+    "area": "Builds e combate",
+    "topico": "Mago",
+    "fonte": "docs/personagens/mago/habilidades.md",
+    "pergunta": "Quais melhorias e especializações do Mago dão escolhas úteis entre dano, proteção e controle?"
+  },
+  {
+    "id": "mago-passivos",
+    "area": "Builds e combate",
+    "topico": "Mago",
+    "fonte": "docs/personagens/mago/nos.md",
+    "pergunta": "Quais passivos e porcentagens do Mago precisam de ajuste para separar builds de mana, proteção e dano?"
+  },
+  {
+    "id": "cavaleiro-tempos",
+    "area": "Builds e combate",
+    "topico": "Cavaleiro",
+    "fonte": "docs/personagens/cavaleiro/habilidades.md",
+    "pergunta": "Quais parâmetros iniciais de mana, preparo, recarga e alcance do Cavaleiro precisam mudar?"
+  },
+  {
+    "id": "cavaleiro-melhorias",
+    "area": "Builds e combate",
+    "topico": "Cavaleiro",
+    "fonte": "docs/personagens/cavaleiro/habilidades.md",
+    "pergunta": "Quais melhorias e especializações do Cavaleiro dão escolhas úteis entre duelo, mobilidade e proteção?"
+  },
+  {
+    "id": "cavaleiro-passivos",
+    "area": "Builds e combate",
+    "topico": "Cavaleiro",
+    "fonte": "docs/personagens/cavaleiro/nos.md",
+    "pergunta": "Como ajustar os benefícios de espada de uma mão, espada de duas mãos e escudo?"
+  },
+  {
+    "id": "defesa-critico",
+    "area": "Builds e combate",
+    "topico": "Dano e balanceamento",
+    "fonte": "docs/mecanicas/dano-e-defesas.md",
+    "pergunta": "A proteção contra crítico diminui a chance de sofrer crítico, o dano extra recebido ou ambos?"
+  },
+  {
+    "id": "escala-dano",
+    "area": "Builds e combate",
+    "topico": "Dano e balanceamento",
+    "fonte": "docs/mecanicas/dano-e-defesas.md",
+    "pergunta": "Quais curvas de nível, raridade e proficiência devem multiplicar a referência de dano?"
+  },
+  {
+    "id": "dps-margem-janelas",
+    "area": "Builds e combate",
+    "topico": "Dano e balanceamento",
+    "fonte": "docs/mecanicas/dano-e-defesas.md",
+    "pergunta": "Quais janelas de DPS e margem de equivalência usaremos para comparar builds de investimento equivalente?"
+  },
+  {
+    "id": "mundos-requisitos",
+    "area": "Mapa e cooperação",
+    "topico": "Mundos e acesso",
+    "fonte": "docs/fases/acesso-a-mundos-e-masmorras.md",
+    "pergunta": "Além do nível, o que libera um mundo e inclui seus biomas no sorteio?"
+  },
+  {
+    "id": "mundos-perda-nivel",
+    "area": "Mapa e cooperação",
+    "topico": "Mundos e acesso",
+    "fonte": "docs/fases/acesso-a-mundos-e-masmorras.md",
+    "pergunta": "O que acontece com o acesso a um mundo se o personagem perder o nível exigido?"
+  },
+  {
+    "id": "mapa-limiares",
+    "area": "Mapa e cooperação",
+    "topico": "Mundos e acesso",
+    "fonte": "docs/fases/progressao-do-mapa.md",
+    "pergunta": "Quais são os níveis de passagem entre mundos e como mostrar o próximo destino?"
+  },
+  {
+    "id": "portal-media",
+    "area": "Mapa e cooperação",
+    "topico": "Biomas e portais",
+    "fonte": "docs/fases/expedicoes-em-biomas.md",
+    "pergunta": "Quais jogadores entram na média da rotação horária de portais públicos?"
+  },
+  {
+    "id": "portal-reposicao",
+    "area": "Mapa e cooperação",
+    "topico": "Biomas e portais",
+    "fonte": "docs/fases/expedicoes-em-biomas.md",
+    "pergunta": "Se um portal fechar cedo, em quais condições ele deve ser reposto?"
+  },
+  {
+    "id": "bioma-raridade",
+    "area": "Mapa e cooperação",
+    "topico": "Biomas e portais",
+    "fonte": "docs/fases/expedicoes-em-biomas.md",
+    "pergunta": "O que torna um bioma raro interessante, com que frequência aparece e quando o destino é revelado?"
+  },
+  {
+    "id": "bioma-meta-chefe",
+    "area": "Mapa e cooperação",
+    "topico": "Biomas e portais",
+    "fonte": "docs/fases/expedicoes-em-biomas.md",
+    "pergunta": "Que ações contam para chamar o chefe final, incluindo o combate dentro de masmorras?"
+  },
+  {
+    "id": "grupo-saida",
+    "area": "Mapa e cooperação",
+    "topico": "Masmorras e grupos",
+    "fonte": "docs/fases/encontros-e-masmorras.md",
+    "pergunta": "Qual evento inicia os 60 segundos para saída em grupo quando os jogadores pegam saque em momentos diferentes?"
+  },
+  {
+    "id": "encontro-geracao",
+    "area": "Mapa e cooperação",
+    "topico": "Masmorras e grupos",
+    "fonte": "docs/fases/encontros-e-masmorras.md",
+    "pergunta": "Como o jogo gera conjuntos temáticos e decide a frequência de acesso à masmorra?"
+  },
+  {
+    "id": "grupo-niveis",
+    "area": "Mapa e cooperação",
+    "topico": "Masmorras e grupos",
+    "fonte": "docs/producao/perguntas-sobre-biomas-e-hub.md",
+    "pergunta": "Como amigos de níveis muito diferentes escolhem um bioma em que ambos atendam ao teto de entrada?"
+  },
+  {
+    "id": "morte-moeda",
+    "area": "Morte e persistência",
+    "topico": "Perdas e saque",
+    "fonte": "docs/mecanicas/morte-e-retorno.md",
+    "pergunta": "O que acontece com a moeda carregada quando o personagem morre?"
+  },
+  {
+    "id": "morte-duracao-saque",
+    "area": "Morte e persistência",
+    "topico": "Perdas e saque",
+    "fonte": "docs/mecanicas/morte-e-retorno.md",
+    "pergunta": "Quanto tempo o saque público permanece no local da morte?"
+  },
+  {
+    "id": "morte-perda-parcial",
+    "area": "Morte e persistência",
+    "topico": "Perdas e saque",
+    "fonte": "docs/mecanicas/morte-e-retorno.md",
+    "pergunta": "Como selecionar itens perdidos e combinar as proteções de perda parcial, XP e inventário?"
+  },
+  {
+    "id": "renascimento-escala",
+    "area": "Morte e persistência",
+    "topico": "Renascimento",
+    "fonte": "docs/mecanicas/morte-e-retorno.md",
+    "pergunta": "Como o item básico de renascimento escala com o nível restante?"
+  },
+  {
+    "id": "renascimento-protecoes",
+    "area": "Morte e persistência",
+    "topico": "Renascimento",
+    "fonte": "docs/mecanicas/morte-e-retorno.md",
+    "pergunta": "Quais categorias de equipamento ou consumíveis oferecem proteções de morte e quando são consumidos?"
+  },
+  {
+    "id": "catalogo-armas",
+    "area": "Itens e recompensas",
+    "topico": "Catálogo e equipamento",
+    "fonte": "docs/armas/armas-e-equipamentos.md",
+    "pergunta": "Quais armas primárias entram no primeiro catálogo e como seus básicos e pesados variam?"
+  },
+  {
+    "id": "catalogo-equipamentos",
+    "area": "Itens e recompensas",
+    "topico": "Catálogo e equipamento",
+    "fonte": "docs/itens/itens.md",
+    "pergunta": "Quais armaduras, anéis e acessórios entram no primeiro catálogo, com quais efeitos e slots?"
+  },
+  {
+    "id": "raridade-escala",
+    "area": "Itens e recompensas",
+    "topico": "Raridade e drops",
+    "fonte": "docs/itens/raridades-e-compatibilidade.md",
+    "pergunta": "Que ganhos e limites diferenciam as raridades propostas na prática?"
+  },
+  {
+    "id": "contribuicao-xp-saque",
+    "area": "Itens e recompensas",
+    "topico": "Raridade e drops",
+    "fonte": "docs/itens/recompensas-de-combate.md",
+    "pergunta": "Como ajustar o mínimo de dano para XP e saque pelo inimigo, pelo número de atacantes e pelos níveis?"
+  },
+  {
+    "id": "saquinhos-conteudo",
+    "area": "Itens e recompensas",
+    "topico": "Raridade e drops",
+    "fonte": "docs/itens/recompensas-de-combate.md",
+    "pergunta": "Que itens podem aparecer nos saquinhos públicos e individuais do primeiro encontro?"
+  },
+  {
+    "id": "tabela-drop",
+    "area": "Itens e recompensas",
+    "topico": "Raridade e drops",
+    "fonte": "docs/itens/recompensas-de-combate.md",
+    "pergunta": "Depois de fechar as fichas de itens e inimigos, quais encontros e inimigos vão fornecer cada drop?"
+  },
+  {
+    "id": "inimigos-primeiro-encontro",
+    "area": "Itens e recompensas",
+    "topico": "Inimigos",
+    "fonte": "docs/inimigos/inimigos.md",
+    "pergunta": "Quais inimigos entram no primeiro encontro e quais níveis, vida, defesas e ataques terão?"
+  },
+  {
+    "id": "hub-layout",
+    "area": "Hub, economia e social",
+    "topico": "Layout e convivência",
+    "fonte": "docs/mundo/hub-e-vida-social.md",
+    "pergunta": "Quais áreas ficam perto da chegada e da saída para biomas, e o que o jogador precisa achar ao voltar com loot?"
+  },
+  {
+    "id": "hub-social",
+    "area": "Hub, economia e social",
+    "topico": "Layout e convivência",
+    "fonte": "docs/mundo/hub-e-vida-social.md",
+    "pergunta": "Qual interação você quer que aconteça naturalmente entre expedições?"
+  },
+  {
+    "id": "hub-avancado",
+    "area": "Hub, economia e social",
+    "topico": "Layout e convivência",
+    "fonte": "docs/mundo/hub-e-vida-social.md",
+    "pergunta": "Qual é o papel dos hubs avançados?"
+  },
+  {
+    "id": "portal-preco",
+    "area": "Hub, economia e social",
+    "topico": "Loja e troca",
+    "fonte": "docs/itens/economia-e-itens.md",
+    "pergunta": "Quantas saídas comuns devem pagar um item que abre outro portal?"
+  },
+  {
+    "id": "loja-precos-estoque",
+    "area": "Hub, economia e social",
+    "topico": "Loja e troca",
+    "fonte": "docs/itens/economia-e-itens.md",
+    "pergunta": "Quais preços, itens elegíveis, pacotes e primeiro estoque a loja oferece?"
+  },
+  {
+    "id": "troca-formato",
+    "area": "Hub, economia e social",
+    "topico": "Loja e troca",
+    "fonte": "docs/itens/economia-e-itens.md",
+    "pergunta": "Como o jogador oferece, confirma e conclui uma troca de itens? Algum item exige negociar?"
+  },
+  {
+    "id": "mochila-expansao",
+    "area": "Hub, economia e social",
+    "topico": "Loja e troca",
+    "fonte": "docs/itens/economia-e-itens.md",
+    "pergunta": "Como se adquire espaço de inventário e onde ficam os locais de venda?"
+  },
+  {
+    "id": "reset-fontes",
+    "area": "Hub, economia e social",
+    "topico": "Loja e troca",
+    "fonte": "docs/itens/economia-e-itens.md",
+    "pergunta": "Onde obter os itens de reset de atributos e de árvore, e quanto custam?"
+  },
+  {
+    "id": "casa-ampliacao",
+    "area": "Hub, economia e social",
+    "topico": "Casa",
+    "fonte": "docs/mundo/casa-do-jogador.md",
+    "pergunta": "O que pode ser personalizado e como funcionam as ampliações da casa?"
+  },
+  {
+    "id": "casa-visitas",
+    "area": "Hub, economia e social",
+    "topico": "Casa",
+    "fonte": "docs/mundo/casa-do-jogador.md",
+    "pergunta": "Quem pode entrar por uma porta de casa publicada?"
+  },
+  {
+    "id": "historia-premissa",
+    "area": "Arte, mundo e áudio",
+    "topico": "Mundo e história",
+    "fonte": "docs/historia/historia.md",
+    "pergunta": "Qual é a premissa do mundo e quem são os personagens do primeiro trecho?"
+  },
+  {
+    "id": "arte-primeiro-bioma",
+    "area": "Arte, mundo e áudio",
+    "topico": "Direção visual",
+    "fonte": "docs/arte/referencias-visuais.md",
+    "pergunta": "Qual é o tema e a paleta do primeiro bioma?"
+  },
+  {
+    "id": "arte-cena",
+    "area": "Arte, mundo e áudio",
+    "topico": "Direção visual",
+    "fonte": "docs/arte/referencias-visuais.md",
+    "pergunta": "Qual cena de referência testa as silhuetas do personagem, dos inimigos, do saque e dos projéteis?"
+  },
+  {
+    "id": "arte-camera",
+    "area": "Arte, mundo e áudio",
+    "topico": "Direção visual",
+    "fonte": "docs/arte/referencias-visuais.md",
+    "pergunta": "Qual intervalo de zoom, passo de rotação e comportamento do WASD com câmera girada funcionam melhor?"
+  },
+  {
+    "id": "audio-direcao",
+    "area": "Arte, mundo e áudio",
+    "topico": "Áudio",
+    "fonte": "docs/audio/audio.md",
+    "pergunta": "Qual é a direção sonora para combate, saque e ambientes da primeira região?"
+  }
+]

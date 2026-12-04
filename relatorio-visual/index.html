@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore e simule a progressão do Mago e do Cavaleiro no Jurtl3.">
+  <title>Árvore de habilidades · Jurtl3</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="dados.js"></script>
+  <script defer src="simulador.js"></script>
+  <script defer src="interface.js"></script>
+</head>
+<body data-classe="mago">
+  <header class="topo">
+    <div class="marca"><span class="selo" aria-hidden="true">✧</span><div><span>JURTL3</span><h1>Árvore de habilidades</h1><a class="ir-decisoes" href="http://127.0.0.1:8177/decisoes/">Central de decisões</a></div></div>
+    <div class="classes" role="group" aria-label="Classe">
+      <button data-classe="mago" aria-pressed="true"><span aria-hidden="true">✧</span> Mago</button>
+      <button data-classe="cavaleiro" aria-pressed="false"><span aria-hidden="true">◇</span> Cavaleiro</button>
+    </div>
+    <div class="progresso">
+      <div class="contador"><span>Nível</span><div class="ajuste">
+        <button id="baixar" aria-label="Diminuir nível">−</button><output id="nivel">1</output><button id="subir" aria-label="Aumentar nível">+</button>
+      </div></div>
+      <div class="saldo"><strong id="livres">1</strong><span>pontos livres<br><small id="gastos">0 de 1 aplicado</small></span></div>
+    </div>
+  </header>
+  <main id="aplicacao">
+    <noscript><p class="erro">Ative o JavaScript do navegador para abrir a árvore.</p></noscript>
+    <p id="erro" class="erro" role="alert" hidden></p>
+    <div id="layout" class="layout" hidden>
+      <section id="viewport" class="viewport" aria-label="Mapa da árvore" tabindex="0" aria-describedby="instrucoes">
+        <div class="mapa-topo">
+          <div class="legenda" aria-label="Legenda"><span><i class="legenda-passivo"></i>Passivo</span><span><i class="legenda-ativa"></i>Ativa</span><span><i class="legenda-melhoria"></i>Melhoria</span><span><i class="legenda-linha"></i>Caminho aberto</span></div>
+          <button id="painel-toggle" aria-controls="painel" aria-expanded="true">Fichas</button>
+        </div>
+        <div id="mundo" class="mundo">
+          <svg id="linhas" aria-hidden="true"></svg>
+          <div id="rotas" aria-hidden="true"></div>
+          <div id="nos"></div>
+        </div>
+        <div id="previsao" class="previsao" role="tooltip" hidden></div>
+        <div class="mapa-base">
+          <p id="instrucoes">Compre um talento na base para abrir seus ramos<br><small>Arraste para mover · Roda para zoom · Direito remove</small></p>
+          <div class="camera" role="group" aria-label="Câmera">
+            <button id="afastar" aria-label="Afastar">−</button><output id="zoom" aria-label="Zoom">100%</output><button id="aproximar" aria-label="Aproximar">+</button>
+            <button id="enquadrar">Enquadrar</button><button id="inicio">Início</button>
+          </div>
+        </div>
+      </section>
+      <aside id="painel" class="painel" aria-labelledby="classe-titulo">
+        <div class="painel-cabecalho">
+          <div class="classe-info"><span id="classe-icone" class="classe-icone" aria-hidden="true">✧</span><div><h2 id="classe-titulo">Mago</h2><p id="classe-papel">Projéteis, proteção e controle</p></div></div>
+          <dl class="resumo"><div><dt>Combate</dt><dd id="resumo-combate">0/3</dd></div><div><dt>Movimento</dt><dd id="resumo-movimento">0/1</dd></div><div><dt>Passivos</dt><dd id="resumo-passivos">0</dd></div></dl>
+        </div>
+        <section id="ficha" class="ficha" aria-labelledby="ficha-titulo" hidden>
+          <div class="ficha-topo"><span id="ficha-tipo" class="sobretitulo"></span><button id="ficha-fechar" aria-label="Fechar detalhes">×</button></div>
+          <h3 id="ficha-titulo"></h3><p id="ficha-efeito"></p>
+          <dl id="ficha-dados" class="ficha-dados"></dl>
+          <p id="ficha-condicao" class="condicao"></p>
+          <div id="ficha-fontes" class="fontes"></div>
+          <div class="acoes"><button id="comprar" class="primario">Comprar</button><button id="remover">Remover</button></div>
+        </section>
+        <section class="catalogo" aria-labelledby="catalogo-titulo">
+          <h3 id="catalogo-titulo">Catálogo da árvore</h3>
+          <label class="busca"><span aria-hidden="true">⌕</span><input id="busca" type="search" aria-label="Buscar por nome ou efeito" placeholder="Buscar por nome ou efeito"></label>
+          <label class="filtro">Tipo<select id="filtro"><option value="ativas">Habilidades ativas</option><option value="todos">Todos os nós</option><option value="passivo">Passivos</option><option value="combate">Combate</option><option value="movimento">Movimento</option><option value="melhoria">Melhorias</option></select></label>
+          <ul id="lista" class="lista"></ul>
+        </section>
+        <div class="painel-rodape"><a href="../docs/producao/plano-relatorio-visual.md">Plano do relatório</a><button id="reiniciar">Reiniciar build</button></div>
+      </aside>
+    </div>
+    <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
