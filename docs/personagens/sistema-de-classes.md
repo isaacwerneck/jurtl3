@@ -1,0 +1,59 @@
+---
+estado: proposta
+---
+
+# Sistema de classes e evolução
+
+## Classes-base
+
+O jogador começa com uma classe-base. As duas primeiras são **Mago** e **Cavaleiro**, cada um com árvore própria. Futuras especializações podem partir da classe-base. Necromante, Mago Elemental e Mago de Controle são exemplos de especialização do Mago.
+
+Cada classe tem seus próprios valores base, uma árvore de habilidades e opções de movimentação. O avanço concede dois saldos separados. A arma equipada continua definindo o ataque básico e o pesado.
+
+## Pontos e caminhos da árvore
+
+- **3 pontos de atributo por nível ganho.** Podem ser distribuídos entre os atributos. Os valores base continuam próprios de cada classe.
+- **1 ponto de árvore por nível.** Pode pagar nós passivos, habilidades ativas, combos ou melhorias. Um caminho pode passar por nós pequenos antes de chegar a uma habilidade. Capacidade de inventário, mana, velocidade e dano de uma família de armas são exemplos de nós menores.
+- **Nós específicos por classe.** O Mago pode ter mana, dano mágico, absorção de dano mágico, dano de fogo ou gelo e ganhos menores de vida. O Cavaleiro pode ter vida, dano com espada longa ou de uma mão e defesa com escudo.
+- **Escolhas dentro das habilidades.** Uma habilidade pode abrir caminhos de melhoria alternativos. Algumas escolhas se excluem e dão origem a builds diferentes.
+- **Estrutura compartilhada.** Todas as classes têm a mesma quantidade de nós até a primeira habilidade e a mesma quantidade em cada trecho correspondente entre habilidades. Um trecho pode ter tamanho diferente de outro. Os efeitos dos nós e as habilidades variam por classe. As quantidades de cada trecho ainda precisam ser escolhidas.
+
+## Ritmo inicial até o nível 40
+
+| Nível de referência | Marco |
+| --- | --- |
+| 1 | Classe-base com básico e pesado do item inicial. [Varinha do Mago](mago.md) · [Espada do Cavaleiro](cavaleiro.md) |
+| Por volta do 2 | Primeira habilidade desbloqueada na árvore. A do Mago é Orbe Arcano, com custo inicial de referência de 2 pontos. |
+| Por volta do 4 ou 5 | Primeira melhoria relevante. No exemplo do Orbe, a habilidade e a melhoria custam 2 pontos cada. Um nó menor no caminho pode aumentar o custo total. |
+| Por volta do 15 | Segunda habilidade disponível para adquirir. |
+| Por volta do 25 | Terceira habilidade disponível para adquirir. |
+| Por volta do 35 | Quarta habilidade disponível para adquirir. |
+| 40 | Referência para completar a primeira árvore de classe. |
+
+Os níveis são alvos de ritmo. O desbloqueio depende dos pontos disponíveis, dos requisitos de nível e do caminho escolhido. Para que um nó de 2 pontos seja comprável no nível 2, o personagem precisa ter 2 pontos de árvore disponíveis até lá. Se houver um nó obrigatório pago antes, o caminho custa mais. Ainda é preciso fechar o saldo do nível 1 e os custos de cada caminho.
+
+## Reset e perda de nível
+
+A alocação é fixa até usar um item de reset. Há um item para devolver os pontos de atributo e outro para devolver os pontos investidos na árvore. Eles podem ser encontrados ou comprados e cada um afeta seu próprio saldo.
+
+Ao cair de nível, perde-se o que foi concedido pelos níveis perdidos. O histórico de aplicação identifica o destino dos pontos para desfazer as alocações correspondentes. Ao refazer os pontos de atributo ou da árvore, continua valendo o saldo concedido pelos níveis atuais do personagem. [Morte e retorno](../mecanicas/morte-e-retorno.md)
+
+## Atributos compartilhados
+
+| Atributo | Efeito |
+| --- | --- |
+| Força | Dano físico geral, incluindo ondas de armas físicas. |
+| Inteligência | Dano mágico de armas e habilidades ofensivas. |
+| Agilidade | Velocidade de ataque e de movimento. Os dois efeitos podem ser calibrados separadamente. |
+| Vitalidade | Vida máxima. |
+| Destreza | Chance de crítico e dano crítico. Dá espaço para classes voltadas a críticos, como o futuro Ladrão. |
+
+Mana é um recurso das duas classes-base. O Mago tem mais mana que o Cavaleiro. Classes futuras podem dar outro nome ao recurso, como energia. A esquiva comum vem do posicionamento. Cada classe pode oferecer duas ou três habilidades de movimentação para o jogador escolher uma.
+
+## Padrão para cada ficha
+
+Para cada classe, especificar papel no encontro, atributos base, mana, item primário de renascimento, básico e pesado, opções de movimento e árvore. Para cada nó, registrar custo, nível, efeito e dependências. Nas escolhas exclusivas, registrar quais opções competem entre si.
+
+Fica em aberto quantas das quatro habilidades adquiridas podem ficar equipadas juntas e se a habilidade de movimentação ocupa um espaço próprio. Os valores base, custos finais, cargas de mana e efeito por ponto serão calibrados nas fichas.
+
+[Ficha do Mago](mago.md) · [Rodada 2](../producao/rodada-2-combate-e-classes.md)

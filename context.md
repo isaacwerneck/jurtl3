@@ -1,0 +1,45 @@
+# Contexto do Jurtl3
+
+Este documento reúne a proposta e as regras que orientam o projeto. As fichas e regras detalhadas ficam no [índice do jogo](docs/indice.md).
+
+## Conceito
+
+| Campo | Proposta atual |
+| --- | --- |
+| Nome do projeto | Jurtl3 |
+| Ideia em uma frase | Um RPG de ação online em que você cria um personagem do seu jeito, explora regiões cada vez mais desafiadoras e usa o que encontra para evoluir, negociar e construir um lugar seu no mundo. |
+| Papel e objetivo do jogador | Montar um personagem que combine com seu estilo, avançar com outros jogadores ou seguir sua própria rota e decidir o que fazer com as recompensas de cada expedição. |
+| Experiência que o jogo deve oferecer | Criar um personagem com o seu estilo, sentir que está ficando mais forte a cada trecho e encontrar surpresas pelo caminho. Veja as [sensações a preservar](docs/referencias/sensacoes-a-preservar.md). |
+| Gênero, perspectiva e plataforma | RPG de ação online em 2D, top-down, com movimento em WASD, zoom ajustável e rotação da câmera em Q/E. Plataforma em aberto. |
+| Referências e aspectos de interesse | [Realm of the Mad God](docs/referencias/realm-of-the-mad-god.md) é a referência inicial para variedade de escolhas, progressão perceptível durante a exploração e cooperação espontânea. |
+| Direção visual e sonora | Pixel art 2D guiada pela primeira imagem de referência, com silhuetas distintas, cores próprias por personagem e variações de tom. Movimento com ciclo curto de dois quadros como alvo e ataques rápidos com preparação visível. Paleta de ambiente e áudio em aberto. [Referências visuais](docs/arte/referencias-visuais.md) |
+
+## Ciclo de jogo
+
+**Ciclo proposto.** Escolher como jogar → abrir ou encontrar um portal na área de biomas do hub → explorar, lutar e ganhar XP, dinheiro e drops → escolher se entra numa masmorra ou contribui para o confronto final do bioma → voltar ao hub e dar um destino ao que trouxe → preparar a próxima saída.
+
+O retorno ao hub faz parte da expedição. Um equipamento que sobrou pode virar uma troca ou dinheiro para uma mochila, outra arma, um cosmético ou uma melhoria na casa. Assim a masmorra pode ajudar com objetivos diferentes mesmo quando o drop principal vem abaixo do esperado.
+
+**Primeira sessão.** O jogador cria a conta e o personagem, compara classes, ramificações, atributos e habilidades, passa pelo hub e pode sair para lutar quando quiser. A primeira sensação de progresso vem de derrotar inimigos, encontrar um item para equipar e ganhar um nível ou uma habilidade cedo. [Primeiros dez minutos](docs/producao/primeiros-dez-minutos.md)
+
+## Regras e progressão
+
+**Direção do brainstorm.** A moeda mencionada na proposta é dinheiro do jogo, obtido no combate e na venda de itens. A progressão tem uma rota principal entre mundos com bloqueios por nível e abre caminhos, masmorras e destinos opcionais ao longo do percurso. Depois do hub, a primeira área de combate é um bioma de iniciante com vida, cor e movimento, que coloca o jogador para atacar e esquivar logo cedo.
+
+**Decisões em aberto.** A [pauta de decisões](docs/producao/decisoes-em-aberto.md) reúne as pontas soltas e a ordem sugerida para fechar a primeira saída, o conteúdo e o hub.
+
+**Expedições em biomas.** O iniciante usa um portal público. O servidor renova a rotação a cada hora em torno do nível médio dos jogadores. Também é possível abrir um portal com um item. O teto inicial de entrada é um bioma até 25 níveis acima do personagem. A distância da entrada aumenta o risco e uma meta coletiva libera o chefe final. Cada expedição dura até uma hora ou até a derrota do chefe. O combate oferece saque público, com XP e saque individual condicionados ao mínimo de dano. [Expedições](docs/fases/expedicoes-em-biomas.md) · [Recompensas](docs/itens/recompensas-de-combate.md)
+
+**Combate.** Todas as classes atacam à distância. WASD move, o mouse mira, o clique esquerdo usa o ataque básico e o direito usa o pesado, que exige carga e gasta mana. As teclas de 1 a 9 acionam habilidades desbloqueadas. Dano físico, mágico e a proteção contra críticos orientam os perfis de armas, armaduras e inimigos. [Controles](docs/mecanicas/controles-e-combate.md) · [Tipos de dano e defesas](docs/mecanicas/dano-e-defesas.md)
+
+**Classes.** Mago e Cavaleiro são as primeiras classes-base. Cada nível concede três pontos de atributo e um de árvore. A quantidade de nós por trecho da árvore é igual entre classes. Os nós, as quatro habilidades e as escolhas de melhoria variam. A redistribuição usa itens separados para atributos e árvore. As duas classes usam mana e escolhem uma habilidade de movimentação. [Sistema de classes](docs/personagens/sistema-de-classes.md) · [Mago](docs/personagens/mago.md) · [Cavaleiro](docs/personagens/cavaleiro.md)
+
+**Desvios e retorno.** Conforme se afasta da entrada, o jogador encontra mais conjuntos temáticos, com inimigos mais fortes e potencial de loot melhor. Completar um conjunto pode abrir uma masmorra do mesmo tema. No hub, o jogador vê o valor oficial e a raridade de um item repetido e decide se quer vendê-lo ou oferecê-lo numa troca por outro item. A moeda é intransferível. [Encontros e masmorras](docs/fases/encontros-e-masmorras.md) · [Economia e itens](docs/itens/economia-e-itens.md)
+
+**Morte no bioma e na masmorra.** Pela regra base, o personagem derruba todos os itens que carrega, perde 20% do XP total e volta ao hub. Ao cair de nível, perde os pontos e benefícios dos níveis perdidos. Ao renascer, recebe o item primário básico da classe com um pequeno bônus pelo nível restante. Os itens guardados na casa ficam disponíveis para se reequipar. [Morte, perdas e retorno](docs/mecanicas/morte-e-retorno.md)
+
+**Balanceamento entre classes.** Builds com investimento ofensivo equivalente têm como meta o mesmo DPS total por alvo. O dano pode ser distribuído de maneiras diferentes entre ataques e habilidades. [Regra de DPS](docs/mecanicas/dano-e-defesas.md#regra-de-dps-entre-classes)
+
+## Decisões técnicas
+
+A escolha da plataforma e da tecnologia está em aberto. [Tecnologia](docs/tecnologia/tecnologia.md)
