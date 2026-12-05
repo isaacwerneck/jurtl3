@@ -31,7 +31,7 @@ Os itens de vasos (e de baús) melhoram com o nível.
 
 Também pode haver **baús** no caminho (docs v1.3.0, 2026-12-05, MVP): só em masmorras **acima do nível 10** — antes disso, nenhum. São de **0 a 3 espalhados no corredor, mais o baú final, no máximo 4 no total**; a quantidade não muda com o nível, e encontrá-los é para ser difícil. O loot do baú do corredor é normalmente só um item mediano do nível, com uma chance bem baixa de um item bom; um item relevante só vem no **baú final**.
 
-Também pode haver **um miniboss** no caminho — do que depende ter miniboss na masmorra ainda está a definir.
+Também pode haver **miniboss** no caminho (docs v1.4.0, 2026-12-05, MVP): só em masmorras **acima do nível 10**, no máximo **2 por masmorra** — **70% nenhuma, 25% com 1, 5% com 2**. É difícil ter 1, e mais difícil ainda ter 2.
 
 ## Da descoberta ao retorno
 

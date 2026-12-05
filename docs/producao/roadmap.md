@@ -4,17 +4,17 @@ O roadmap acompanha a **definição da documentação de design**. Cada critéri
 
 ## Situação atual
 
-**71% de definição geral**, com 25 pontos em 35 critérios. A coluna de critérios traz as contagens na ordem **definidos / parciais / em aberto**.
+**73% de definição geral**, com 25,5 pontos em 35 critérios. A coluna de critérios traz as contagens na ordem **definidos / parciais / em aberto**.
 
-Medição atualizada em docs v1.3.0 (2026-12-05): além dos fechamentos desta versão, a contagem inclui fechamentos de v1.1.0 que ainda não estavam na medição anterior (portal de iniciante, liberação de mundos, moeda na morte e duração do saque público).
+Medição atualizada em docs v1.4.0 (2026-12-05): a taxonomia de itens foi fechada (famílias, efeitos e fontes previstas passam de parcial para definido no pilar de Itens e recompensas); o resto da medição segue igual a v1.3.0.
 
 | Pilar | Critérios | Progresso | Próxima decisão que faz avançar |
 | --- | --- | --- | --- |
 | [Primeira sessão](primeiros-dez-minutos.md) | 4/1/0 | **90%** | Detalhar o percurso da primeira expedição no Campo Inicial |
 | [Combate, classes e progressão](../personagens/classes-e-personalizacao.md) | 3/2/0 | **80%** | Calibrar pesado com carga e mana, DPS e combos |
-| [Biomas, masmorras e cooperação](../fases/expedicoes-em-biomas.md) | 4/1/0 | **90%** | Inimigos de cada bioma, com drops, bioma por bioma |
+| [Biomas, masmorras e cooperação](../fases/expedicoes-em-biomas.md) | 4/1/0 | **90%** | Destrinchar o resto dos slimes e as outras famílias do Campo Inicial; depois, os outros biomas |
 | [Morte e persistência](../mecanicas/morte-e-retorno.md) | 4/1/0 | **90%** | Proteções de morte e escala do item básico por nível |
-| [Itens e recompensas](../itens/recompensas-de-combate.md) | 2/2/1 | **60%** | Gerar os itens e distribuir entre drops, loja e pacotes; preços e custo do item de portal |
+| [Itens e recompensas](../itens/recompensas-de-combate.md) | 3/1/1 | **70%** | Tabela de padrões de drops, poções e preços, e distribuição dos itens por inimigo |
 | [Hub, economia e social](../mundo/hub-e-vida-social.md) | 1/3/1 | **50%** | Preços e primeiro estoque da loja quando os itens forem gerados |
 | [Arte, mundo e áudio](../arte/referencias-visuais.md) | 1/2/2 | **40%** | Identidade visual a destrinchar na hora de criar (docs v1.3.0) |
 
@@ -37,7 +37,7 @@ Planejamento técnico, prototipagem e implementação ficam para a etapa seguint
 | Combate, classes e progressão | Comandos de movimento, mira, básico, pesado e habilidades · Esquiva por posicionamento e escolha de movimentação por classe · Pontos e atributos definidos, com custos e pré-requisitos da árvore fechados (docs v1.3.0) | Pesado com carga e mana, com DPS, tempos e combos a calibrar · Itens iniciais e ataques das duas fichas definidos, com habilidades do Cavaleiro a fechar | — |
 | Biomas, masmorras e cooperação | Rotação pública, portal por item e teto de entrada · Dificuldade por distância e encontros temáticos · Duração, fim da instância e destino do retorno · Regra completa de liberação de mundos e entrada em grupo (nível individual ou média da party, docs v1.1.0; XP de party, docs v1.3.0) | Meta coletiva, geração dos encontros e gatilho dos 60 segundos em grupo | — |
 | Morte e persistência | Perda de itens e XP no bioma e na masmorra · Histórico e reversão de pontos por nível · Renascimento com item básico da classe e bônus pelo nível restante · Destino da moeda na morte e duração do saque público (docs v1.1.0) | Proteções de morte e escala do item básico por nível | — |
-| Itens e recompensas | Saque público, saque individual e condições de XP · Tipo, raridade, conjuntos e equivalentes dos ataques inimigos | Cálculo de contribuição por dano · Famílias, efeitos e fontes previstas para equipamentos | Primeiro catálogo com itens e tabela de drops de um encontro |
+| Itens e recompensas | Saque público, saque individual e condições de XP · Tipo, raridade, conjuntos e equivalentes dos ataques inimigos · Famílias, efeitos e fontes previstas para equipamentos — taxonomia fechada em docs v1.4.0 (arma primária, armadura com pesos, acessórios, consumíveis, materiais, especiais, craftáveis e personalização) | Cálculo de contribuição por dano | Primeiro catálogo com itens e tabela de drops de um encontro |
 | Hub, economia e social | Valor oficial, venda à loja e troca entre jogadores só por itens | Áreas e fluxo de retorno no hub · Casa, armazenamento e visitas · Interações sociais, comércio e regras de troca | Layout, preços e primeiro estoque da loja |
 | Arte, mundo e áudio | Direção de sprites em pixel art 2D e referência principal | Escala de leitura com câmera, zoom e rotação · Cena de referência, tema e paleta do primeiro bioma | Premissa do mundo e personagens do primeiro trecho · Direção sonora para combate, loot e ambientes |
 

@@ -13,6 +13,10 @@ Registre a direção visual. Se a proposta usar pixel art, descreva como os spri
   5. Modelo 3D no meio é opcional — só depois, para personagens principais, se fizer falta.
 - A identidade visual fica para destrinchar depois, na hora de criar.
 
+## Personalização (docs v1.4.0, 2026-12-05, MVP)
+
+Cosmético — não muda dano nem defesa, só a aparência. Skin de personagem por parte (cima: cabelo e chapéu; meio: camisa e casaco; baixo: calça, bota e tênis), mais 2 slots personalizáveis mais difíceis de conseguir (ex.: asas e auréola). Papel de embrulho aplica uma textura a qualquer item equipável — do anel ao chapéu, da armadura e do capacete à arma. [Taxonomia de itens](../itens/taxonomia-de-itens.md#personalização)
+
 ## O que registrar
 
 - Estilo e referências

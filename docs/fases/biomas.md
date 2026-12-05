@@ -1,12 +1,12 @@
 ---
 estado: proposta
-versao-docs: v1.3.0
+versao-docs: v1.4.0
 data-decisoes: 2026-12-05
 ---
 
 # Biomas aprovados para o MVP
 
-Biomas são os destinos das expedições: mapas procedurais temporários abertos por portais do hub, cada um com superfícies e elemento ambiente próprios no [sistema emergente](../mecanicas/sistemas-emergentes.md). A lista abaixo é o que está aprovado para o MVP (docs v1.3.0, 2026-12-05). Nomes, temas e superfícies estão fechados; **inimigos de cada bioma, com seus drops, ficam para decidir depois, bioma por bioma**.
+Biomas são os destinos das expedições: mapas procedurais temporários abertos por portais do hub, cada um com superfícies e elemento ambiente próprios no [sistema emergente](../mecanicas/sistemas-emergentes.md). A lista abaixo é o que está aprovado para o MVP (docs v1.3.0, 2026-12-05). Nomes, temas e superfícies estão fechados; **inimigos de cada bioma, com seus drops, ficam para decidir depois, bioma por bioma** — a lista de nomes do Campo Inicial já foi aprovada em docs v1.4.0 (2026-12-05). [Inimigos do Campo Inicial](inimigos-do-campo-inicial.md)
 
 ## Campo Inicial — o bioma iniciante
 
@@ -30,7 +30,8 @@ As regras de ambiente de Brasa, Geada e Pântano já estavam detalhadas em [Sist
 
 ## O que fica para depois
 
-- Inimigos de cada bioma, com seus drops — a decidir depois, bioma por bioma.
+- Inimigos do **Campo Inicial**: lista de nomes aprovada em docs v1.4.0 (2026-12-05) — slimes, goblins, elfos, lobos e besouros, com 2 minibosses por família e o boss Árvore Gigante com 4 variações elementais. Dificuldade, drops, raridade e porcentagens ainda a definir, família por família. [Inimigos do Campo Inicial](inimigos-do-campo-inicial.md)
+- Inimigos dos outros biomas, com seus drops — a decidir depois, bioma por bioma.
 - Quais biomas entram em cada mundo e em que ordem de progressão — depende da liberação de mundos por nível. [Expedições e portais](expedicoes-em-biomas.md)
 
 [Voltar a Fases e mapas](fases.md) · [Expedições e portais](expedicoes-em-biomas.md) · [Sistemas emergentes](../mecanicas/sistemas-emergentes.md)

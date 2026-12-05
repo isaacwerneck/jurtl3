@@ -10,6 +10,8 @@ data-decisoes: 2026-12-05
 
 O jogador começa com uma classe-base. As duas primeiras são **Mago** e **Cavaleiro**, cada um com árvore própria. Futuras especializações podem partir da classe-base. Necromante, Mago Elemental e Mago de Controle são exemplos de especialização do Mago.
 
+**Criação com spin (docs v1.4.0, 2026-12-05, MVP).** Na criação do personagem, a raça e a classe são sorteadas numa roleta aleatória, cada uma com bônus / buffs e debuffs; o jogador começa com 3 spins para cada. O item de spin dá mais roletadas e não pode ser comprado — só dropa ou vem em pacotinho. As listas de raças e classes da roleta ficam para definir depois. [Criação de personagem](criacao-de-personagem.md)
+
 Cada classe tem seus próprios valores base, uma árvore de habilidades e opções de movimentação. O avanço concede dois saldos separados. A arma equipada continua definindo o ataque básico e o pesado.
 
 ## Pontos e caminhos da árvore

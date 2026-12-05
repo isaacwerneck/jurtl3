@@ -21,13 +21,16 @@ O jogador pode guardar itens na casa antes de partir. A [regra de morte na masmo
 
 Há dois itens de redistribuição que podem ser encontrados ou comprados. Um devolve os pontos de atributo. O outro devolve os pontos investidos na árvore de habilidades. Preço e fontes de obtenção ficam para o catálogo. [Reset e perda de nível](../personagens/sistema-de-classes.md#reset-e-perda-de-nível)
 
-## Loja (docs v1.3.0, 2026-12-05, MVP)
+## Loja (docs v1.3.0, 2026-12-05, MVP; detalhada em docs v1.4.0, 2026-12-05)
 
-- **Os itens ainda não foram gerados.** Quando forem gerados, cada item será distribuído para drops, loja, pacotes etc.
+- **Os itens ainda não foram gerados.** Quando forem gerados, cada item será distribuído para drops, loja, pacotes etc. A [taxonomia de itens](taxonomia-de-itens.md) já está fechada — é ela que os itens gerados vão preencher.
 - A loja tem **itens individuais** e **itens que só se conseguem em pacote** — esses só no pacote. Itens individuais às vezes também podem vir no pacote.
 - Os itens podem ser **comprados e vendidos**. A venda é a **50% do preço de compra**.
 - **Pacotes aprovados (5):** Mago Ofensivo, Mago Defensivo, Cavaleiro Ofensivo, Cavaleiro Defensivo e Poções.
 - Os itens individuais da loja são **poções e itens avulsos**.
+- **Detalhe da loja (docs v1.4.0):** poção de vida e de mana em Ruim, Normal e Incomum; poção de velocidade de movimento e de ataque só a partir de Incomum; poção de XP não vende na loja, só dropa. Item avulso: arma e armadura básica Ruim e Normal, material básico de craft e item de portal. Pacote Mago Ofensivo: cajado ou varinha, túnica leve, anel de dano; Mago Defensivo: livro, manto, amuleto de defesa; Cavaleiro Ofensivo: espada, armadura média, anel de dano; Cavaleiro Defensivo: espada e escudo, armadura pesada, amuleto de defesa. Pacote de poções: vida, mana e velocidade em quantidade maior, mais barato que comprar uma por uma.
+- **Chance de raridade maior na compra (docs v1.4.0, mecânica a aprofundar depois):** ao comprar na loja, há uma chance aleatória de vir uma raridade maior do que a comprada (ex.: comprou uma poção Ruim, pode vir Normal ou Incomum).
+- **O item de spin NÃO pode ser comprado** — só dropa ou vem em pacotinho. [Criação de personagem](../personagens/criacao-de-personagem.md)
 - **Preços dos itens e custo do item de portal ainda pendentes** — dependem da geração dos itens.
 
 ## Primeiro item repetido

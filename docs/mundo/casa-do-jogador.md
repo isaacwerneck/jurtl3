@@ -8,6 +8,8 @@ A casa é um espaço próprio onde o jogador pode investir o dinheiro do jogo, a
 
 A casa guarda itens que o jogador quer deixar fora da expedição. Depois de [morrer na masmorra](../mecanicas/morte-e-retorno.md), ele volta ao hub e pode usar o que deixou guardado para se reequipar.
 
+**A casa NÃO fica no hub (docs v1.4.0, 2026-12-05, MVP).** No hub você dropa o portal e entra em outro mundinho / sala — lá é a tua casa e você personaliza tudo lá. **Não há decoração no hub**: os personagens e as pessoas não adicionam nada lá. Os itens de casa são móveis e objetos. [Taxonomia de itens](../itens/taxonomia-de-itens.md#personalização)
+
 ## Fluxo proposto
 
 1. O jogador se teleporta para a própria casa.
