@@ -78,3 +78,5 @@ Os valores base, custos finais, cargas de mana e efeito por ponto serão calibra
 - Curva: **níveis 1–10 rápido** (aprender), **10–25 médio**, **25–40 lento** (farmando item e baú no caminho). Se fica divertido assim, só o playtest diz.
 - O MVP tem **4 habilidades por classe**; depois, a intenção é **pelo menos 10 habilidades por classe**, com mais biomas e mais itens.
 - Classes de suporte/tanque/cura (DPS menor) ficam para depois do MVP — ver [Dano e defesas](../mecanicas/dano-e-defesas.md).
+
+**XP e crescimento (docs v2.0.0, 2026-12-05).** Nível 1→2 pede 100 XP e cada nível pede +6%, fechando nível 30–40 em 10–12 horas com o XP base por tier já fechado. Crescimento: 3 pontos de atributo + 1 ponto de árvore por nível; vida e mana sobem só por atributo e item, sem ganho automático escondido.

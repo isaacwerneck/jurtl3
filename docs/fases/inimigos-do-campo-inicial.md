@@ -301,3 +301,13 @@ Balanceado contra o DPS de ~20 do jogador nível 1 e o portal de ~40 minutos:
 Escala: **+15% de HP e de dano por nível do mundo acima do 1**. A aparição segue o spawn blindado de [Encontros e masmorras](encontros-e-masmorras.md) (pesos por tier, distância e nível do bioma).
 
 Os **ataques de cada bicho serão definidos depois**, um por um: área e formato do melee (sombra no chão), dash, projéteis de gosma e outros padrões, velocidades e telegraphs diferentes para todo mundo, incluindo minibosses e bosses. **Miniboss tem ~3 fases de ataque; boss, ~6 fases.**
+
+## Passada mob a mob do Prado (docs v2.0.0, 2026-12-05)
+
+- **Slimes:** melee com sombra no chão; Orvalho deixa rastro molhado, Lama rastro escorregadio, Dourado foge quando apanha, Mãe divide em menores ao morrer, Veloz ataca em dash pequeno, Vermelho também cospe bola de geleia vermelha em linha reta, Prateado reflete porcentagem de projétil, Tanque tem melee com empurrão e sombra enorme.
+- **Goblins:** Verde com adaga em melee curto; Lanceiro joga lança em linha reta e recua; Ladino some e aparece atrás; Xamã cura aliado e joga magia; Grande joga pedra em arco com sombra; Gordo é tanque melee; Bombardeiro joga bomba em área com sombra circular.
+- **Elfos:** Arqueiro e Arqueiro de Veneno atiram flecha (veneno no segundo); Guerreiro melee de espada; Druida cura, invoca raiz que prende no lugar e lança magias; Sentinela é ranged e fica parado atirando quando o jogador chega perto; Maior tem flecha forte; Tanque e De Armadura são melee.
+- **Lobos:** a maioria tem ataque de dash — pula/avança e morde, como lobo.
+- **Besouros:** o Voador joga projétil de cima, além do padrão da família.
+- **Minibosses (3 fases, teto de invocação viva):** Slime Rei/Rainha disparam, pulam com sombra de aterrissagem e dividem em menores conforme tomam dano; Goblin Chefe/Senhor da Guerra chamam goblins, disparam em padrões diferentes dos slimes e dão porrada no chão com sombra; Elfo Ancião/Rei jogam magias com padrões que mudam por fase; Lobo Alfa Maior/Branco Maior têm dash e investidas variadas e chamam lobinhos; Besouro Colosso/Rei são resistentes, jogam projétil, empurram um pouco quem bate neles, são fracos a bomba e chamam mais besouros. Dano dentro do orçamento por padrão; fraqueza a bomba sem virar obrigatório.
+- **Boss Árvore Gigante (6 fases):** Fogo queima o chão, Gelo congela o chão, Raio atordoa leve (menos que congelado) com dano em área, Água dá slow, invoca raiz e poça. Padrões diferentes por fase no mesmo boss; entre bosses podem ser parecidos, iguais não.

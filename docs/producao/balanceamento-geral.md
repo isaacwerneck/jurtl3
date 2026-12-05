@@ -1,6 +1,6 @@
 ---
 estado: em definição
-versao-docs: v1.8.0
+versao-docs: v2.0.0
 data-decisoes: 2026-12-05
 ---
 
@@ -85,3 +85,7 @@ Veredito da revisão: **na reta no desenho; o risco era tamanho do MVP e dois n�
 ## 11. Revisão v1.9.0 (integração do branch do Codex) — o que foi conferido
 
 Enxerto sobre o main, sem merge direto: os números-âncora não mudam. A árvore enxuta (15 passivos/classe, caminhos genealógicos opcionais de dano/velocidade/defesa/utilidade) cabe no orçamento até a referência de nível 40 porque a especialização de habilidade saiu do MVP e os trechos obrigatórios 1/3/2/4 foram remapeados como quantidade de passivos por trecho, com a primeira habilidade no nível 2 sem raiz paga antes. O **teto total único raça + item + encantamento + árvore** fecha a trava que faltava contra empilhamento de bônus (valor numérico é calibragem de playtest, sem número inventado); passivo de regeneração só fora de combate preserva o invariante de que, em combate, cura só de poção. Custos/recargas das fichas conferem com a v1.8.0 e as divergências antigas do main (arma básica de renascimento, DPS igual literal) foram corrigidas no lugar.
+
+## 12. Revisão v2.0.0 — o que foi conferido
+
+Veredito: **na reta, com escopo do MVP menor e mais seguro.** Floresta Negra e gelo saem do MVP (só Prado), o que corta o maior risco de quantidade sem mudar o núcleo. Armadura leve/média/pesada e defesa por raridade fecham com teto de redução total de 50%; poção acima de Incomum em % com cooldown de 10 s não vira spam nem obsoleta; multiplicadores de atributo/preço e preços base dão conta econômica sem arbitragem (venda sobre preço pago); XP 100 +6%/nível fecha 30–40 em 10–12 h; crescimento só por atributo/item evita ganho escondido; encantamento subdividido, com chance 5–75% por raridade, elemental só no básico e bolsa de runas mandando no elemento, dentro do teto total e sem empatar com habilidade; vampirismo e sorte com teto pequeno; amuletos únicos sem virar obrigatório; botas sem pulo, com mini dash e congelar água. Passada mob a mob do Prado com teto de invocação e dano por padrão. Contradições corrigidas: MVP de 3 biomas → só Prado; 10 anéis → 11 tipos (equipagem 5 numa mão); catálogo/preços/XP/armadura/encantamento em aberto → fechados. Roadmap recontado em 86% (30/35), sem inflar.

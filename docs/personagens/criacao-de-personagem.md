@@ -38,3 +38,5 @@ Na criação do personagem, **a raça e a classe são sorteadas numa roleta alea
 - **Fada:** muita inteligência e mana, pouca vida e força — a raça de magia.
 
 Regra de equilíbrio: bônus **pequeno e de utilidade**, com **buff/debuff por classe** (ex.: Fada buffa Mago e debuffa Cavaleiro; Orc o contrário), tudo dentro de um **teto total somando raça + item + encantamento**. Raça muda estilo, não decide DPS nem trava a escolha de classe — Fada Cavaleiro e Orc Mago continuam viáveis. Números exatos ficam para o balanceamento, conferidos contra o DPS efetivo sob risco.
+
+**Raças detalhadas (docs v2.0.0, 2026-12-05).** Humano equilibrado, sem buff nem debuff; Elfo rápido e frágil; Anão tanque e lento; Orc forte e ruim de magia; Fada com muita mana e pouca vida. Buff e debuff pequenos por classe, dentro do teto total raça + item + encantamento + árvore, sem travar classe nem decidir DPS.

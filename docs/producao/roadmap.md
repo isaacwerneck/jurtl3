@@ -4,9 +4,9 @@ O roadmap acompanha a **definição da documentação de design**. Cada critéri
 
 ## Situação atual
 
-**81% de definição geral**, com 28,5 pontos em 35 critérios. A coluna de critérios traz as contagens na ordem **definidos / parciais / em aberto**.
+**86% de definição geral**, com 30 pontos em 35 critérios. A coluna de critérios traz as contagens na ordem **definidos / parciais / em aberto**.
 
-Medição atualizada em docs v1.9.0 (2026-12-05), após a integração do branch do Codex como enxerto (fichas separadas, árvore enxuta genealógica com 15 passivos/classe, simulador sem Central). **Recontagem v1.9.0: 81% mantidos (28,5/35), sem inflar** — o enxerto refina critérios já definidos (combate/classes) e não fecha nenhum parcial restante: catálogo gerado, XP exato, fichas dos outros biomas, preços e arte seguem como estavam. Medição anterior em docs v1.8.0, após a rodada de catálogo/XP/poção/biomas/raças e a revisão de balanceamento. **Recontagem v1.8.0: 81% mantidos (28,5/35), sem inflar** — a rodada fecha formato e números de direção (XP base e faixa da curva, poção em %, densidade, listas dos 3 biomas, 5 raças, pacotes), mas nenhum critério parcial fecha por inteiro: catálogo ainda não gerado, XP exato por nível e crescimento do jogador faltam, fichas/drops/ataques da Floresta Negra e do gelo faltam, preços faltam e arte segue depois das mecânicas. Histórico: em docs v1.7.1 entrou encantamentos como trabalho futuro (desenvolvido na v1.8.0 como regra, tipos ainda em aberto). **Recontagem v1.7.0: 81% mantidos (28,5/35), sem inflar** — as decisões do Realm (loot por limiar, barra coletiva com minimapa, conjunto-setpiece, boss de evento com fases/telegraph, item único de fonte específica, poção de retorno, DPS efetivo sob risco, spawn por zona, morte com equipados e loja catch-up) refinam critérios que já estavam definidos e não fecham nenhum critério parcial restante: catálogo, XP base, inimigos dos outros biomas do MVP, proteções de morte, preços e arte continuam parciais/em aberto como estavam. Justificativa histórica da recontagem anterior (73% → 81%, v1.6.0):
+Medição atualizada em docs v2.0.0 (2026-12-05): catálogo com multiplicadores/preços, XP exato, crescimento, armadura/poções, encantamentos, anéis/amuletos/botas/costas, raças e passada mob a mob do Prado fechados; Floresta Negra e gelo saíram do MVP (só Prado), então o parcial de fichas dos outros biomas deixa de ser critério do MVP. **Recontagem v2.0.0: 86% (30/35), sem inflar** — Biomas e Itens fecham o parcial (90%→100%), Hub fecha preços (70%→80%); Primeira sessão e Combate seguem 90% (percurso fino e calibragem), Morte 90% e Arte 50%. Medição anterior em docs v1.9.0 (2026-12-05), após a integração do branch do Codex como enxerto (fichas separadas, árvore enxuta genealógica com 15 passivos/classe, simulador sem Central). **Recontagem v1.9.0: 81% mantidos (28,5/35), sem inflar** — o enxerto refina critérios já definidos (combate/classes) e não fecha nenhum parcial restante: catálogo gerado, XP exato, fichas dos outros biomas, preços e arte seguem como estavam. Medição anterior em docs v1.8.0, após a rodada de catálogo/XP/poção/biomas/raças e a revisão de balanceamento. **Recontagem v1.8.0: 81% mantidos (28,5/35), sem inflar** — a rodada fecha formato e números de direção (XP base e faixa da curva, poção em %, densidade, listas dos 3 biomas, 5 raças, pacotes), mas nenhum critério parcial fecha por inteiro: catálogo ainda não gerado, XP exato por nível e crescimento do jogador faltam, fichas/drops/ataques da Floresta Negra e do gelo faltam, preços faltam e arte segue depois das mecânicas. Histórico: em docs v1.7.1 entrou encantamentos como trabalho futuro (desenvolvido na v1.8.0 como regra, tipos ainda em aberto). **Recontagem v1.7.0: 81% mantidos (28,5/35), sem inflar** — as decisões do Realm (loot por limiar, barra coletiva com minimapa, conjunto-setpiece, boss de evento com fases/telegraph, item único de fonte específica, poção de retorno, DPS efetivo sob risco, spawn por zona, morte com equipados e loja catch-up) refinam critérios que já estavam definidos e não fecham nenhum critério parcial restante: catálogo, XP base, inimigos dos outros biomas do MVP, proteções de morte, preços e arte continuam parciais/em aberto como estavam. Justificativa histórica da recontagem anterior (73% → 81%, v1.6.0):
 
 - **Combate 80% → 90%:** as habilidades do Cavaleiro já estavam fechadas desde a v1.0.0 (o critério parcial estava defasado) e a v1.6.0 fechou janelas de DPS, margem de equivalência, DPS igual entre classes de ataque, duas mãos e o padrão único de armadura. Resta parcial a calibragem fina de combos e pesado.
 - **Itens 70% → 90%:** a fórmula de XP por contribuição fechou o critério parcial; o critério em aberto do catálogo virou parcial (o formato do catálogo está definido — 1 item por categoria, todas as raridades — mas os itens ainda não foram gerados).
@@ -16,12 +16,12 @@ Medição atualizada em docs v1.9.0 (2026-12-05), após a integração do branch
 
 | Pilar | Critérios | Progresso | Próxima decisão que faz avançar |
 | --- | --- | --- | --- |
-| [Primeira sessão](primeiros-dez-minutos.md) | 4/1/0 | **90%** | XP exato por nível e crescimento do jogador, para a curva virar conta |
-| [Combate, classes e progressão](../personagens/classes-e-personalizacao.md) | 4/1/0 | **90%** | Calibrar combos, pesado e passivos da árvore enxuta; crescimento do jogador por nível |
-| [Biomas, masmorras e cooperação](../fases/expedicoes-em-biomas.md) | 4/1/0 | **90%** | Fichas, drops e ataques da Floresta Negra e do gelo, bicho por bicho |
+| [Primeira sessão](primeiros-dez-minutos.md) | 4/1/0 | **90%** | Percurso fino da primeira sessão |
+| [Combate, classes e progressão](../personagens/classes-e-personalizacao.md) | 4/1/0 | **90%** | Calibrar combos, pesado e passivos da árvore enxuta |
+| [Biomas, masmorras e cooperação](../fases/expedicoes-em-biomas.md) | 5/0/0 | **100%** | MVP só Prado; Floresta Negra e gelo pós-MVP |
 | [Morte e persistência](../mecanicas/morte-e-retorno.md) | 4/1/0 | **90%** | Proteções de morte além da base nova (equipados ficam, mochila cai, poção de retorno) |
-| [Itens e recompensas](../itens/recompensas-de-combate.md) | 4/1/0 | **90%** | Gerar o catálogo pela fórmula; tipos e chance de encantamento |
-| [Hub, economia e social](../mundo/hub-e-vida-social.md) | 2/3/0 | **70%** | Preços e custo do item de portal, depois do catálogo |
+| [Itens e recompensas](../itens/recompensas-de-combate.md) | 5/0/0 | **100%** | Calibragem fina de valores em playtest |
+| [Hub, economia e social](../mundo/hub-e-vida-social.md) | 3/2/0 | **80%** | Fluxo social fino; maquinários da casa pós-MVP |
 | [Arte, mundo e áudio](../arte/referencias-visuais.md) | 1/3/1 | **50%** | Identidade visual e sonora, depois de fechar as mecânicas |
 
 ## Marcos de documentação
@@ -32,8 +32,8 @@ Os marcos são temas, não sequência — o marco 3 andou antes de o 2 fechar de
 | --- | --- | --- |
 | 1. Ciclo principal | Concluído | Percurso do portal inicial ao destino do primeiro drop, com retorno após a morte. [Exemplo de percurso](percurso.md#exemplo-de-percurso) |
 | 2. Combate e progressão | Quase fechado | Fichas, habilidades, movimentação, árvore, DPS efetivo sob risco e curva de nível definidos; falta calibragem fina. [Rodada 2](rodada-2-combate-e-classes.md) |
-| 3. Dano, loot e equipamentos | Em andamento | Tabela de loot, spawn, XP e poção com números fechados; falta gerar o catálogo, os preços e os tipos de encantamento. [Tese de balanceamento](balanceamento-geral.md) |
-| 4. Biomas, hub e apresentação | Em andamento | Hub e casa definidos, MVP com 3 biomas e listas de inimigos fechadas (147 bichos); faltam fichas/drops/ataques dos outros biomas e a arte. |
+| 3. Dano, loot e equipamentos | Quase fechado | Catálogo, preços, XP, poção e encantamentos com números fechados; falta calibragem fina. [Tese de balanceamento](balanceamento-geral.md) |
+| 4. Biomas, hub e apresentação | Em andamento | Hub e casa definidos, MVP só com o Prado e passada mob a mob fechada; Floresta Negra e gelo pós-MVP; falta a arte. |
 
 Arte vem depois de fechar mecânicas, inimigos, itens, balanceamento e biomas. Protótipo, MVP e implementação só depois da arte — nada de implementação por enquanto (docs v1.6.0).
 
@@ -41,12 +41,12 @@ Arte vem depois de fechar mecânicas, inimigos, itens, balanceamento e biomas. P
 
 | Pilar | Definidos | Parciais | Em aberto |
 | --- | --- | --- | --- |
-| Primeira sessão | Fluxo de criação e visita ao hub · Primeira expedição por portal público · Volta ao hub com item repetido e referência de preço · Portal de iniciante fixo e primeira vitória | Percurso fino e XP exato por nível | — |
-| Combate, classes e progressão | Comandos e habilidades equipadas · Movimentação por classe · Pontos, árvore e pré-requisitos · DPS efetivo sob risco, janelas e margem, duas mãos e armadura padrão único (v1.6.0–v1.7.0) | Calibragem de combos, pesado e crescimento por nível | — |
-| Biomas, masmorras e cooperação | Portais e teto de entrada · Dificuldade por distância e conjuntos · Duração e retorno · Liberação de mundos, spawn por zona com densidade, conjunto-setpiece, barra coletiva/minimapa, masmorra e listas dos 3 biomas (v1.6.0–v1.8.0) | Fichas, drops e ataques da Floresta Negra e do gelo | — |
+| Primeira sessão | Fluxo de criação e visita ao hub · Primeira expedição por portal público · Volta ao hub com item repetido e referência de preço · Portal de iniciante fixo e primeira vitória · XP exato por nível (v2.0.0) | Percurso fino | — |
+| Combate, classes e progressão | Comandos e habilidades equipadas · Movimentação por classe · Pontos, árvore e pré-requisitos · DPS efetivo sob risco, janelas e margem, duas mãos, armadura com percentuais e crescimento por nível (v1.6.0–v2.0.0) | Calibragem de combos e pesado | — |
+| Biomas, masmorras e cooperação | Portais e teto de entrada · Dificuldade por distância e conjuntos · Duração e retorno · Liberação de mundos, spawn por zona com densidade, conjunto-setpiece, barra coletiva/minimapa e masmorra · MVP só Prado com passada mob a mob (v2.0.0) | — | — |
 | Morte e persistência | Perda de itens e XP · Histórico de pontos · Morte com equipados retidos, mochila no chão e poção de retorno (v1.7.0) · Moeda e duração do saque | Proteções de morte | — |
-| Itens e recompensas | Saques por limiar e condições de XP · XP base e curva suave (v1.8.0) · Taxonomia, tabela de loot, item único de boss e craft básico · Loja de base, pacotes gambling/cosméticos e troca de tudo (v1.6.0–v1.8.0) | Catálogo gerado, preços e tipos de encantamento | — |
-| Hub, economia e social | Valor oficial, venda e troca item por item · Layout quadrado do hub e casa detalhada (v1.6.0) | Fluxo social fino · Preços e custo do portal · Maquinários da casa (pós-MVP) | — |
+| Itens e recompensas | Saques por limiar e condições de XP · XP base e exato · Taxonomia, tabela de loot, item único de boss e craft básico · Loja de base, pacotes e troca de tudo · Catálogo com multiplicadores, preços e encantamentos (v2.0.0) | — | — |
+| Hub, economia e social | Valor oficial, venda e troca item por item · Layout quadrado do hub e casa detalhada · Preços e custo do portal (v2.0.0) | Fluxo social fino · Maquinários da casa (pós-MVP) | — |
 | Arte, mundo e áudio | Direção de sprites em pixel art 2D e referência principal | Escala de leitura com câmera · Cena e paleta do primeiro bioma · Premissa genérica anotada (v1.6.0) | Direção sonora |
 
 [Pauta de decisões em aberto](decisoes-em-aberto.md) · [Tese de balanceamento geral](balanceamento-geral.md) · [Voltar à produção](producao.md)

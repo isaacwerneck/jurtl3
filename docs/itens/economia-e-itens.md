@@ -61,3 +61,5 @@ As categorias previstas para negociar incluem cosméticos, itens de casa, itens 
 ## Pacotes e loja de base (docs v1.8.0, 2026-12-05)
 
 Vale a definição de hoje, que resolve o conflito entre "pacote cosmético" e "pacote ofensivo/defensivo": **os dois existem, com papéis diferentes**. Loja avulsa só vende item de base; item forte só dropa de masmorra/boss. Pacote ofensivo/defensivo por classe é gambling com item básico e raridade aleatória (difícil vir forte, item de boss nunca), com alguns itens só de pacote; kit de poções, pacotes cosméticos de textura, de mobília e de personalização completam a lista, nem todos no MVP. Taxas e quantidades ficam para depois. A regra completa mora na [taxonomia de itens](taxonomia-de-itens.md) — aqui fica só o papel econômico: pacote é gasto de moeda sobrando, não substitui farm.
+
+**Atualização docs v2.0.0 (2026-12-05).** Preços fechados na [taxonomia](taxonomia-de-itens.md#rodada-docs-v200-2026-12-05): preço base por categoria, multiplicador de preço por raridade, faixas barata/cara, portal a 50 moedas e valores de materiais. Pacote é item básico com raridade aleatória, item de boss nunca e item específico só de pacote.

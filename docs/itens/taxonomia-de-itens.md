@@ -1,6 +1,6 @@
 ---
 estado: aprovado
-versao-docs: v1.8.0
+versao-docs: v2.0.0
 data-decisoes: 2026-12-05
 ---
 
@@ -136,7 +136,7 @@ Alguns itens só existem numa fonte — um boss ou uma masmorra específica — 
 
 ## Catálogo inicial, encantamentos e pacotes (docs v1.8.0, 2026-12-05)
 
-- **Composição do catálogo inicial:** 1 item por categoria, em todas as raridades — Mago: cajado, varinha, livro; Cavaleiro: espada de uma mão, espada de duas mãos, escudo; armadura leve/média/pesada por classe em cabeça, peito e parte de baixo; acessórios: algumas botas, aljava e equivalente do Cavaleiro nas costas, 10 anéis, 3 amuletos (mais cinto, acima); consumíveis: vida, mana, velocidade de movimento, velocidade de ataque, elixir, bomba, XP e retorno.
+- **Composição do catálogo inicial:** 1 item por categoria, em todas as raridades — Mago: cajado, varinha, livro; Cavaleiro: espada de uma mão, espada de duas mãos, escudo; armadura leve/média/pesada por classe em cabeça, peito e parte de baixo; acessórios: algumas botas, aljava e equivalente do Cavaleiro nas costas, 11 anéis, 3 amuletos (mais cinto, acima); consumíveis: vida, mana, velocidade de movimento, velocidade de ataque, elixir, bomba, XP e retorno.
 - **Geração por fórmula:** item comum é gerado por **base × multiplicador de raridade** (nome e atributo derivados), porque ~50 tipos × 8 raridades não fecham à mão. Só o item único de boss é feito à mão. Atributos por raridade e preços ainda faltam — são o próximo passo do catálogo.
 - **Encantamentos:** item pode vir com encantamento **ativo** (o jogador usa) ou **passivo** (funciona sozinho), de vários tipos, com força pela raridade e **% de chance de vir ou não** (probabilidade a definir). O encantamento entra **dentro do orçamento do item**, não soma por cima — senão vira power creep e quebra o DPS efetivo igual. Tipos de encantamento ficam para desenvolver depois, para dar variedade ao catálogo.
 - **Poção em % do máximo (substitui os valores fixos da v1.6.0):** vida Ruim cura **15% da vida máxima**, Normal **30%**, Incomum **50%**; mana igual, em % da mana máxima. **Cooldown de uso** (sugestão inicial de playtest: 10 s) para não virar spam. Em % ela não fica obsoleta quando a vida cresce com o nível. Degraus acima de Incomum seguem a mesma escada, a fechar no catálogo.
@@ -146,3 +146,31 @@ Alguns itens só existem numa fonte — um boss ou uma masmorra específica — 
 - **Outros pacotes:** kit de poções; cosméticos de textura por classe e mista; mobília por cômodo, papel de parede e chão; itens equipáveis de personalização do boneco. **Nem todos entram no MVP.** Taxas de drop, quantidades e conteúdo fino de cada pacote ficam para definir depois.
 - **Item único de boss:** cada boss tem **3 tipos de item só dele**, com raridades (ex.: boss de gelo com colete que defende dano de gelo, varinha de gelo e escudo de gelo), mais **2 texturas próprias e ~3 cosméticos**; alguns bosses com 1 a menos, dependendo. A lista por boss fica para o catálogo.
 - **Papel de embrulho:** só visual, sem atributo — aplica textura a qualquer equipável (já estava acima; reforçado aqui para não virar fonte de poder).
+
+## Rodada docs v2.0.0 (2026-12-05)
+
+### Armadura e poções
+- Leve: defesa −10%, movimento +10%, ataque +6%. Média: referência zero (0% nos três, sobre a defesa base da raridade). Pesada: defesa +20%, movimento −12%, ataque −8%.
+- Defesa do conjunto por raridade: Ruim 4%, Normal 7%, Incomum 11%, Raro 16%, Épico 22%, Lendário 29%, Mítico 37%; Único feito à mão, fora da escada. Teto de redução total: 50%, somando armadura + raça + encantamento.
+- Poção acima de Incomum: Raro 65%, Épico 80%, Lendário 100% do máximo; Mítico/Único não existe. Cooldown 10 s em todos os degraus. Acima de Incomum só drop/craft; a loja para no Incomum.
+
+### Catálogo, preços e materiais
+- Multiplicador de atributo por raridade: Ruim ×1,0; Normal ×1,45; Incomum ×2,1; Raro ×3,0; Épico ×4,3; Lendário ×6,2; Mítico ×9,0; Único à mão.
+- Preço base (Ruim): arma 100, peça de armadura 80, acessório 150, poção de vida/mana Ruim 10, Normal 25, Incomum 60, bomba Ruim 30 moedas. Faixa barata ×0,5, faixa cara ×2.
+- Multiplicador de preço por raridade: Ruim ×1, Normal ×2,5, Incomum ×6, Raro ×15, Épico ×40, Lendário ×100, Mítico ×250; Único não vende na loja.
+- Item de portal: 50 moedas (faixa barata 25, cara 100).
+- Materiais: essência 1, madeira 3, pele 4, carapaça 5, minério 8, material de upgrade 120 moedas.
+- Pacote: item básico com raridade aleatória; item de boss nunca; item específico só de pacote para motivar a compra.
+
+### Encantamentos
+- Variados e subdivididos por tipo de item (arma, armadura, acessório) e por classe (Mago, Cavaleiro), em ativo e passivo. Chance de vir e valor sobem com a raridade, sem empatar com habilidade nem outro item e dentro do teto total.
+- Chance de vir encantado: Ruim 5%, Normal 10%, Incomum 20%, Raro 30%, Épico 45%, Lendário 65%, Mítico 75%.
+- Elemental só no ataque básico, um por item. A bolsa de runas manda no elemento; encantamento elemental só aumenta o dano daquele elemento, não troca. Habilidade mantém o elemento dela.
+- Passivos incluem dano, crítico, perfuração, velocidade, defesa, vida, mana, regeneração, percepção menor dos inimigos e vampirismo em arma (cura pequena parte do dano, dentro do teto total).
+- Ativos-modelo: cordão cura % da vida no botão, bota dá velocidade, amuleto cura em área, anel recupera mana, arma explode.
+
+### Anéis, amuletos, botas e costas
+- 11 tipos de anel: dano físico, dano mágico, defesa física, defesa mágica, vida, mana, velocidade de ataque, velocidade de movimento, crítico, sorte e elemento. Sorte aumenta a chance de raridade maior no loot, com teto pequeno. Equipagem segue 5 numa mão por enquanto.
+- 3 amuletos únicos: Segundo fôlego (sobrevive a golpe fatal com 1 de vida, cooldown longo), Eco (repete a última habilidade com dano menor) e Âncora (marca um lugar e volta para ele no botão).
+- Botas: sem pulo no jogo; mini dash no lugar, mais velocidade, resistência a terreno e bota que congela a água embaixo para andar sobre ela sem nadar.
+- Costas: aljava (Arqueiro futuro), bolsa de runas (Mago) e estandarte (Cavaleiro), ditando recarga, velocidade e tipo do ataque básico conforme o padrão já fechado.

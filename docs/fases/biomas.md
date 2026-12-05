@@ -38,11 +38,11 @@ As regras de ambiente de Brasa, Geada e Pântano já estavam detalhadas em [Sist
 
 ## Escopo do MVP (docs v1.6.0, 2026-12-05)
 
-O MVP terá **só 3 biomas: Prado Verde (Campo Inicial), Floresta Negra e um bioma de gelo** (a Geada da lista acima). Os outros biomas aprovados (Cavernas Cavernosas, Pântano Molhado, Deserto Árido, Brasa) ficam para depois. Inimigos dos outros biomas entram **um bioma por vez, começando pela Floresta Negra**, reutilizando o padrão de variações.
+**Escopo revisto em docs v2.0.0 (2026-12-05): o MVP fica só com o Prado Verde (Campo Inicial).** Floresta Negra e o bioma de gelo ficam para depois do MVP, junto dos outros biomas aprovados (Cavernas Cavernosas, Pântano Molhado, Deserto Árido, Brasa). As listas abaixo ficam guardadas para quando entrarem, um bioma por vez, reutilizando o padrão de variações.
 
 ## Inimigos da Floresta Negra e do bioma de gelo (docs v1.8.0, 2026-12-05)
 
-Quantidade igual à do Prado nos 3 biomas do MVP: **38 normais, 10 minibosses (2 por família) e 1 boss por bioma — 147 bichos no total**. Listas de nomes/famílias aprovadas; fichas, drops e ataques ficam para a passada bicho por bicho.
+Quantidade igual à do Prado quando entrarem: **38 normais, 10 minibosses (2 por família) e 1 boss por bioma**. Listas de nomes/famílias aprovadas e guardadas para pós-MVP; fichas, drops e ataques ficam para a passada bicho por bicho de cada um.
 
 **Floresta Negra**
 

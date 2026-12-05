@@ -67,3 +67,5 @@ Janelas e margem foram fechadas em docs v1.6.0 (ver fim desta nota); as curvas p
 ## Teto total de bônus (docs v1.8.0; árvore incluída em docs v1.9.0, 2026-12-05)
 
 Raça, item, encantamento **e árvore** somam dentro de **um teto total único**: bônus de raça é pequeno e de utilidade, encantamento entra no orçamento do item e acessório empilhado (anéis, amuleto, cinto, costas, armadura) não decide o DPS sozinho. Passou do teto, quebra o DPS efetivo igual sob risco — é o que a calibragem confere sempre. O valor do teto sai junto com o catálogo, sem número inventado aqui.
+
+**Atualização docs v2.0.0 (2026-12-05).** Teto de redução total de 50% somando armadura + raça + encantamento; encantamento elemental só no básico e um por item, com a bolsa de runas mandando no elemento; sorte aumenta a chance de raridade maior no loot com teto pequeno. Números na [taxonomia de itens](../itens/taxonomia-de-itens.md#rodada-docs-v200-2026-12-05).
