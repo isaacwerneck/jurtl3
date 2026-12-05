@@ -44,7 +44,7 @@ Depois de definir o funcionamento de dano, resistência e crítico, documentar o
 
 ## Regra de DPS entre classes
 
-**Meta de balanceamento.** Builds com investimento ofensivo equivalente devem alcançar DPS total por alvo equivalente. Cada classe distribui seu dano entre ataques básicos, pesados, combos, habilidades e efeitos do equipamento. A equivalência vale para o conjunto da rotação.
+**Meta de balanceamento.** Builds com investimento ofensivo equivalente devem alcançar DPS **efetivo** por alvo equivalente sob risco comparável (docs v1.7.0). Cada classe distribui seu dano entre ataques básicos, pesados, combos, habilidades e efeitos do equipamento. A equivalência vale para o conjunto da rotação.
 
 **Cálculo.** O DPS total é a soma do dano aplicado durante a janela, dividida pela duração inteira da janela em segundos. Conte cada acerto e pulso de dano no momento em que ele ocorre, com crítico e mitigação conforme o cenário. Inclua no relógio a carga, a execução, a recuperação e as pausas da rotação. Respeite os custos, as recargas e a regeneração de recurso. Se a janela terminar durante um efeito, conte os pulsos que já acertaram.
 
@@ -56,10 +56,10 @@ Janelas e margem foram fechadas em docs v1.6.0 (ver fim desta nota); as curvas p
 
 [Voltar a Mecânicas](mecanicas.md)
 
-## Janelas, margem e DPS igual (docs v1.6.0, 2026-12-05)
+## Janelas, margem e DPS efetivo sob risco (docs v1.6.0; revisado em docs v1.7.0, 2026-12-05)
 
 - **Janela curta de 8 s** (rotação completa) e **janela sustentada de 30 s** (básico e habilidades), iguais para todas as classes em cada cenário.
 - **Margem de equivalência: ±10%.** Se uma classe de ataque der mais de 10% de DPS que outra em condições comparáveis, está desbalanceada e se ajusta.
-- **Todas as classes de ataque têm o mesmo DPS base e o mesmo DPS máximo** no nível máximo com os melhores itens — só mudam o estilo de jogo e a distribuição do dano entre básico, pesado e habilidades.
+- **DPS efetivo igual sob risco (docs v1.7.0, substitui a igualdade literal da v1.6.0):** classes de ataque miram o mesmo DPS base e o mesmo DPS máximo **efetivo** — ponderado por alcance, exposição e tempo real em alcance. Quem ataca de longe e seguro não iguala, em DPS de planilha, quem fica perto apanhando; a compensação vem de uptime, defesa, controle e utilidade. O detalhamento dinâmico dessa ponderação fica para a calibragem.
 - Classes de **suporte, tanque, efeito de grupo e cura têm DPS menor** de propósito; ficam para depois do MVP, com a mecânica anotada para aprofundar.
 - A consolidação com HP/dano dos inimigos, loot, spawn, XP, poções, armadura e curva de nível está na [tese de balanceamento geral](../producao/balanceamento-geral.md).

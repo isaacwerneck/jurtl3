@@ -6,7 +6,7 @@ O roadmap acompanha a **definição da documentação de design**. Cada critéri
 
 **81% de definição geral**, com 28,5 pontos em 35 critérios. A coluna de critérios traz as contagens na ordem **definidos / parciais / em aberto**.
 
-Medição atualizada em docs v1.6.0 (2026-12-05), após a segunda passada de leitura de todos os arquivos, a arrumação e as decisões das Listas A e B. Justificativa da recontagem (73% → 81%):
+Medição atualizada em docs v1.7.0 (2026-12-05), após a pesquisa do Realm of the Mad God e a revisão de balanceamento. **Recontagem v1.7.0: 81% mantidos (28,5/35), sem inflar** — as decisões do Realm (loot por limiar, barra coletiva com minimapa, conjunto-setpiece, boss de evento com fases/telegraph, item único de fonte específica, poção de retorno, DPS efetivo sob risco, spawn por zona, morte com equipados e loja catch-up) refinam critérios que já estavam definidos e não fecham nenhum critério parcial restante: catálogo, XP base, inimigos dos outros biomas do MVP, proteções de morte, preços e arte continuam parciais/em aberto como estavam. Justificativa histórica da recontagem anterior (73% → 81%, v1.6.0):
 
 - **Combate 80% → 90%:** as habilidades do Cavaleiro já estavam fechadas desde a v1.0.0 (o critério parcial estava defasado) e a v1.6.0 fechou janelas de DPS, margem de equivalência, DPS igual entre classes de ataque, duas mãos e o padrão único de armadura. Resta parcial a calibragem fina de combos e pesado.
 - **Itens 70% → 90%:** a fórmula de XP por contribuição fechou o critério parcial; o critério em aberto do catálogo virou parcial (o formato do catálogo está definido — 1 item por categoria, todas as raridades — mas os itens ainda não foram gerados).
@@ -19,7 +19,7 @@ Medição atualizada em docs v1.6.0 (2026-12-05), após a segunda passada de lei
 | [Primeira sessão](primeiros-dez-minutos.md) | 4/1/0 | **90%** | XP base por bicho e XP por nível, para a curva virar conta |
 | [Combate, classes e progressão](../personagens/classes-e-personalizacao.md) | 4/1/0 | **90%** | Calibrar combos e pesado; crescimento do jogador por nível |
 | [Biomas, masmorras e cooperação](../fases/expedicoes-em-biomas.md) | 4/1/0 | **90%** | Inimigos da Floresta Negra, depois o bioma de gelo (MVP com 3 biomas) |
-| [Morte e persistência](../mecanicas/morte-e-retorno.md) | 4/1/0 | **90%** | Proteções de morte: quais entram e como se combinam |
+| [Morte e persistência](../mecanicas/morte-e-retorno.md) | 4/1/0 | **90%** | Proteções de morte além da base nova (equipados ficam, mochila cai, poção de retorno) |
 | [Itens e recompensas](../itens/recompensas-de-combate.md) | 4/1/0 | **90%** | Gerar o catálogo (1 item por categoria, todas as raridades) |
 | [Hub, economia e social](../mundo/hub-e-vida-social.md) | 2/3/0 | **70%** | Preços e custo do item de portal, depois do catálogo |
 | [Arte, mundo e áudio](../arte/referencias-visuais.md) | 1/3/1 | **50%** | Identidade visual e sonora, depois de fechar as mecânicas |
@@ -31,7 +31,7 @@ Os marcos são temas, não sequência — o marco 3 andou antes de o 2 fechar de
 | Marco | Situação | Entrega que fecha a etapa |
 | --- | --- | --- |
 | 1. Ciclo principal | Concluído | Percurso do portal inicial ao destino do primeiro drop, com retorno após a morte. [Exemplo de percurso](percurso.md#exemplo-de-percurso) |
-| 2. Combate e progressão | Quase fechado | Fichas, habilidades, movimentação, árvore, DPS igual e curva de nível definidos; falta calibragem fina. [Rodada 2](rodada-2-combate-e-classes.md) |
+| 2. Combate e progressão | Quase fechado | Fichas, habilidades, movimentação, árvore, DPS efetivo sob risco e curva de nível definidos; falta calibragem fina. [Rodada 2](rodada-2-combate-e-classes.md) |
 | 3. Dano, loot e equipamentos | Em andamento | Tabela de loot, spawn e fichas com números fechados; falta gerar o catálogo e os preços. [Tese de balanceamento](balanceamento-geral.md) |
 | 4. Biomas, hub e apresentação | Em andamento | Hub e casa definidos, MVP com 3 biomas; faltam inimigos dos outros biomas do MVP e a arte. |
 
@@ -42,10 +42,10 @@ Arte vem depois de fechar mecânicas, inimigos, itens, balanceamento e biomas. P
 | Pilar | Definidos | Parciais | Em aberto |
 | --- | --- | --- | --- |
 | Primeira sessão | Fluxo de criação e visita ao hub · Primeira expedição por portal público · Volta ao hub com item repetido e referência de preço · Portal de iniciante fixo e primeira vitória | Percurso fino e XP base por bicho | — |
-| Combate, classes e progressão | Comandos e habilidades equipadas · Movimentação por classe · Pontos, árvore e pré-requisitos · DPS igual, janelas e margem, duas mãos e armadura padrão único (v1.6.0) | Calibragem de combos, pesado e crescimento por nível | — |
-| Biomas, masmorras e cooperação | Portais e teto de entrada · Dificuldade por distância e conjuntos · Duração e retorno · Liberação de mundos, spawn blindado e masmorra (v1.6.0) | Inimigos e drops da Floresta Negra e do bioma de gelo | — |
-| Morte e persistência | Perda de itens e XP · Histórico de pontos · Renascimento com item básico que escala com o nível (v1.6.0) · Moeda e duração do saque | Proteções de morte | — |
-| Itens e recompensas | Saques e condições de XP · Fórmula de XP por contribuição (v1.6.0) · Taxonomia, tabela de loot e craft básico · Loja rotativa, pacotes e troca de tudo (v1.6.0) | Catálogo gerado e preços | — |
+| Combate, classes e progressão | Comandos e habilidades equipadas · Movimentação por classe · Pontos, árvore e pré-requisitos · DPS efetivo sob risco, janelas e margem, duas mãos e armadura padrão único (v1.6.0–v1.7.0) | Calibragem de combos, pesado e crescimento por nível | — |
+| Biomas, masmorras e cooperação | Portais e teto de entrada · Dificuldade por distância e conjuntos · Duração e retorno · Liberação de mundos, spawn por zona, conjunto-setpiece, barra coletiva/minimapa e masmorra (v1.6.0–v1.7.0) | Inimigos e drops da Floresta Negra e do bioma de gelo | — |
+| Morte e persistência | Perda de itens e XP · Histórico de pontos · Morte com equipados retidos, mochila no chão e poção de retorno (v1.7.0) · Moeda e duração do saque | Proteções de morte | — |
+| Itens e recompensas | Saques por limiar e condições de XP · Fórmula de XP por contribuição (v1.6.0) · Taxonomia, tabela de loot, item único de fonte específica e craft básico · Loja catch-up rotativa, pacotes e troca de tudo (v1.6.0–v1.7.0) | Catálogo gerado e preços | — |
 | Hub, economia e social | Valor oficial, venda e troca item por item · Layout quadrado do hub e casa detalhada (v1.6.0) | Fluxo social fino · Preços e custo do portal · Maquinários da casa (pós-MVP) | — |
 | Arte, mundo e áudio | Direção de sprites em pixel art 2D e referência principal | Escala de leitura com câmera · Cena e paleta do primeiro bioma · Premissa genérica anotada (v1.6.0) | Direção sonora |
 

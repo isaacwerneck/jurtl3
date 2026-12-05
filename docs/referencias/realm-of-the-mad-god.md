@@ -1,5 +1,5 @@
 ---
-estado: ideia
+estado: aprovado
 tags:
   - referencia
   - game-design
@@ -64,3 +64,11 @@ Os momentos favoritos relatados pelo autor estão em [Sensações a preservar](s
 Os pontos escolhidos pelo autor entram na [proposta do jogo](../../context.md). As ideias em elaboração podem ganhar fichas em [Mecânicas](../mecanicas/mecanicas.md), [Mundo](../mundo/mundo.md), [Fases e mapas](../fases/fases.md) e [Arte](../arte/arte.md).
 
 [Voltar ao índice](../indice.md)
+
+## Pesquisa e decisões adotadas (docs v1.7.0, 2026-12-05)
+
+Pesquisa feita a pedido do Isaac em wikis, documentos oficiais da DECA, fórum e gameplay no YouTube (Steam evitada). Achados centrais: spawn **não** é constante ao redor do jogador — é população por zona/bioma + setpieces que respawnam, com densidade/tipo por distância; loot pessoal (soulbound) por limiar de contribuição, sem a chance subir acima dele; objetivo coletivo mensurável (Realm Score) alimentado por qualquer atividade; bosses com fases por % de HP, adds e telegraphs; DPS deliberadamente desigual, compensado por alcance/risco/utilidade. Drop rates, limiar soulbound exato e caps numéricos de spawn não são oficiais — são estimativas da comunidade e não foram copiados como número.
+
+O que o Jurtl3 adotou ou reconsiderou a partir disso está registrado nas notas de cada sistema (loot por limiar, barra coletiva/minimapa, conjunto-setpiece, boss de evento, item único de fonte específica, poção de retorno, DPS efetivo sob risco, spawn por zona, morte com equipados, loja catch-up) e conferido na [tese de balanceamento geral](../producao/balanceamento-geral.md). Este resumo substitui a task futura de estudar o Realm; o relatório completo da pesquisa fica fora do repo.
+
+Fontes principais: [Realm Rework (oficial)](https://remaster.realmofthemadgod.com/?p=4108) · [Adaptive HP Scaling (oficial)](https://remaster.realmofthemadgod.com/?p=3326) · [Wikipedia](https://en.wikipedia.org/wiki/Realm_of_the_Mad_God) · [Fandom — The Realm](https://realmofthemadgod.fandom.com/wiki/The_Realm)

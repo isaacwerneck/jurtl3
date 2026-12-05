@@ -15,7 +15,7 @@ Atingir o mínimo dá direito ao **XP do inimigo e ao saque individual**. A fór
 ## Saque público e individual
 
 - **Saquinho público (docs v1.3.0, 2026-12-05, MVP).** Tem o melhor drop do encontro: **1 item**, e qualquer jogador pode pegá-lo. O loot caído fica no chão até o portal encerrar (docs v1.1.0, 2026-12-05).
-- **Saquinho individual (docs v1.3.0, 2026-12-05, MVP).** Cada jogador elegível recebe o próprio, com **pelo menos 1 item**. Somente o destinatário pode recolher esse saque. O saquinho desaparece quando é recolhido.
+- **Saquinho individual (docs v1.3.0; limiar revisado em docs v1.7.0).** Cada jogador que passou do limiar de contribuição recebe o próprio, com **pelo menos 1 item**, e **só o dono vê e recolhe**. Acima do limiar, dano extra **não aumenta** a chance — ninguém rouba loot só dando mais dano. O saquinho desaparece quando é recolhido.
 
 Um saque individual pode ter mais de um item e combinar equipamento, poções, cosméticos e outras categorias. Os inimigos e chefes terão tabelas próprias. A quantidade de itens além do mínimo e as probabilidades serão detalhadas quando esses encontros forem criados.
 
@@ -40,3 +40,9 @@ Os itens têm tipo e raridade. Quando pertencerem a um conjunto, exibem essa inf
 ## Fórmula de XP por contribuição (docs v1.6.0, 2026-12-05)
 
 **XP individual = XP base do bicho × (dano causado / vida máxima)**, contando só quem passou do mínimo já decidido (5% normal, 10% miniboss, 15% boss). O XP passivo de party (0,5% por jogador, docs v1.3.0) continua como está. O XP base de cada bicho ainda falta — depende da curva de nível (ver [balanceamento geral](../producao/balanceamento-geral.md)).
+
+## Loot do boss e item único de fonte específica (docs v1.7.0)
+
+- Quem deu **≥15%** do dano no boss entra no sorteio do **loot pessoal** (bag que só ele vê); acima do limiar a chance não sobe.
+- Cai também **1 bag pública com o melhor drop**, que qualquer jogador pode pegar, mesmo quem não bateu.
+- **Item único de fonte específica:** alguns itens só dropam de um boss ou masmorra específica, com chance baixa — motivo para farmar aquele lugar. Quais itens e de onde: definir depois, no catálogo.

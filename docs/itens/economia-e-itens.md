@@ -52,3 +52,8 @@ As categorias previstas para negociar incluem cosméticos, itens de casa, itens 
 - **Vender qualquer coisa, sempre** (a 50% do preço de compra, docs v1.3.0).
 - **Preços e custo do item de portal:** definir depois do catálogo, em 3 faixas (barato, médio, caro) para o Isaac escolher. Sem catálogo, fixar número seria inventar.
 - **Troca entre jogadores: tudo, sem exceção** (docs v1.6.0 — substitui a elegibilidade parcial anterior). A moeda continua intransferível: a troca é item por item.
+
+## Loja como catch-up e poção de retorno (docs v1.7.0)
+
+- A loja rotativa de 12 horas é **catch-up e cosmético**: ajuda quem está atrasado com item básico e cosmético, mas **item forte só dropa de boss e masmorra** — a loja não substitui o loot direcionado, senão ninguém precisa farmar.
+- **Poção de retorno** pode ser comprada na loja ou craftada (craft meio chatinho, mas vale mais a pena); todo mundo começa com 3. Regra de uso em [Morte e retorno](../mecanicas/morte-e-retorno.md); receita e preço ficam para o catálogo.

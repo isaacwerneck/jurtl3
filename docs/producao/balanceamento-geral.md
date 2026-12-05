@@ -1,19 +1,19 @@
 ---
 estado: em definição
-versao-docs: v1.6.0
+versao-docs: v1.7.0
 data-decisoes: 2026-12-05
 ---
 
 # Tese de balanceamento geral
 
-Consolidação (docs v1.6.0, 2026-12-05) de como as peças já aprovadas se encaixam. Esta nota **não cria número novo**: ela junta os números que moram nas notas de cada sistema, mostra as contas que eles implicam e aponta onde ainda falta número. Valores marcados como iniciais são para playtest.
+Consolidação (docs v1.6.0; revisada em docs v1.7.0, 2026-12-05, após a pesquisa do Realm of the Mad God) de como as peças já aprovadas se encaixam. Esta nota **não cria número novo**: ela junta os números que moram nas notas de cada sistema, mostra as contas que eles implicam e aponta onde ainda falta número. Valores marcados como iniciais são para playtest.
 
 **Objetivo de ritmo:** gameplay média para lenta. Portal de ~40 minutos, meta do chefe em ~30 minutos focados com ~10 de folga, e nível ~30–35 (talvez 40) em 10–12 horas de jogo.
 
-## 1. DPS igual entre classes de ataque
+## 1. DPS efetivo igual sob risco entre classes de ataque
 
 - Âncora nível 1: básico de arma Ruim ≈ **20 DPS por alvo** (Mago 19,36; Cavaleiro 19,80). Rotação de 8 s: Mago 21,48 DPS, Cavaleiro 21,63 DPS — diferença de ~0,7%. Números em [Balanceamento inicial](balanceamento-inicial.md).
-- Regra: **mesmo DPS base e mesmo DPS máximo** (nível máximo, melhores itens) para todas as classes de ataque; muda o estilo e a distribuição. Janela curta de **8 s**, sustentada de **30 s**, margem de equivalência **±10%**. Suporte/tanque/cura têm DPS menor, pós-MVP. [Dano e defesas](../mecanicas/dano-e-defesas.md)
+- Regra (v1.7.0, substitui a igualdade literal): **mesmo DPS efetivo base e máximo sob risco comparável** — alcance, exposição e tempo em alcance entram na conta. A âncora de ~20 DPS nível 1 continua valendo como ordem de grandeza; o que muda é que DPS de planilha igual com alcance diferente **não** é mais o critério, porque a classe segura dominaria. A ponderação dinâmica fica para a calibragem, sem número novo aqui. Janela curta de **8 s**, sustentada de **30 s**, margem de equivalência **±10%**. Suporte/tanque/cura têm DPS menor, pós-MVP. [Dano e defesas](../mecanicas/dano-e-defesas.md)
 - Consequência: nenhum item do catálogo futuro pode quebrar o teto — item melhor muda *como* o dano sai (área, ritmo, efeito), e o orçamento total continua o mesmo entre classes comparáveis. É isso que o catálogo (1 item por categoria, todas as raridades) precisa respeitar ao ser gerado.
 
 ## 2. HP e dano dos inimigos contra esse DPS
@@ -33,16 +33,16 @@ Valores nível 1 em [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inici
 
 ## 3. Spawn e meta do chefe no portal de 40 minutos
 
-- Spawn constante em anel fora da visão, grupos de 3–12, conjuntos de 15–25 com chance de 25%/40%/55% (perto/meio/longe), miniboss no conjunto 15%/30%/50%, masmorra ao matar conjunto 35%. [Encontros e masmorras](../fases/encontros-e-masmorras.md)
+- **População por zona + conjunto-setpiece com respawn em outro lugar** (v1.7.0, substitui o spawn constante em anel): grupos de 3–12, conjuntos de 15–25 com chance de 25%/40%/55% (perto/meio/longe), miniboss no conjunto 15%/30%/50%, masmorra ao matar conjunto 35%. [Encontros e masmorras](../fases/encontros-e-masmorras.md)
 - Meta: **75 pontos por jogador** (T1=1, T2=2, T3=3, miniboss=10, conjunto=15, chefe de masmorra=25; dentro da masmorra, metade, exceto o chefe).
-- Conta de sanidade: um jogador solo matando tier 1 a cada ~3 s de combate, com deslocamento e grupos maiores no caminho, acumula pontos numa ordem de grandeza compatível com fechar 75 em ~30 minutos focados — principalmente porque conjuntos (15 pontos) e minibosses (10) aceleram a meta quando aparecem, e a chance deles sobe com a distância. O gargalo desenhado é o risco de ir longe, não a falta de bicho.
-- O que falta calibrar: teto de bichos ativos por player e o tempo de respawn da região limpa. Sem esses dois, a conta acima é ordem de grandeza, não garantia.
+- Conta de sanidade: os pontos e os tempos de matar **não mudaram** na v1.7.0, então a ordem de grandeza continua — 75 em ~30 minutos focados, com conjuntos (15) e minibosses (10) acelerando. O que muda é a **fonte** dos bichos: sem spawn em anel, a densidade por zona precisa entregar bicho suficiente no caminho; se a zona for rala demais, a meta atrasa por falta de alvo, não por risco. Por isso densidade por zona e teto de ativos viram os dois números a calibrar no playtest, e a barra coletiva com marcos (25/50/75/100%) dá leitura do ritmo sem exigir alvo específico.
+- O que falta calibrar: densidade por zona, teto de bichos ativos por player/zona e tempo de respawn da região limpa/conjunto. Sem eles, a conta acima é ordem de grandeza, não garantia.
 
 ## 4. Loot: raridade sobe com risco, não com sorte solta
 
 - Base por tier × nível do mundo (×1 a ×3) × distância (×1 a ×2). [Tabela de loot](../itens/tabela-de-loot.md)
 - Exemplo do desenho: Incomum de tier 1 vai de 5% (perto, mundo baixo) a 20% (longe, mundo 25). O primeiro item Incomum — a primeira vitória — é alcançável no primeiro miniboss (tier 3: 40% Incomum na base), sem depender de sorte rara.
-- Mítico e Único ficam fora da tabela base, para fontes especiais ainda não definidas.
+- Mítico e Único ficam fora da tabela base; item único de fonte específica (v1.7.0) é a reserva aprovada. Loot pessoal é por limiar de contribuição e a chance **não sobe** acima dele — em grupo grande, o risco econômico é a garantia de pelo menos 1 item por elegível multiplicar itens; o topo continua probabilístico e a bag pública é 1 só, o que segura a inflação. Se o playtest mostrar inundação, o ajuste é na garantia, não no limiar.
 
 ## 5. XP e curva de nível
 
@@ -58,7 +58,7 @@ Valores nível 1 em [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inici
 
 ## 7. Economia: o que já fecha e o que não fecha
 
-- Fecha: venda a 50%, loja rotativa de 12 em 12 horas com composição garantida, pacotes fixos, troca de tudo item por item, moeda intransferível e que não se perde na morte.
+- Fecha: venda a 50%, loja rotativa de 12 em 12 horas como **catch-up/cosmético** (item forte só de boss/masmorra, v1.7.0), pacotes fixos, troca de tudo item por item, moeda intransferível e que não se perde na morte. Morte mais leve (equipados ficam, mochila cai) reduz a destruição de itens da economia — compensado pela queda da mochila, pela perda de 20% de XP e pelo custo da poção de retorno; se o estoque inflar, o ajuste é preço/craft, não voltar ao drop de 100%.
 - Não fecha: **preços, custo do item de portal e valor dos materiais**. A decisão foi definir depois do catálogo, em 3 faixas — então hoje não existe conta de "quantas expedições pagam um baú", que é justamente o primeiro objetivo do jogador. Esse é o buraco econômico principal.
 
 ## 8. Onde ainda falta número (sem inventar)
@@ -68,7 +68,11 @@ Valores nível 1 em [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inici
 3. **XP base por bicho e XP por nível** — para a curva 30–40 em 10–12 h virar conta.
 4. **Crescimento do DPS/HP do jogador por nível** — para acompanhar os +15% por nível do mundo dos inimigos.
 5. **Percentuais de armadura** (velocidade e defesa por peso) e os degraus restantes da tabela de poções.
-6. **Teto de bichos ativos por player** e tempo de respawn da região limpa.
+6. **Densidade por zona, teto de bichos ativos** e tempo de respawn da região limpa/conjunto.
 7. **Chance de raridade maior na compra** — mecânica aprovada, probabilidades a aprofundar.
 
 [Roadmap](roadmap.md) · [Decisões em aberto](decisoes-em-aberto.md) · [Balanceamento inicial](balanceamento-inicial.md)
+
+## 9. Revisão v1.7.0 (Realm of the Mad God) — o que foi conferido
+
+As decisões da pesquisa foram conferidas contra esta tese e **não quebram os números-âncora**: DPS ~20 nível 1, tempos de matar por tier, meta de 75 pontos em portal de ~40 min, loot por risco e curva lenta (nível 30–40 em 10–12 h) continuam como estavam. O que mudou foi regra, não número: DPS virou efetivo sob risco, spawn virou população por zona, morte ficou mais leve (equipados ficam) com poção de retorno como saída custosa, e o loot pessoal ganhou limiar sem escalada de chance. Os riscos novos são de calibragem — densidade por zona, garantia de item por elegível em grupo grande e inflação por morte mais leve — e estão apontados nas seções 3, 4 e 7, sem número inventado.

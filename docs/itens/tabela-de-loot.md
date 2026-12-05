@@ -1,6 +1,6 @@
 ---
 estado: aprovado
-versao-docs: v1.6.0
+versao-docs: v1.7.0
 data-decisoes: 2026-12-05
 ---
 
@@ -24,7 +24,7 @@ Padrão aprovado em docs v1.5.0 (2026-12-05, MVP). A raridade do drop **não é 
 | Tier 3 (miniboss) | — | 40% | 40% | 18% | 2% | — |
 | Boss | — | — | 40% | 40% | 18% | 2% |
 
-Raridades do projeto (8): Ruim, Normal, Incomum, Raro, Épico, Lendário, Mítico, Único. Mítico e Único não entram na tabela base — são reservados para fontes especiais, a definir.
+Raridades do projeto (8): Ruim, Normal, Incomum, Raro, Épico, Lendário, Mítico, Único. Mítico e Único não entram na tabela base — são reservados para fontes especiais. Desde a v1.7.0, item único de fonte específica (só de um boss/masmorra, chance baixa) é a forma aprovada dessa reserva; a lista fica para o catálogo.
 
 ## Multiplicador por nível do mundo
 

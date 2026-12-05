@@ -6,20 +6,20 @@ estado: aprovado
 
 ## Regra base no bioma e na masmorra
 
-1. Ao morrer, o personagem derruba **100% dos itens que carrega**, incluindo equipamento e inventário, no local da morte. Qualquer jogador pode recolher o saque. A representação pode ser um saquinho ou uma lápide.
+1. Ao morrer, o personagem derruba **mochila e inventário** no local da morte; **os itens equipados ficam com ele** (docs v1.7.0 — substitui a regra de derrubar 100% incluindo equipamento). Qualquer jogador pode recolher o saque caído. A representação pode ser um saquinho ou uma lápide. Itens no baú da casa estão sempre seguros.
 2. Ele perde **20% do XP total acumulado no momento da morte**. Por exemplo, um personagem com 10.000 XP fica com 8.000 XP.
 3. O nível passa a corresponder ao XP restante. Se cair de nível, perde os pontos, habilidades e demais vantagens que os níveis perdidos concederam. Os pontos distribuídos são retirados do atributo ou da habilidade em que foram aplicados.
-4. O mesmo personagem volta ao hub com a progressão restante e recebe o item primário básico da classe. Os itens deixados na [casa](../mundo/casa-do-jogador.md) ficam disponíveis para se reequipar.
+4. O mesmo personagem volta ao hub com a progressão restante e **com os itens equipados** — não há arma básica de renascimento (docs v1.7.0). Os itens deixados na [casa](../mundo/casa-do-jogador.md) ficam disponíveis.
 
-**Moeda na morte (docs v1.1.0, 2026-12-05, MVP).** A moeda **não** se perde na morte — fica com o jogador. A morte já derruba 100% dos itens carregados e tira 20% do XP total.
+**Moeda na morte (docs v1.1.0, 2026-12-05, MVP).** A moeda **não** se perde na morte — fica com o jogador. A morte já derruba mochila e inventário e tira 20% do XP total.
 
 **Duração do saque (docs v1.1.0, 2026-12-05, MVP).** O loot caído fica no chão até o portal encerrar. Qualquer jogador pode recolher o saque enquanto o bioma estiver ativo; ao encerrar, o que ficou no chão some junto com a instância.
 
-## Item primário no renascimento
+## Equipados no renascimento (docs v1.7.0)
 
-Cada classe tem um item primário básico que o personagem recebe em todo renascimento. Ele tem dano base e um pequeno bônus de acordo com o nível restante. Se o personagem morrer no nível 30 e voltar no 25, recebe o item básico com o bônus calculado para o nível 25. O valor desse bônus fica para o balanceamento.
+O personagem renasce no hub com os itens que estavam equipados. Não recebe item primário básico de renascimento — essa regra foi substituída na v1.7.0, junto com o fim do drop de 100%. O que cai é mochila e inventário; o baú da casa é storage seguro.
 
-O item de recuperação tem raridade **Ruim** e oferece os ataques básico e pesado da classe. É uma [varinha simples](../personagens/mago.md) para o Mago e uma [espada de uma mão](../personagens/cavaleiro.md) para o Cavaleiro. [Escala de raridades](../itens/raridades-e-compatibilidade.md)
+**Poção de retorno (docs v1.7.0).** Saída de emergência: todo mundo começa com **3**; pode ser comprada ou craftada (craft meio chatinho, mas vale mais a pena que comprar — receita e preço a definir no catálogo). Só pode tomar **fora de combate**; volta ao hub em **6 segundos**; se tomar dano forte, o efeito cancela na hora.
 
 ## Pontos concedidos por nível
 
@@ -29,7 +29,7 @@ Cada ponto fica associado ao nível que o concedeu e, depois de aplicado, ao atr
 
 | Proteção | Efeito proposto |
 | --- | --- |
-| Item equipado de perda parcial | Perder apenas 50% dos itens carregados ao morrer. |
+| Proteção de mochila | Reduzir ou impedir a queda de parte da mochila/inventário (equipados já ficam, docs v1.7.0). |
 | Encantamento de preservação | O item encantado permanece com o jogador após a morte. A ideia é permitir até dois itens com esse encantamento por inventário. |
 | Item equipado de proteção de XP | Reduzir a perda de 20% para 10% do XP total. |
 | Totem de reviver | Impedir que uma morte se concretize. |
@@ -46,4 +46,4 @@ Encantamentos, acessórios como colares e anéis e possíveis perks entram na di
 
 ## Perder nível de mundo (docs v1.6.0, 2026-12-05)
 
-Ao cair de nível e ficar abaixo do exigido, **o mundo tranca de novo, mas o progresso fica salvo** — ao recuperar o nível, o mundo reabre sem refazer o caminho. O item primário básico de renascimento **escala com o nível atual** do personagem (arma Ruim daquele nível, não sempre nível 1); o valor exato do bônus segue no balanceamento.
+Ao cair de nível e ficar abaixo do exigido, **o mundo tranca de novo, mas o progresso fica salvo** — ao recuperar o nível, o mundo reabre sem refazer o caminho. Desde a v1.7.0 não há item básico de renascimento: os equipados ficam com o personagem.

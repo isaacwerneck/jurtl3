@@ -1,6 +1,6 @@
 ---
 estado: aprovado
-versao-docs: v1.6.0
+versao-docs: v1.7.0
 data-decisoes: 2026-12-05
 ---
 
@@ -64,6 +64,7 @@ Inspiração: Terraria, Minecraft, Skyrim e outros jogos. Todas com raridades.
 - Elixir
 - Bomba
 - Poção de XP — mais rara
+- Poção de retorno — volta ao hub fora de combate (docs v1.7.0; regra em [Morte e retorno](../mecanicas/morte-e-retorno.md))
 
 ## Material de craft
 
@@ -128,3 +129,7 @@ Cosmético — não muda dano nem defesa, só a aparência.
 - **Personalização:** **1 slot de costas para equipável** (mochila, aljava, bolsa de runas, estandarte) **+ 2 slots cosméticos difíceis separados** (asa, auréola — só visual raro). Cosmético não compete com poder no mesmo slot.
 - **Poções (valores iniciais):** vida Ruim cura **20 HP**, vida Normal cura **50 HP**, mana Ruim restaura **15 de mana**; preço segue a escada de raridade. Os demais degraus da tabela de poções ainda faltam.
 - **Craft (receitas básicas, na mesa de craft da casa):** poção de vida Ruim = 3 essências verdes; poção de mana Ruim = 3 essências de orvalho; poção de velocidade de movimento = 3 essências amarelas + 1 pele; poção de XP = o craft mais difícil do jogo (essências de todas as cores + item raro de boss).
+
+## Item único de fonte específica (docs v1.7.0)
+
+Alguns itens só existem numa fonte — um boss ou uma masmorra específica — e não dropam de qualquer bicho nem vendem na loja. A lista de quais itens e de onde fica para o catálogo.
