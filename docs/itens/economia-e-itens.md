@@ -15,11 +15,20 @@ Uma expedição pode render XP, dinheiro e itens que o jogador já tem ou que se
 
 Os pacotes foram propostos com dinheiro do jogo. Equipamentos mais caros dão uma meta para juntar moeda e criam motivo para negociar. Fica em aberto se alguma aquisição exigirá troca ou se negociar será uma maneira de chegar nela. O [item que abre uma expedição](../fases/expedicoes-em-biomas.md) também entra como gasto em moeda do jogo, com a intenção de ser acessível e ainda ter peso na escolha.
 
-Também ficam em aberto os locais de venda, a elegibilidade de itens específicos, a expansão da mochila e o conteúdo dos pacotes.
+Também ficam em aberto os locais de venda, a elegibilidade de itens específicos e a expansão da mochila.
 
 O jogador pode guardar itens na casa antes de partir. A [regra de morte na masmorra](../mecanicas/morte-e-retorno.md) explica a perda do que ele carrega e as opções de proteção propostas.
 
 Há dois itens de redistribuição que podem ser encontrados ou comprados. Um devolve os pontos de atributo. O outro devolve os pontos investidos na árvore de habilidades. Preço e fontes de obtenção ficam para o catálogo. [Reset e perda de nível](../personagens/sistema-de-classes.md#reset-e-perda-de-nível)
+
+## Loja (docs v1.3.0, 2026-12-05, MVP)
+
+- **Os itens ainda não foram gerados.** Quando forem gerados, cada item será distribuído para drops, loja, pacotes etc.
+- A loja tem **itens individuais** e **itens que só se conseguem em pacote** — esses só no pacote. Itens individuais às vezes também podem vir no pacote.
+- Os itens podem ser **comprados e vendidos**. A venda é a **50% do preço de compra**.
+- **Pacotes aprovados (5):** Mago Ofensivo, Mago Defensivo, Cavaleiro Ofensivo, Cavaleiro Defensivo e Poções.
+- Os itens individuais da loja são **poções e itens avulsos**.
+- **Preços dos itens e custo do item de portal ainda pendentes** — dependem da geração dos itens.
 
 ## Primeiro item repetido
 

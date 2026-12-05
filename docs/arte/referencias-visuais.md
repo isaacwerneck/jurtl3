@@ -27,7 +27,7 @@ Usar como base as proporções, silhuetas e cores da primeira imagem e testar a 
 
 ## Cena de referência
 
-**Estudo proposto.** Montar uma cena original com um personagem, dois inimigos de silhuetas diferentes, um saque e um disparo no trecho inicial de um bioma colorido. Um pequeno conjunto temático pode aparecer ao fundo como destino opcional, com forma e silhueta reconhecíveis à distância. A paleta e o tema desse primeiro bioma seguem em aberto.
+**Estudo proposto.** Montar uma cena original com um personagem, dois inimigos de silhuetas diferentes, um saque e um disparo no trecho inicial de um bioma colorido. Um pequeno conjunto temático pode aparecer ao fundo como destino opcional, com forma e silhueta reconhecíveis à distância. O tema do primeiro bioma está definido em docs v1.3.0 (2026-12-05): Prado Verde, o Campo Inicial; a paleta segue em aberto.
 
 Na escala da câmera escolhida, conferir se é fácil localizar o próprio personagem, reconhecer os inimigos e enxergar o disparo. Depois, testar se a antecipação do ataque é perceptível em movimento e se o ponto de interesse se destaca sem disputar atenção com o combate.
 

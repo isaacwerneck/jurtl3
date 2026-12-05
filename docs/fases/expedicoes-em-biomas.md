@@ -4,7 +4,7 @@ estado: brainstorm
 
 # Expedições procedurais e portais
 
-A [área de biomas do hub](../mundo/hub-e-vida-social.md) concentra dois caminhos para sair em expedição. O jogador pode abrir um portal por iniciativa própria ou usar um portal público aberto pelo servidor.
+A [área de biomas do hub](../mundo/hub-e-vida-social.md) concentra dois caminhos para sair em expedição. O jogador pode abrir um portal por iniciativa própria ou usar um portal público aberto pelo servidor. Os biomas aprovados para o MVP estão em [Biomas](biomas.md).
 
 ## Portal aberto por um jogador
 
@@ -19,7 +19,7 @@ A primeira expedição começa por um portal público disponível na ala de biom
 
 **Exemplo do brainstorm.** Com 100 jogadores e média de nível 40, o servidor poderia abrir três biomas aleatórios com níveis de referência 20, 40 e 60. Quantidade de pessoas, número de portais e faixas são valores de exemplo.
 
-**Portal de iniciante fixo (docs v1.1.0, 2026-12-05, MVP).** Sempre há pelo menos um portal público de iniciante, de nível 1 a 25, fora da rotação da média do servidor — mesmo quando a média está alta. Se ele fechar cedo, renasce na hora; os outros só na próxima rotação. Mais portais vão sendo adicionados conforme os players ficam online.
+**Portal de iniciante fixo (docs v1.1.0, 2026-12-05, MVP).** Sempre há pelo menos um portal público de iniciante, de nível 1 a 25, fora da rotação da média do servidor — mesmo quando a média está alta. Se ele fechar cedo, renasce na hora; os outros só na próxima rotação. Mais portais vão sendo adicionados conforme os players ficam online. O destino do portal de iniciante é o **Campo Inicial (Prado Verde)**, o bioma iniciante. [Biomas](biomas.md)
 
 ## Liberação de mundos (docs v1.1.0, 2026-12-05, MVP)
 

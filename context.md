@@ -10,7 +10,7 @@ Este documento reúne a proposta e as regras que orientam o projeto. As fichas e
 | Ideia em uma frase | Um RPG de ação online em que você cria um personagem do seu jeito, explora regiões cada vez mais desafiadoras e usa o que encontra para evoluir, negociar e construir um lugar seu no mundo. |
 | Papel e objetivo do jogador | Montar um personagem que combine com seu estilo, avançar com outros jogadores ou seguir sua própria rota e decidir o que fazer com as recompensas de cada expedição. |
 | Experiência que o jogo deve oferecer | Criar um personagem com o seu estilo, sentir que está ficando mais forte a cada trecho e encontrar surpresas pelo caminho. Veja as [sensações a preservar](docs/referencias/sensacoes-a-preservar.md). |
-| Gênero, perspectiva e plataforma | RPG de ação online em 2D, top-down, com movimento em WASD, zoom ajustável e rotação da câmera em Q/E. Plataforma em aberto. |
+| Gênero, perspectiva e plataforma | RPG de ação online em 2D, top-down, com movimento em WASD, zoom ajustável e rotação da câmera em Q/E. PC primeiro (docs v1.3.0, 2026-12-05). |
 | Referências e aspectos de interesse | [Realm of the Mad God](docs/referencias/realm-of-the-mad-god.md) é a referência inicial para variedade de escolhas, progressão perceptível durante a exploração e cooperação espontânea. |
 | Direção visual e sonora | Pixel art 2D guiada pela primeira imagem de referência, com silhuetas distintas, cores próprias por personagem e variações de tom. Movimento com ciclo curto de dois quadros como alvo e ataques rápidos com preparação visível. Paleta de ambiente e áudio em aberto. [Referências visuais](docs/arte/referencias-visuais.md) |
 
@@ -24,11 +24,11 @@ O retorno ao hub faz parte da expedição. Um equipamento que sobrou pode virar 
 
 ## Regras e progressão
 
-**Direção do brainstorm.** A moeda mencionada na proposta é dinheiro do jogo, obtido no combate e na venda de itens. A progressão tem uma rota principal entre mundos com bloqueios por nível e abre caminhos, masmorras e destinos opcionais ao longo do percurso. Depois do hub, a primeira área de combate é um bioma de iniciante com vida, cor e movimento, que coloca o jogador para atacar e esquivar logo cedo.
+**Direção do brainstorm.** A moeda mencionada na proposta é dinheiro do jogo, obtido no combate e na venda de itens. A progressão tem uma rota principal entre mundos com bloqueios por nível e abre caminhos, masmorras e destinos opcionais ao longo do percurso. Depois do hub, a primeira área de combate é o Campo Inicial (Prado Verde), bioma de iniciante com vida, cor e movimento, que coloca o jogador para atacar e esquivar logo cedo.
 
 **Decisões em aberto.** A [pauta de decisões](docs/producao/decisoes-em-aberto.md) reúne as pontas soltas e a ordem sugerida para fechar a primeira saída, o conteúdo e o hub.
 
-**Expedições em biomas.** O iniciante usa um portal público. O servidor renova a rotação a cada hora em torno do nível médio dos jogadores. Também é possível abrir um portal com um item. O teto inicial de entrada é um bioma até 25 níveis acima do personagem. A distância da entrada aumenta o risco e uma meta coletiva libera o chefe final. Cada expedição dura até uma hora ou até a derrota do chefe. O combate oferece saque público, com XP e saque individual condicionados ao mínimo de dano. [Expedições](docs/fases/expedicoes-em-biomas.md) · [Recompensas](docs/itens/recompensas-de-combate.md)
+**Expedições em biomas.** O iniciante usa um portal público. O servidor renova a rotação a cada hora em torno do nível médio dos jogadores. Também é possível abrir um portal com um item. O teto inicial de entrada é um bioma até 25 níveis acima do personagem. A distância da entrada aumenta o risco e uma meta coletiva libera o chefe final. Cada expedição dura ~40 minutos ou até a derrota do chefe (docs v1.1.0, 2026-12-05 — antes era 1 hora). O combate oferece saque público, com XP e saque individual condicionados ao mínimo de dano. [Expedições](docs/fases/expedicoes-em-biomas.md) · [Recompensas](docs/itens/recompensas-de-combate.md)
 
 **Combate.** Todas as classes atacam à distância. WASD move, o mouse mira, o clique esquerdo usa o ataque básico e o direito usa o pesado, que exige carga e gasta mana. As teclas de 1 a 9 acionam habilidades desbloqueadas. Dano físico, mágico e a proteção contra críticos orientam os perfis de armas, armaduras e inimigos. [Controles](docs/mecanicas/controles-e-combate.md) · [Tipos de dano e defesas](docs/mecanicas/dano-e-defesas.md)
 
@@ -42,4 +42,4 @@ O retorno ao hub faz parte da expedição. Um equipamento que sobrou pode virar 
 
 ## Decisões técnicas
 
-A escolha da plataforma e da tecnologia está em aberto. [Tecnologia](docs/tecnologia/tecnologia.md)
+**Decisão docs v1.3.0 (2026-12-05, MVP):** PC primeiro, Phaser 4 + Colyseus + Node/TypeScript + MongoDB, tudo gratuito e open source; arte no Aseprite; construção 100% com IA, pedacinho por pedacinho. [Tecnologia](docs/tecnologia/tecnologia.md)

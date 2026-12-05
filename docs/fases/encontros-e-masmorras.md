@@ -18,29 +18,31 @@ Um conjunto ocupa um espaço pequeno e reúne cenário e inimigos do mesmo tema.
 
 A masmorra é um espaço com **progresso linear**: o grupo avança por um caminho, com bichos espalhados pelo caminho, e no final encontra um **boss**, com recompensas e loot.
 
-No decorrer do caminho até o boss há **vasos**, cada um com chance de soltar um destes resultados:
+No decorrer do caminho até o boss há **vasos**, cada um com chance de soltar um destes resultados (docs v1.3.0, 2026-12-05, MVP):
 
-- drop básico;
-- vida;
-- mana;
-- pouco dinheiro;
-- bicho (um inimigo que sai do vaso);
-- armadilha.
+- drop básico — **40%**;
+- vida — **20%**;
+- mana — **20%**;
+- pouco dinheiro — **10%**;
+- bicho (um inimigo que sai do vaso) — **5%**;
+- armadilha — **5%**.
 
-Também pode haver **alguns baús e um miniboss** no caminho, dependendo — do que depende ainda está a definir. As probabilidades e quantidades dos vasos ainda não estão definidas.
+Os itens de vasos (e de baús) melhoram com o nível.
+
+Também pode haver **baús** no caminho (docs v1.3.0, 2026-12-05, MVP): só em masmorras **acima do nível 10** — antes disso, nenhum. São de **0 a 3 espalhados no corredor, mais o baú final, no máximo 4 no total**; a quantidade não muda com o nível, e encontrá-los é para ser difícil. O loot do baú do corredor é normalmente só um item mediano do nível, com uma chance bem baixa de um item bom; um item relevante só vem no **baú final**.
+
+Também pode haver **um miniboss** no caminho — do que depende ter miniboss na masmorra ainda está a definir.
 
 ## Da descoberta ao retorno
 
 1. Durante a exploração, o jogador encontra um conjunto, como um navio ocupado por piratas.
 2. Ao concluir o encontro, há uma chance de o chefe ou miniboss deixar uma entrada para uma masmorra do mesmo tema.
 3. Dentro da masmorra, o grupo enfrenta os inimigos e o chefe final. A sequência proposta é derrotar o chefe, pegar o loot e liberar a porta de saída.
-4. A partir da liberação da saída, a masmorra tem **60 segundos** até encerrar. Quem ainda estiver dentro é retirado ao final da contagem.
+4. **Saída em grupo (docs v1.3.0, 2026-12-05, MVP).** Quando o boss cai, a saída abre por **60 segundos**. Quem não sair volta ao hub sozinho quando o tempo acaba, sem perder nada além do que já tinha.
 
 ## Destino da saída
 
-- **Bioma ativo.** Ao usar a porta de saída ou quando a contagem da masmorra acaba, o jogador volta ao ponto exato do bioma em que entrou na masmorra.
+- **Bioma ativo.** Ao usar a porta de saída dentro dos 60 segundos, o jogador volta ao ponto exato do bioma em que entrou na masmorra. Se os 60 segundos acabarem com o jogador ainda dentro, ele volta ao hub sozinho (docs v1.3.0, 2026-12-05 — esta regra substitui a anterior, que devolvia ao ponto do bioma também no fim da contagem).
 - **Bioma encerrado.** Se a expedição acabar enquanto o jogador estiver na masmorra, a masmorra encerra junto e ele volta direto ao hub, mesmo se ainda estiver no meio do encontro. O [encerramento do bioma](expedicoes-em-biomas.md#duração-e-acesso) tem prioridade sobre a contagem de 60 segundos.
-
-Fica em aberto qual evento inicia a contagem de saída em grupo se os jogadores pegarem o loot em momentos diferentes.
 
 [Voltar a Fases e mapas](fases.md)

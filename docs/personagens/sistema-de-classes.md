@@ -1,6 +1,6 @@
 ---
 estado: proposta
-versao-docs: v1.1.0
+versao-docs: v1.3.0
 data-decisoes: 2026-12-05
 ---
 
@@ -20,7 +20,9 @@ Cada classe tem seus próprios valores base, uma árvore de habilidades e opçõ
 - **Nós obrigatórios por trecho (docs v1.1.0, 2026-12-05, MVP).** Trechos mistos, mesma quantidade em todas as classes: **1, 3, 2, 4** — 10 nós obrigatórios no total até completar a primeira árvore. Com 1 ponto na criação e +1 por nível, a primeira habilidade (2 pontos) chega no nível 2 e sobram pontos para nós opcionais até o nível 40.
 - **Nós específicos por classe.** O Mago pode ter mana, dano mágico, absorção de dano mágico, dano de fogo ou gelo e ganhos menores de vida. O Cavaleiro pode ter vida, dano com espada longa ou de uma mão e defesa com escudo.
 - **Escolhas dentro das habilidades.** Uma habilidade pode abrir caminhos de melhoria alternativos. Algumas escolhas se excluem e dão origem a builds diferentes.
-- **Estrutura compartilhada.** Todas as classes têm a mesma quantidade de nós até a primeira habilidade e a mesma quantidade em cada trecho correspondente entre habilidades. Um trecho pode ter tamanho diferente de outro. Os efeitos dos nós e as habilidades variam por classe. **Decisão docs v1.0.0 (2026-12-04): os números de nós por trecho ficam mistos — a quantidade é a mesma em todas as classes, trecho a trecho, e os conteúdos dos nós variam por classe. Decisão docs v1.1.0 (2026-12-05): os trechos têm 1, 3, 2 e 4 nós obrigatórios.** Os custos de cada caminho estão fechados acima; pré-requisitos específicos de cada nó ainda precisam ser desenhados.
+- **Estrutura compartilhada.** Todas as classes têm a mesma quantidade de nós até a primeira habilidade e a mesma quantidade em cada trecho correspondente entre habilidades. Um trecho pode ter tamanho diferente de outro. Os efeitos dos nós e as habilidades variam por classe. **Decisão docs v1.0.0 (2026-12-04): os números de nós por trecho ficam mistos — a quantidade é a mesma em todas as classes, trecho a trecho, e os conteúdos dos nós variam por classe. Decisão docs v1.1.0 (2026-12-05): os trechos têm 1, 3, 2 e 4 nós obrigatórios.**
+- **Pré-requisitos dos nós (docs v1.3.0, 2026-12-05, MVP).** Cada nó pede só o nó anterior e o nível do trecho, sem item.
+- **Perda de nível e trava da habilidade (docs v1.3.0, 2026-12-05, MVP).** Se o personagem perder nível e cair abaixo do nível do trecho, a habilidade **trava até recuperar o nível, sem perder o ponto**.
 
 ## Equipando habilidades
 
@@ -46,7 +48,7 @@ Os níveis são alvos de ritmo. O desbloqueio depende dos pontos disponíveis, d
 
 A alocação é fixa até usar um item de reset. Há um item para devolver os pontos de atributo e outro para devolver os pontos investidos na árvore. Eles podem ser encontrados ou comprados e cada um afeta seu próprio saldo.
 
-Ao cair de nível, perde-se o que foi concedido pelos níveis perdidos. O histórico de aplicação identifica o destino dos pontos para desfazer as alocações correspondentes. Ao refazer os pontos de atributo ou da árvore, continua valendo o saldo concedido pelos níveis atuais do personagem. [Morte e retorno](../mecanicas/morte-e-retorno.md)
+Ao cair de nível, perde-se o que foi concedido pelos níveis perdidos. O histórico de aplicação identifica o destino dos pontos para desfazer as alocações correspondentes. Ao refazer os pontos de atributo ou da árvore, continua valendo o saldo concedido pelos níveis atuais do personagem. **Exceção (docs v1.3.0, 2026-12-05, MVP):** a habilidade de um trecho cujo nível foi perdido não perde o ponto investido — ela trava até o nível ser recuperado. [Pré-requisitos e trava acima](#pontos-e-caminhos-da-árvore) [Morte e retorno](../mecanicas/morte-e-retorno.md)
 
 ## Atributos compartilhados
 

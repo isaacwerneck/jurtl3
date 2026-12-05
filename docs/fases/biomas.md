@@ -1,0 +1,36 @@
+---
+estado: proposta
+versao-docs: v1.3.0
+data-decisoes: 2026-12-05
+---
+
+# Biomas aprovados para o MVP
+
+Biomas são os destinos das expedições: mapas procedurais temporários abertos por portais do hub, cada um com superfícies e elemento ambiente próprios no [sistema emergente](../mecanicas/sistemas-emergentes.md). A lista abaixo é o que está aprovado para o MVP (docs v1.3.0, 2026-12-05). Nomes, temas e superfícies estão fechados; **inimigos de cada bioma, com seus drops, ficam para decidir depois, bioma por bioma**.
+
+## Campo Inicial — o bioma iniciante
+
+- **Tema:** Prado Verde.
+- **Superfícies:** grama verde e madeira. Bioma de aprendizado, sem elemento ambiente agressivo: o lugar para aprender a andar, atacar e esquivar antes de encarar os biomas com regras de ambiente.
+- **Destino:** é para onde leva o portal de iniciante fixo (nível 1–25), fora da rotação da média do servidor. [Expedições e portais](expedicoes-em-biomas.md)
+- **Primeira vitória (docs v1.3.0, 2026-12-05, MVP):** derrotar o primeiro miniboss e voltar ao hub com o primeiro item Incomum.
+
+## Os outros biomas aprovados
+
+| Bioma | Superfícies e elemento ambiente | Regra ambiente (sistema emergente) |
+| --- | --- | --- |
+| **Floresta Negra** | Grama densa e madeira, escuro, monstros escondidos entre as árvores | O fogo se espalha rápido — e pode queimar o jogador também. |
+| **Cavernas Cavernosas** | Pedra e cristal, corredores fechados, pouca luz | Inimigos de pedra resistem a dano físico e são fracos a magia. |
+| **Pântano Molhado** | Água rasa e lama, tudo molhado | Raio vira choque em área; gelo congela a água e forma pontes; inimigos anfíbios não conduzem raio. |
+| **Deserto Árido** | Areia e pedra chamuscada, calor ambiente | Fogo dura mais; água some rápido na areia; inimigos de fogo resistem a Queimando; poças são raras. |
+| **Brasa** | Grama seca, madeira, manchas de óleo — o bioma do fogo puro | Calor ambiente: Queimando dura +1 s; chuva nunca cai; aceiros de pedra chamuscada e poças de água (Molhado). |
+| **Geada** | Água, gelo e neve | Frio ambiente: Molhado vira Congelado se não secar; Congelado quebra por 2×; braseiros são o único lugar quente seguro. |
+
+As regras de ambiente de Brasa, Geada e Pântano já estavam detalhadas em [Sistemas emergentes](../mecanicas/sistemas-emergentes.md#5-biomas--superfícies-como-dial-de-dificuldade-proposta); as de Floresta Negra, Cavernas Cavernosas e Deserto Árido estão definidas nesta tabela. Números exatos de propagação e duração são valores iniciais para playtest.
+
+## O que fica para depois
+
+- Inimigos de cada bioma, com seus drops — a decidir depois, bioma por bioma.
+- Quais biomas entram em cada mundo e em que ordem de progressão — depende da liberação de mundos por nível. [Expedições e portais](expedicoes-em-biomas.md)
+
+[Voltar a Fases e mapas](fases.md) · [Expedições e portais](expedicoes-em-biomas.md) · [Sistemas emergentes](../mecanicas/sistemas-emergentes.md)

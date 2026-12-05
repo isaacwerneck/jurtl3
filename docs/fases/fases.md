@@ -10,6 +10,7 @@ Descreva a experiência que cada área deve provocar e como ela pode ser testada
 
 ## Notas da seção
 
+- [Biomas aprovados](biomas.md)
 - [Progressão do mapa](progressao-do-mapa.md)
 - [Entrada nos mundos e nas masmorras](acesso-a-mundos-e-masmorras.md)
 - [Expedições procedurais e portais](expedicoes-em-biomas.md)

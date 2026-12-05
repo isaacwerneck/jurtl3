@@ -128,6 +128,8 @@ Biomas procedurais (via portais do hub) devem diferir *só* na mistura padrão d
 
 **Hub como ferramenta de legibilidade:** como a morte no Jurtl3 derruba os itens carregados e custa 20% do XP, experimentar num bioma é *caro*. O pátio de treino do hub, portanto, não é um mimo — é o dispositivo de justiça que deixa o jogador aprender a química sem pagar a penalidade de morte por isso. Colocar a tabela de interação numa parede do hub (no mundo: um bestiário / quadro do alquimista) para as regras serem descobertas *antes* do jogador arriscar uma run.
 
+**Biomas aprovados para o MVP (docs v1.3.0, 2026-12-05):** a lista de biomas e suas superfícies está em [Biomas](../fases/biomas.md) — Campo Inicial (Prado Verde, bioma iniciante), Floresta Negra, Cavernas Cavernosas, Pântano Molhado, Deserto Árido, Brasa e Geada. As regras de ambiente de Brasa, Geada e Pântano desta seção continuam valendo; Tempestade segue como proposta, sem bioma aprovado ainda.
+
 ## 6. Anti-dominância, justiça e legibilidade — travas concretas (proposta)
 
 - **Um status primário por ator, só renovar, tetos duros:** Queimando ≤ 4 s, Congelado ≤ 3 s, Chocado ≤ 2 s, Molhado ≤ 6 s, Lento ≤ 4 s.
