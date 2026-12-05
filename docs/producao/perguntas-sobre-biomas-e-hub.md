@@ -6,6 +6,8 @@ estado: brainstorm
 
 Registro das perguntas levantadas após a [rodada original](perguntas-da-proposta.md). A sequência de trabalho está reunida na [pauta de decisões em aberto](decisoes-em-aberto.md).
 
+> **Decisões docs v1.1.0 (2026-12-05, MVP):** as perguntas de iniciante, sorteio e raridade, entrada em grupo, portais públicos e meta e recompensa abaixo foram respondidas — portal de iniciante fixo (nível 1–25) com mais portais conforme os players ficam online; mundo liberado por nível individual ou média da party; contribuição mínima de 5%/10%/15%; meta do chefe de 75 pontos por jogador, com normal tier 1/2/3 valendo 1/2/3, miniboss 10, conjunto 15 e chefe de masmorra 25; portal de ~40 min. Detalhes em [Expedições](../fases/expedicoes-em-biomas.md).
+
 | Tema | Pergunta | Decisão que sai da resposta |
 | --- | --- | --- |
 | Iniciante e custo | Como manter pelo menos um portal público elegível para iniciantes quando a média do servidor é alta? Quantas saídas comuns devem pagar um item para abrir outro portal? | Definir a oferta para iniciantes e uma meta de acessibilidade para o preço. |

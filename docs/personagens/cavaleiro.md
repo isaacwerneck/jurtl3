@@ -1,7 +1,7 @@
 ---
 estado: aprovado-mvp
-versao-docs: v1.0.0
-data-decisoes: 2026-12-04
+versao-docs: v1.1.0
+data-decisoes: 2026-12-05
 ---
 
 # Cavaleiro
@@ -34,13 +34,13 @@ Os coeficientes abaixo usam o dano regular de uma onda básica como referência 
 
 O jogador escolhe uma opção para equipar. As três propostas entram: Arrancada Curta, Passo Lateral e Avanço em Guarda. **Só uma pode ficar equipada por vez**, podendo ir no X e ser trocada.
 
-| Opção | Como funciona | Quando usar |
-| --- | --- | --- |
-| **Arrancada curta** | Um dash rápido na direção escolhida. É o deslocamento mais longo das três opções. | Abrir distância de uma horda ou alcançar outra posição para atirar. |
-| **Passo lateral** | Um deslocamento menor, para a esquerda ou direita em relação à mira. Você continua olhando e mirando para o mesmo lugar. | Sair da linha de um disparo reto sem perder a mira no inimigo. |
-| **Avanço em guarda** | Um avanço curto e mais lento para frente, com redução de dano durante o movimento. A postura usa a arma equipada. | Atravessar um trecho sob pressão ou recuperar terreno enquanto aceita parte do dano. |
+| Opção | Como funciona | Quando usar | Mana / recarga |
+| --- | --- | --- | --- |
+| **Arrancada curta** | Um dash rápido na direção escolhida. É o deslocamento mais longo das três opções. | Abrir distância de uma horda ou alcançar outra posição para atirar. | 6 / 6 s |
+| **Passo lateral** | Um deslocamento menor, para a esquerda ou direita em relação à mira. Você continua olhando e mirando para o mesmo lugar. | Sair da linha de um disparo reto sem perder a mira no inimigo. | 4 / 5 s |
+| **Avanço em guarda** | Um avanço curto e mais lento para frente, com redução de dano durante o movimento. A postura usa a arma equipada. | Atravessar um trecho sob pressão ou recuperar terreno enquanto aceita parte do dano. | 6 / 8 s |
 
-Distâncias, custos e recargas de movimento poderão ser definidos após escolher quais opções entram — as três já entraram, então esses números ficam para o balanceamento do MVP.
+Custos e recargas aprovados em docs v1.1.0 (2026-12-05, MVP). Distâncias exatas ficam para o playtest.
 
 ## Progressão e referência de dano
 

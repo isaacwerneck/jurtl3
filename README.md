@@ -1,6 +1,6 @@
 # Jurtl3
 
-**Versão da documentação: docs v1.0.0 (2026-12-04) — pré-alfa, só documentação.**
+**Versão da documentação: docs v1.1.0 (2026-12-05) — pré-alfa, só documentação.**
 **Versão do jogo: nenhuma ainda.** Veja o [versionamento](docs/producao/versionamento.md).
 
 Jurtl3 é um RPG de ação online com visão de cima e pixel art 2D. Você cria um personagem, escolhe como evoluir sua classe e parte do hub para biomas procedurais compartilhados. Quanto mais se afasta da entrada, mais perigosos ficam os encontros. Dá para seguir sozinho, encontrar outros jogadores no caminho ou entrar com eles numa masmorra descoberta durante a expedição.

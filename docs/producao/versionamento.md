@@ -1,6 +1,6 @@
 # Versionamento do Jurtl3
 
-Versão atual da documentação: **docs v1.0.0** (2026-12-04)
+Versão atual da documentação: **docs v1.1.0** (2026-12-05)
 Versão atual do jogo: **pré-alfa — só documentação, sem jogo jogável ainda**
 
 ## Duas versões separadas
@@ -37,4 +37,5 @@ A versão do jogo só avança quando há uma build. Decisão no papel não sobe 
 
 | Versão da documentação | Data | O que fechou |
 | --- | --- | --- |
+| docs v1.1.0 | 2026-12-05 | Números do Marco 2 fechados para o MVP: custos e recargas das habilidades do Mago, custos e recargas de movimentação das duas classes, nós obrigatórios por trecho 1, 3, 2, 4 com 1 ponto de árvore na criação, crítico base 1,5× com 5% + 1% por Destreza (proteção reduz o dano extra), regeneração só fora de combate. Perguntas 7–10 respondidas: portal de iniciante fixo com mais portais conforme os players ficam online, liberação de mundo por nível individual ou média da party, loot até o portal encerrar e moeda que não se perde na morte, contribuição mínima 5%/10%/15%, portal de ~40 min e meta do chefe de 75 pontos por jogador. |
 | docs v1.0.0 | 2026-12-04 | Primeira versão versionada. Cavaleiro aprovado para o MVP: 4 habilidades e melhorias, Guarda e Réplica abrindo a árvore, movimentação com as 3 opções (só 1 equipada, no X), nós da árvore mistos, ordem do Mago após o Orbe livre para embaralhar, árvores com o mesmo número de nós por trecho em todas as classes, todas as habilidades equipáveis juntas nos slots 1–9 com mini-inventário. |

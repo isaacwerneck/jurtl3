@@ -35,6 +35,6 @@ O maior dano por golpe e, no caso da onda do Cavaleiro, a área dão valor ao ga
 
 A esquiva comum vem do posicionamento com WASD. A proposta dá a cada classe duas ou três habilidades de movimentação para escolher uma, como teleporte ou aumento de velocidade para o Mago. No Cavaleiro, as três opções entram — Arrancada Curta, Passo Lateral e Avanço em Guarda — e só uma fica equipada por vez.
 
-Os pesados e as habilidades usam mana. O Mago tem uma reserva maior que a do Cavaleiro. Custos por ação, recargas e os requisitos de cada combo na árvore ficam para o balanceamento. [Sistema de classes](../personagens/sistema-de-classes.md)
+Os pesados e as habilidades usam mana. O Mago tem uma reserva maior que a do Cavaleiro. Custos e recargas das habilidades e de movimentação estão fechados no [balanceamento inicial](../producao/balanceamento-inicial.md#custos-e-recargas-das-habilidades--docs-v110-2026-12-05-mvp). A regeneração de vida e mana só acontece fora de combate. [Regeneração](../mecanicas/dano-e-defesas.md#regeneração-fora-de-combate) · [Sistema de classes](../personagens/sistema-de-classes.md)
 
 [Voltar a Mecânicas](mecanicas.md)

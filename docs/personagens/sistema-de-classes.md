@@ -1,7 +1,7 @@
 ---
 estado: proposta
-versao-docs: v1.0.0
-data-decisoes: 2026-12-04
+versao-docs: v1.1.0
+data-decisoes: 2026-12-05
 ---
 
 # Sistema de classes e evolução
@@ -15,10 +15,12 @@ Cada classe tem seus próprios valores base, uma árvore de habilidades e opçõ
 ## Pontos e caminhos da árvore
 
 - **3 pontos de atributo por nível ganho.** Podem ser distribuídos entre os atributos. Os valores base continuam próprios de cada classe.
-- **1 ponto de árvore por nível.** Pode pagar nós passivos, habilidades ativas, combos ou melhorias. Um caminho pode passar por nós pequenos antes de chegar a uma habilidade. Capacidade de inventário, mana, velocidade e dano de uma família de armas são exemplos de nós menores.
+- **1 ponto de árvore por nível, mais 1 ponto de árvore na criação.** O personagem começa com 1 ponto de árvore. Pode pagar nós passivos, habilidades ativas, combos ou melhorias. Um caminho pode passar por nós pequenos antes de chegar a uma habilidade. Capacidade de inventário, mana, velocidade e dano de uma família de armas são exemplos de nós menores.
+- **Custos da árvore (docs v1.1.0, 2026-12-05, MVP).** Uma habilidade custa **2 pontos** e uma melhoria custa **2 pontos**. Cada nó obrigatório custa **1 ponto**.
+- **Nós obrigatórios por trecho (docs v1.1.0, 2026-12-05, MVP).** Trechos mistos, mesma quantidade em todas as classes: **1, 3, 2, 4** — 10 nós obrigatórios no total até completar a primeira árvore. Com 1 ponto na criação e +1 por nível, a primeira habilidade (2 pontos) chega no nível 2 e sobram pontos para nós opcionais até o nível 40.
 - **Nós específicos por classe.** O Mago pode ter mana, dano mágico, absorção de dano mágico, dano de fogo ou gelo e ganhos menores de vida. O Cavaleiro pode ter vida, dano com espada longa ou de uma mão e defesa com escudo.
 - **Escolhas dentro das habilidades.** Uma habilidade pode abrir caminhos de melhoria alternativos. Algumas escolhas se excluem e dão origem a builds diferentes.
-- **Estrutura compartilhada.** Todas as classes têm a mesma quantidade de nós até a primeira habilidade e a mesma quantidade em cada trecho correspondente entre habilidades. Um trecho pode ter tamanho diferente de outro. Os efeitos dos nós e as habilidades variam por classe. **Decisão docs v1.0.0 (2026-12-04): os números de nós por trecho ficam mistos — a quantidade é a mesma em todas as classes, trecho a trecho, e os conteúdos dos nós variam por classe.** Os custos de cada caminho ainda precisam ser fechados.
+- **Estrutura compartilhada.** Todas as classes têm a mesma quantidade de nós até a primeira habilidade e a mesma quantidade em cada trecho correspondente entre habilidades. Um trecho pode ter tamanho diferente de outro. Os efeitos dos nós e as habilidades variam por classe. **Decisão docs v1.0.0 (2026-12-04): os números de nós por trecho ficam mistos — a quantidade é a mesma em todas as classes, trecho a trecho, e os conteúdos dos nós variam por classe. Decisão docs v1.1.0 (2026-12-05): os trechos têm 1, 3, 2 e 4 nós obrigatórios.** Os custos de cada caminho estão fechados acima; pré-requisitos específicos de cada nó ainda precisam ser desenhados.
 
 ## Equipando habilidades
 
@@ -38,7 +40,7 @@ A habilidade de movimentação é a exceção: **só uma pode ficar equipada por
 | Por volta do 35 | Quarta habilidade disponível para adquirir. |
 | 40 | Referência para completar a primeira árvore de classe. |
 
-Os níveis são alvos de ritmo. O desbloqueio depende dos pontos disponíveis, dos requisitos de nível e do caminho escolhido. Para que um nó de 2 pontos seja comprável no nível 2, o personagem precisa ter 2 pontos de árvore disponíveis até lá. Se houver um nó obrigatório pago antes, o caminho custa mais. Ainda é preciso fechar o saldo do nível 1 e os custos de cada caminho.
+Os níveis são alvos de ritmo. O desbloqueio depende dos pontos disponíveis, dos requisitos de nível e do caminho escolhido. O personagem começa com 1 ponto de árvore, então uma habilidade de 2 pontos é comprável no nível 2; se houver um nó obrigatório pago antes, o caminho custa mais.
 
 ## Reset e perda de nível
 

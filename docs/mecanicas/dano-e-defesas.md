@@ -6,7 +6,7 @@ estado: em definição
 
 - **Dano físico, ligado à Força.** A onda da espada do Cavaleiro é o exemplo inicial.
 - **Dano mágico, ligado à Inteligência.** O projétil da varinha do Mago é o exemplo inicial. A relação entre efeitos elementais e dano mágico será definida no catálogo.
-- **Crítico.** A Destreza influencia a chance e o dano crítico. Haverá uma proteção própria contra crítico. Fica em aberto se ela diminui a chance de sofrer o crítico, o dano extra recebido ou ambos.
+- **Crítico (docs v1.1.0, 2026-12-05, MVP).** Dano base de **1,5×**, chance de **5% + 1% por ponto de Destreza**. A proteção própria contra crítico reduz o dano extra recebido, não a chance de sofrer o crítico.
 - **Perfis de defesa.** Armaduras de jogadores e inimigos podem proteger mais contra dano físico, mágico ou crítico. Inimigos podem ter resistências ou suscetibilidades próprias e atacar com os tipos de dano do jogo.
 
 As proteções respondem ao tipo do golpe recebido. Uma onda física e um projétil mágico podem ter resultados diferentes contra o mesmo alvo por causa do perfil de defesa dele.
@@ -18,6 +18,23 @@ Todo dano começa numa referência calculada para o nível atual do personagem o
 **Modelo de empilhamento proposto.** Multiplicar a referência do nível pelo fator do equipamento e pelo coeficiente da ação. Somar o bônus percentual de Força ou Inteligência ao de proficiência da família relevante, antes de aplicar esse fator ao ataque. Por exemplo, um bônus de **21% de Força** e **15% de proficiência em espada de duas mãos** formam um fator de **1,36** para aquele ataque físico. A proficiência só entra quando corresponde à família usada. As curvas por nível, raridade e proficiência ainda estão em definição.
 
 Nas fichas de classe, **100% do básico** significa o dano regular de um acerto básico da arma compatível, com o nível, o equipamento, o atributo e a proficiência já considerados. Uma habilidade que causa 185% usa esse dano como referência uma vez. Crítico e defesa do alvo entram depois.
+
+## Regeneração fora de combate
+
+**Decisão docs v1.1.0 (2026-12-05, MVP).** A regeneração só acontece fora de combate.
+
+- Começa após **5 s sem causar nem receber dano**. Qualquer dano reinicia o contador.
+- Em combate, a regeneração é **zero**. Poções continuam valendo em combate.
+- Tudo é em **% do máximo**, então o tempo para encher não muda com o nível, mesmo quando vida e mana dobram. Vitalidade aumenta a vida máxima e, junto, a vida regenerada por segundo.
+
+| Recurso | Mago | Cavaleiro |
+| --- | --- | --- |
+| Vida | 1%/s do máximo (nível 1: 0,8 HP/s, cheio em 100 s) | 1,5%/s do máximo (nível 1: 1,35 HP/s, cheio em ~67 s) |
+| Mana | 3%/s do máximo (nível 1: 1,8 mana/s, cheio em ~33 s) | 1,5%/s do máximo (nível 1: 0,6 mana/s, cheio em ~67 s) |
+
+Em combate a mana é finita: a rotação de 8 s gasta 60% da mana do Mago e 80% da do Cavaleiro. Um Orbe Arcano ou pesado do Mago (12 mana) volta em ~6,7 s fora de combate; um pesado do Cavaleiro (10 mana) em ~16,7 s e um Giro de Ondas (12 mana) em ~20 s.
+
+**Risco anotado:** a mana do Cavaleiro fora de combate pode parecer travada entre encontros. Se for o caso, o primeiro ajuste é subir a regeneração de mana dele para 2%/s (cheio em 50 s), não mexer nos custos das habilidades.
 
 ## Referência para o restante do catálogo
 
@@ -35,6 +52,6 @@ Depois de definir o funcionamento de dano, resistência e crítico, documentar o
 
 **Resultados a registrar.** Calcule a janela curta de explosão e o DPS sustentado em janelas próprias, com duração igual para todas as classes em cada cenário. Registre o dano por alvo e o total em área, informando quantos alvos foram atingidos. Registre também o valor de defesa e controle para interpretar builds que investem nesses papéis.
 
-A margem numérica de equivalência, as durações de referência para o catálogo e as curvas por nível continuam em definição. Os valores de Mago e Cavaleiro são a primeira aplicação da regra. [DPS total por rotação](../producao/balanceamento-inicial.md#dps-total-por-rotação)
+A margem numérica de equivalência, as durações de referência para o catálogo e as curvas por nível continuam em definição. Os valores de Mago e Cavaleiro são a primeira aplicação da regra. [DPS total por rotação](../producao/balanceamento-inicial.md#dps-total-por-rotação) · [Regeneração fora de combate](#regeneração-fora-de-combate)
 
 [Voltar a Mecânicas](mecanicas.md)

@@ -6,13 +6,13 @@ estado: proposta
 
 ## Contribuição de dano
 
-A vida máxima do inimigo é a referência para medir o percentual de dano de cada jogador. O mínimo exigido é calculado para o encontro e deve considerar a quantidade de jogadores que causaram dano e a relação entre o nível de cada jogador e o do alvo. A mesma regra se aplica a inimigos comuns e chefes.
+A vida máxima do inimigo é a referência para medir o percentual de dano de cada jogador. **Decisão docs v1.1.0 (2026-12-05, MVP):** o mínimo exigido é **5% da vida máxima** para inimigo normal, **10%** para miniboss e **15%** para boss. A mesma regra se aplica a inimigos comuns e chefes.
 
 Atingir o mínimo dá direito ao **XP do inimigo e ao saque individual**. A fórmula, o tratamento de contribuições muito pequenas e os valores de recompensa serão estudados durante o balanceamento.
 
 ## Saque público e individual
 
-- **Saquinho público.** Fica disponível para coleta geral e tende a reunir as recompensas melhores.
+- **Saquinho público.** Fica disponível para coleta geral e tende a reunir as recompensas melhores. O loot caído fica no chão até o portal encerrar (docs v1.1.0, 2026-12-05).
 - **Saquinho individual.** Cada jogador elegível recebe o próprio. Somente o destinatário pode recolher esse saque. O saquinho desaparece quando é recolhido e contém pelo menos um item.
 
 Um saque individual pode ter mais de um item e combinar equipamento, poções, cosméticos e outras categorias. Os inimigos e chefes terão tabelas próprias. A quantidade de itens, as probabilidades e a composição do saque público serão detalhadas quando esses encontros forem criados.

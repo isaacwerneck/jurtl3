@@ -10,6 +10,8 @@ O ponto central de entrada é a referência para a distância. A geração proce
 
 Um conjunto ocupa um espaço pequeno e reúne cenário e inimigos do mesmo tema. Todo conjunto tem ao menos um miniboss ou um chefe. Pode reunir os dois ou ter vários minibosses. Alguns conjuntos também podem ter baús. Os temas disponíveis dependem do bioma. Navio pirata, elfos, goblins, cavernas e vampiros são exemplos a desenvolver.
 
+**Pontos para a meta do chefe (docs v1.1.0, 2026-12-05, MVP).** Completar um conjunto temático vale **15 pontos** e derrotar o chefe de uma masmorra vale **25 pontos** para a meta do chefe final do bioma. A meta total é de 75 pontos por jogador. [Expedições e portais](expedicoes-em-biomas.md)
+
 ## Da descoberta ao retorno
 
 1. Durante a exploração, o jogador encontra um conjunto, como um navio ocupado por piratas.

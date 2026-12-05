@@ -11,6 +11,10 @@ estado: proposta
 3. O nível passa a corresponder ao XP restante. Se cair de nível, perde os pontos, habilidades e demais vantagens que os níveis perdidos concederam. Os pontos distribuídos são retirados do atributo ou da habilidade em que foram aplicados.
 4. O mesmo personagem volta ao hub com a progressão restante e recebe o item primário básico da classe. Os itens deixados na [casa](../mundo/casa-do-jogador.md) ficam disponíveis para se reequipar.
 
+**Moeda na morte (docs v1.1.0, 2026-12-05, MVP).** A moeda **não** se perde na morte — fica com o jogador. A morte já derruba 100% dos itens carregados e tira 20% do XP total.
+
+**Duração do saque (docs v1.1.0, 2026-12-05, MVP).** O loot caído fica no chão até o portal encerrar. Qualquer jogador pode recolher o saque enquanto o bioma estiver ativo; ao encerrar, o que ficou no chão some junto com a instância.
+
 ## Item primário no renascimento
 
 Cada classe tem um item primário básico que o personagem recebe em todo renascimento. Ele tem dano base e um pequeno bônus de acordo com o nível restante. Se o personagem morrer no nível 30 e voltar no 25, recebe o item básico com o bônus calculado para o nível 25. O valor desse bônus fica para o balanceamento.
@@ -35,9 +39,7 @@ Encantamentos, acessórios como colares e anéis e possíveis perks entram na di
 
 ## Detalhes para definir
 
-- Por quanto tempo o saque fica disponível no local da morte.
 - Quais habilidades dependem do nível atual.
 - Como escolher os itens perdidos na perda parcial, como as proteções se combinam e se alguma delas é consumida ao ativar.
-- O que acontece com a moeda carregada na morte.
 
 [Voltar a Mecânicas](mecanicas.md) · [Classes e atributos](../personagens/classes-e-personalizacao.md)

@@ -19,13 +19,19 @@ A primeira expedição começa por um portal público disponível na ala de biom
 
 **Exemplo do brainstorm.** Com 100 jogadores e média de nível 40, o servidor poderia abrir três biomas aleatórios com níveis de referência 20, 40 e 60. Quantidade de pessoas, número de portais e faixas são valores de exemplo.
 
+**Portal de iniciante fixo (docs v1.1.0, 2026-12-05, MVP).** Sempre há pelo menos um portal público de iniciante, de nível 1 a 25, fora da rotação da média do servidor — mesmo quando a média está alta. Se ele fechar cedo, renasce na hora; os outros só na próxima rotação. Mais portais vão sendo adicionados conforme os players ficam online.
+
+## Liberação de mundos (docs v1.1.0, 2026-12-05, MVP)
+
+Um mundo é liberado pelo **nível individual** do personagem **ou** pela **média de nível da party**. Os biomas daquele mundo só entram no sorteio depois do desbloqueio. Em grupo, vale a média de nível de todos os membros da party.
+
 ## Duração e acesso
 
-O relógio da expedição começa quando o bioma abre. A instância encerra após uma hora, mesmo que a meta coletiva ou o chefe ainda estejam pendentes. Se o chefe final for derrotado antes, a instância encerra naquele momento.
+O relógio da expedição começa quando o bioma abre. A instância encerra após **~40 minutos**, mesmo que a meta coletiva ou o chefe ainda estejam pendentes. Se o chefe final for derrotado antes, a instância encerra naquele momento. *(Mudança docs v1.1.0, 2026-12-05: antes era 1 hora.)*
 
 Enquanto o bioma estiver ativo, quem atender ao limite de nível pode entrar e sair a qualquer momento. Para portais públicos ou abertos por jogadores, o nível de referência do bioma pode ficar até **25 níveis acima** do personagem, inclusive. Um jogador nível 25 entra num bioma nível 50. Um bioma nível 51 ultrapassa o limite. Os 25 níveis são o valor inicial para balancear.
 
-A rotação pública é a agenda de geração de portais. A duração de cada expedição começa quando ela abre. Fica em aberto como garantir um portal elegível para iniciantes em servidores com média alta e se um portal público encerrado cedo é reposto antes da próxima rotação.
+A rotação pública é a agenda de geração de portais. A duração de cada expedição começa quando ela abre. O portal de iniciante fixo e sua reposição imediata estão definidos acima.
 
 Ao encerrar, o bioma envia os jogadores ao hub e fecha as masmorras abertas a partir dele. Se alguém estiver dentro de uma dessas masmorras, também vai direto para o hub. [Destino da saída da masmorra](encontros-e-masmorras.md#destino-da-saída)
 
@@ -34,12 +40,12 @@ Ao encerrar, o bioma envia os jogadores ao hub e fecha as masmorras abertas a pa
 - **Entrada e risco.** A região perto do ponto de entrada começa numa faixa de dificuldade em torno do nível de referência. Mais longe, os inimigos ficam mais fortes e aparecem regiões de risco.
 - **Encontros temáticos.** Conforme aumenta a distância do centro, surgem mais conjuntos com inimigos mais fortes. Eles podem ter baús e abrir portais para masmorras do mesmo tema. [Encontros e masmorras](encontros-e-masmorras.md)
 - **Exemplo de escala.** Uma expedição aberta por um personagem de nível 50 poderia ter inimigos de nível 40 a 60 perto da entrada e chegar a 70 ou 80 nos pontos mais difíceis. Os números descrevem a curva desejada e ficam sujeitos a teste.
-- **Meta coletiva e chefe.** Os jogadores avançam uma meta grande de inimigos derrotados. Quando a meta é atingida, aparece o chefe final do bioma. O risco cresce com a distância, enquanto o avanço até o chefe depende do objetivo coletivo.
+- **Meta coletiva e chefe (docs v1.1.0, 2026-12-05, MVP).** Os jogadores avançam uma meta de pontos para chamar o chefe final do bioma. A meta é de **75 pontos por jogador** presente na expedição — 1 jogador: 75, 5 jogadores: 375, 10 jogadores: 750. Os pontos variam por inimigo: inimigo normal tier 1 vale 1, tier 2 vale 2, tier 3 vale 3; miniboss vale 10; conjunto temático completo vale 15; chefe de masmorra vale 25. A meta é difícil de propósito: jogando focado por uns 30 minutos o grupo consegue, sobrando ~10 minutos de folga para exploração e loot dentro dos ~40 minutos do portal. A meta e a dificuldade geral também sobem com o nível do portal, com drops mais valiosos. O mapa é procedural, vai sempre expandindo e spawnando mais bichos. O risco cresce com a distância, enquanto o avanço até o chefe depende do objetivo coletivo.
 
 ## Loot por contribuição
 
-O mínimo de dano dá acesso ao XP e ao saquinho individual. A vida máxima do inimigo, o número de jogadores que o atingiram e os níveis entram no cálculo. O saque também tem um saquinho público. [Recompensas e saquinhos de loot](../itens/recompensas-de-combate.md)
+O mínimo de dano dá acesso ao XP e ao saquinho individual. A vida máxima do inimigo é a referência para medir o percentual de dano de cada jogador. **Decisão docs v1.1.0 (2026-12-05, MVP):** para ter direito a XP e loot, é preciso ter causado pelo menos **5% da vida máxima** de um inimigo normal, **10%** de um miniboss e **15%** de um boss. O saque caído fica no chão até o portal encerrar. O saque também tem um saquinho público. [Recompensas e saquinhos de loot](../itens/recompensas-de-combate.md)
 
-As masmorras que surgem dentro do bioma são desvios da expedição. Fica em aberto se as derrotas dentro delas também contam para a meta do chefe final.
+As masmorras que surgem dentro do bioma são desvios da expedição. O chefe da masmorra conta 25 pontos para a meta do chefe final. Fica em aberto se as derrotas comuns dentro das masmorras também contam para a meta.
 
 [Voltar a Fases e mapas](fases.md) · [Perguntas para a próxima rodada](../producao/perguntas-sobre-biomas-e-hub.md)
