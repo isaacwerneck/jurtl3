@@ -1,5 +1,7 @@
 ---
 estado: em revisão
+versao-docs: v1.0.0
+data-decisoes: 2026-12-04
 ---
 
 # Pauta de decisões em aberto
@@ -8,9 +10,9 @@ O [roadmap](roadmap.md) acompanha o design por pilar. O [percurso de jogo](percu
 
 ## Etapa atual
 
-- **Cavaleiro.** Confirmar o primeiro desbloqueio, as melhorias alternativas e as opções de movimentação. [Perguntas do Cavaleiro](perguntas-cavaleiro.md)
-- **Mago.** Confirmar a ordem após o Orbe Arcano e fechar custos, recargas e regras de movimentação. [Ficha do Mago](../personagens/mago.md)
-- **Árvore compartilhada.** Fechar a quantidade de nós por trecho, os custos, os pré-requisitos e como aplicar a perda de níveis aos desbloqueios. [Sistema de classes](../personagens/sistema-de-classes.md)
+- **Cavaleiro — fechado para o MVP em docs v1.0.0 (2026-12-04).** 4 habilidades e melhorias aprovadas, Guarda e Réplica abre a árvore, movimentação com as 3 opções (só 1 equipada, no X). [Perguntas do Cavaleiro](perguntas-cavaleiro.md)
+- **Mago.** Ordem após o Orbe Arcano livre para embaralhar (docs v1.0.0). Falta fechar custos, recargas e regras de movimentação. [Ficha do Mago](../personagens/mago.md)
+- **Árvore compartilhada.** Números de nós por trecho mistos, mesma quantidade por trecho em todas as classes (docs v1.0.0). Falta fechar os custos, os pré-requisitos e como aplicar a perda de níveis aos desbloqueios. [Sistema de classes](../personagens/sistema-de-classes.md)
 - **Balanceamento.** Usar a meta comum de DPS por alvo. Definir duração das janelas de referência, margem de equivalência, curvas por nível e efeito da defesa contra crítico. [Dano, defesas e DPS](../mecanicas/dano-e-defesas.md)
 
 ## Pendências que afetam vários sistemas
@@ -31,4 +33,4 @@ O [roadmap](roadmap.md) acompanha o design por pilar. O [percurso de jogo](percu
 3. **Hub e economia.** Definir a organização das áreas, as ofertas entre jogadores, as casas, os preços e o estoque da loja. [Hub](../mundo/hub-e-vida-social.md) · [Casa](../mundo/casa-do-jogador.md) · [Economia](../itens/economia-e-itens.md)
 4. **Mundo e apresentação.** Fechar premissa, personagens, escala dos sprites, paleta, câmera e direção sonora. [História](../historia/historia.md) · [Arte](../arte/referencias-visuais.md) · [Áudio](../audio/audio.md)
 
-[Voltar à produção](producao.md) · [Índice do jogo](../indice.md)
+[Voltar à produção](producao.md) · [Índice do jogo](../indice.md) · [Versionamento](versionamento.md)

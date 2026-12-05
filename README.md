@@ -1,5 +1,8 @@
 # Jurtl3
 
+**Versão da documentação: docs v1.0.0 (2026-12-04) — pré-alfa, só documentação.**
+**Versão do jogo: nenhuma ainda.** Veja o [versionamento](docs/producao/versionamento.md).
+
 Jurtl3 é um RPG de ação online com visão de cima e pixel art 2D. Você cria um personagem, escolhe como evoluir sua classe e parte do hub para biomas procedurais compartilhados. Quanto mais se afasta da entrada, mais perigosos ficam os encontros. Dá para seguir sozinho, encontrar outros jogadores no caminho ou entrar com eles numa masmorra descoberta durante a expedição.
 
 Você mira e ataca à distância enquanto se move para desviar dos projéteis. De volta ao hub, o equipamento encontrado pode virar uma melhoria para a build, uma reserva para se reequipar, uma venda à loja ou uma troca por outro item. A casa do jogador é um lugar para guardar itens, personalizar e receber visitas.
@@ -20,6 +23,7 @@ O projeto está na fase de design. A documentação reúne as regras já definid
 | [Índice](docs/indice.md) | Mecânicas, fases, inimigos, armas, itens, mundo, história, personagens, arte e áudio. |
 | [Roadmap de design](docs/producao/roadmap.md) | Progresso por pilar e marcos da documentação. |
 | [Decisões em aberto](docs/producao/decisoes-em-aberto.md) | Próximas questões e os sistemas que dependem delas. |
+| [Versionamento](docs/producao/versionamento.md) | Versão da documentação, versão do jogo e como versionar. |
 | [Orientações do repositório](AGENTS.md) | Como registrar decisões e manter as notas em sincronia. |
 
 ### Abrir no Obsidian

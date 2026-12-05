@@ -1,5 +1,7 @@
 ---
 estado: rascunho
+versao-docs: v1.0.0
+data-decisoes: 2026-12-04
 ---
 
 # Mago
@@ -23,7 +25,9 @@ Os coeficientes ofensivos usam o dano regular de um projétil básico da arma co
 | Selo de Contenção | Cria por 3 s uma área que reduz em 25% o movimento de inimigos dentro dela. | **Selo Amplo.** Aumenta o raio em 30%. | **Selo Firme.** A redução de movimento sobe para 40%. |
 | Marca Arcana | Os projéteis básicos do próprio Mago ganham **+25% de dano** contra o alvo marcado por 4 s. | **Marca Duradoura.** A duração sobe para 6 s. | **Marca Precisa.** O bônus dos primeiros dois projéteis sobe para **+45%** durante a marca. |
 
-O Mago começa com o básico e o pesado da arma. **Orbe Arcano** é a primeira habilidade-base a desbloquear, com a meta perto do nível 2 e custo indicativo de 2 pontos. O voo e a explosão devem ter animações legíveis e marcantes. A explosão dá dano em área e tem um custo relevante em mana. Uma primeira melhoria pode custar mais 2 pontos. As próximas habilidades aparecem como metas perto dos níveis 15, 25 e 35. A ordem das três restantes e os pré-requisitos específicos ainda serão desenhados. [Regras de evolução](sistema-de-classes.md)
+O Mago começa com o básico e o pesado da arma. **Orbe Arcano** é a primeira habilidade-base a desbloquear, com a meta perto do nível 2 e custo indicativo de 2 pontos. O voo e a explosão devem ter animações legíveis e marcantes. A explosão dá dano em área e tem um custo relevante em mana. Uma primeira melhoria pode custar mais 2 pontos. As próximas habilidades aparecem como metas perto dos níveis 15, 25 e 35.
+
+> **Decisão docs v1.0.0 (2026-12-04, MVP):** a ordem das três habilidades restantes — Barreira Arcana, Selo de Contenção e Marca Arcana — pode embaralhar, tanto faz. O importante é que as ramificações e os mapas das árvores de habilidade dos dois, Mago e Cavaleiro, tenham o mesmo número de nós por trecho em todas as classes. Custos, recargas e pré-requisitos específicos ainda serão desenhados. [Regras de evolução](sistema-de-classes.md)
 
 Os caminhos do Mago podem incluir nós pequenos de mana, dano mágico, absorção de dano mágico, fogo, gelo e ganhos menores de vida. A classe usa mana e tem uma reserva maior que a do Cavaleiro.
 
@@ -32,7 +36,7 @@ Os caminhos do Mago podem incluir nós pequenos de mana, dano mágico, absorçã
 - **Teleporte.** Reposicionar o próprio Mago.
 - **Magia de velocidade.** Aumentar a velocidade do Mago ou de um aliado conforme a mira ao conjurar.
 
-Essas são duas opções para a escolha de movimentação do Mago. Alcance, duração, custo e a regra de alvo ficam para detalhar na ficha de habilidade.
+Essas são duas opções para a escolha de movimentação do Mago. Alcance, duração, custo e a regra de alvo ficam para detalhar na ficha de habilidade. Só uma pode ficar equipada por vez, podendo ir no X e ser trocada.
 
 ## Builds dentro da classe-base
 
