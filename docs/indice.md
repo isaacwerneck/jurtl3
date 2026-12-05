@@ -19,6 +19,7 @@ O projeto está na etapa de concepção. A [proposta e o contexto](../context.md
 ## Apresentação
 
 - [Arte](arte/arte.md)
+- [Book de identidade visual e sonora](arte/book-identidade-visual.md)
 - [Áudio](audio/audio.md)
 
 ## Desenvolvimento

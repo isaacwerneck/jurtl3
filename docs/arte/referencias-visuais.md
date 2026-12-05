@@ -1,5 +1,7 @@
 ---
-estado: ideia
+estado: aprovado
+versao-docs: v2.3.0
+data-decisoes: 2026-12-05
 ---
 
 # Referências visuais para a direção de arte
@@ -13,9 +15,9 @@ Observações sobre as duas imagens enviadas pelo autor durante o brainstorm. A 
 
 ## Direção escolhida para os personagens
 
-A primeira imagem é a referência principal. O alvo é uma pixel art de leitura claramente 2D, com proporções e presença na tela próximas da referência, silhuetas próprias por personagem e cores distintas com mudanças de tom dentro da mesma família. A segunda imagem fica como referência complementar de formas e cores. O tamanho nativo da grade em pixels ainda precisa ser medido ou testado a partir do enquadramento, pois a imagem de apresentação pode estar ampliada.
+A primeira imagem é a referência principal. O alvo é uma pixel art de leitura claramente 2D, com proporções e presença na tela próximas da referência, silhuetas próprias por personagem e cores distintas com mudanças de tom dentro da mesma família. A segunda imagem fica como referência complementar de formas e cores. O tamanho fechou no [book](book-identidade-visual.md#tamanhos-e-escala): tile e personagem em 16, sprite pequeno tipo Realm.
 
-Para a movimentação, o alvo inicial é um ciclo curto de dois quadros. Os ataques têm preparação legível e execução rápida, com espaço para quadros adicionais onde fizerem a transição parecer mais fluida. As imagens são estáticas. Essa direção de animação veio da preferência do autor.
+Para a movimentação, o fechado no [book](book-identidade-visual.md#personagem-ângulos-e-animação) é andar em 4 quadros e ataque em 3–4, com preparação legível e execução rápida, na fórmula de fluidez do Realm. As imagens são estáticas; a direção de animação veio da preferência do autor.
 
 ## Câmera e controles
 
@@ -23,11 +25,11 @@ A visão é top-down, com movimento em WASD, zoom ajustável e rotação em Q/E.
 
 ## Primeira hipótese de arte
 
-Usar como base as proporções, silhuetas e cores da primeira imagem e testar a leitura dessas formas no bioma de iniciante, com cenário colorido e movimentado. A sugestão anterior de terracota, creme e verde-petróleo para o hub segue como opção a testar. Em combate, o chão pode ter contraste mais contido que personagens, drops e efeitos. Distinguir projéteis por contorno, valor e movimento ajuda quando vários efeitos dividem a tela.
+Usar como base as proporções, silhuetas e cores da primeira imagem e testar a leitura dessas formas no bioma de iniciante, com cenário colorido e movimentado. A paleta fechou no [book](book-identidade-visual.md#cor-e-paleta): saturada, cor-dona por personagem, pastel leve só em área tranquila e chão quieto com poucos detalhes. Projétil inimigo se distingue do aliado por forma, não só por cor.
 
 ## Cena de referência
 
-**Estudo proposto.** Montar uma cena original com um personagem, dois inimigos de silhuetas diferentes, um saque e um disparo no trecho inicial de um bioma colorido. Um pequeno conjunto temático pode aparecer ao fundo como destino opcional, com forma e silhueta reconhecíveis à distância. O tema do primeiro bioma está definido em docs v1.3.0 (2026-12-05): Prado Verde, o Campo Inicial; a paleta segue em aberto.
+**Estudo proposto.** Montar uma cena original com um personagem, dois inimigos de silhuetas diferentes, um saque e um disparo no trecho inicial de um bioma colorido. Um pequeno conjunto temático pode aparecer ao fundo como destino opcional, com forma e silhueta reconhecíveis à distância. O tema do primeiro bioma está definido em docs v1.3.0 (2026-12-05): Prado Verde, o Campo Inicial; a paleta fechou no book (docs v2.3.0). A cena de referência virou a cena-teste de aceite do book.
 
 Na escala da câmera escolhida, conferir se é fácil localizar o próprio personagem, reconhecer os inimigos e enxergar o disparo. Depois, testar se a antecipação do ataque é perceptível em movimento e se o ponto de interesse se destaca sem disputar atenção com o combate.
 

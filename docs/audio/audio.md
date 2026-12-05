@@ -1,21 +1,11 @@
 ---
-estado: ideia
-versao-docs: v1.6.0
+estado: aprovado
+versao-docs: v2.3.0
 data-decisoes: 2026-12-05
 ---
 
 # Áudio
 
-Registre o papel de música, ambiência e efeitos no ritmo e no feedback.
-
-## O que registrar
-
-- Direção sonora
-- Sinais de interação e perigo
-- Música, ambiência e transições
-
-## Notas da seção
-
-Adicione aqui os links à medida que as notas forem criadas. Use os [modelos](../modelos/modelos.md) quando ajudarem a registrar a ideia.
+A direção sonora fechada mora no [book de identidade visual e sonora](../arte/book-identidade-visual.md#som) (docs v2.3.0): música feita pelo Isaac, leve no Prado e em camadas por estado; efeitos e telegraph sonoro diferentinhos por perigo, em quantidade certa, textura agradável e volume discreto. Esta nota é só o índice da seção, sem repetir os valores do book.
 
 [Voltar ao índice](../indice.md)

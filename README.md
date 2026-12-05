@@ -1,6 +1,6 @@
 # Jurtl3
 
-**Versão da documentação: docs v2.2.0 (2026-12-05) — pré-alfa, só documentação.**
+**Versão da documentação: docs v2.3.0 (2026-12-05) — pré-alfa, só documentação.**
 **Versão do jogo: nenhuma ainda.** Veja o [versionamento](docs/producao/versionamento.md).
 
 Jurtl3 é um RPG de ação online com visão de cima e pixel art 2D. Você cria um personagem, escolhe como evoluir sua classe e parte do hub para biomas procedurais compartilhados. Quanto mais se afasta da entrada, mais perigosos ficam os encontros. Dá para seguir sozinho, encontrar outros jogadores no caminho ou entrar com eles numa masmorra descoberta durante a expedição.
@@ -33,8 +33,10 @@ O projeto está na fase de design. A documentação reúne as regras já definid
 
 Clone ou baixe o repositório. No Obsidian, escolha **Abrir pasta como cofre** e selecione a pasta que contém este README. Comece pelo [índice](docs/indice.md). Os links relativos também permitem navegar pelo GitHub.
 
+**Atualização docs v2.3.0 (2026-12-05).** Book técnico de arte e som fechado e organizado sem redundância: sprite pequeno tipo Realm (tile/personagem 16, elite 32, boss por escala, projétil 8, contorno de 1px), paleta saturada da imagem de referência, chão quieto, animação na fórmula do Realm, HUD Realm/League, telegraph visual e sonoro, cena-teste e stylesheets mínimas. Roadmap recontado em 89% (31/35), sem inflar.
+
+**Atualização docs v2.2.0 (2026-12-05).** Auditoria de organização antes de arte e som: textos velhos que diziam "pendente" para preço, poção, material, encantamento e ataques do Prado corrigidos para apontar o fechamento da v2.0.0/v2.1.0, sem decisão nova e sem reabrir o que estava fechado. Roadmap mantido em 86% (30/35), sem inflar.
+
 **Atualização docs v2.1.0 (2026-12-05).** Arte e som ficam para o final; teto de 200 bichos vivos por portal (calibragem de playtest); poção de retorno, papel de embrulho e passivos confirmados; as 4 perguntas reaproveitadas da Central fechadas (portal de iniciante fixo, saída de masmorra em grupo de 60 s, defesa contra crítico e revisão fina de habilidades). Roadmap recontado e mantido em 86% (30/35), sem inflar.
 
 **Atualização docs v2.0.0 (2026-12-05).** Catálogo com multiplicadores e preços, armadura e poções com números, XP exato e crescimento, encantamentos subdivididos com chance por raridade, 11 anéis, amuletos únicos, botas sem pulo, raças detalhadas e passada mob a mob do Prado. Floresta Negra e gelo ficam para depois do MVP; o MVP fica só com o Prado. Roadmap recontado em 86% (30/35), sem inflar.
-
-**Atualização docs v2.2.0 (2026-12-05).** Auditoria de organização antes de arte e som: textos velhos que diziam "pendente" para preço, poção, material, encantamento e ataques do Prado corrigidos para apontar o fechamento da v2.0.0/v2.1.0, sem decisão nova e sem reabrir o que estava fechado. Roadmap mantido em 86% (30/35), sem inflar.
