@@ -1,6 +1,6 @@
 ---
 estado: aprovado
-versao-docs: v1.6.0
+versao-docs: v1.9.0
 data-decisoes: 2026-12-05
 ---
 
@@ -19,8 +19,8 @@ Cada classe tem seus próprios valores base, uma árvore de habilidades e opçõ
 - **3 pontos de atributo por nível ganho.** Podem ser distribuídos entre os atributos. Os valores base continuam próprios de cada classe.
 - **1 ponto de árvore por nível, mais 1 ponto de árvore na criação.** O personagem começa com 1 ponto de árvore. Pode pagar nós passivos, habilidades ativas, combos ou melhorias. Um caminho pode passar por nós pequenos antes de chegar a uma habilidade. Capacidade de inventário, mana, velocidade e dano de uma família de armas são exemplos de nós menores.
 - **Custos da árvore (docs v1.1.0, 2026-12-05, MVP).** Uma habilidade custa **2 pontos** e uma melhoria custa **2 pontos**. Cada nó obrigatório custa **1 ponto**.
-- **Nós obrigatórios por trecho (docs v1.1.0, 2026-12-05, MVP).** Trechos mistos, mesma quantidade em todas as classes: **1, 3, 2, 4** — 10 nós obrigatórios no total até completar a primeira árvore. Com 1 ponto na criação e +1 por nível, a primeira habilidade (2 pontos) chega no nível 2 e sobram pontos para nós opcionais até o nível 40.
-- **Nós específicos por classe.** O Mago pode ter mana, dano mágico, absorção de dano mágico, dano de fogo ou gelo e ganhos menores de vida. O Cavaleiro pode ter vida, dano com espada longa ou de uma mão e defesa com escudo.
+- **Trechos obrigatórios remapeados (docs v1.9.0, sobre os 1/3/2/4 da v1.1.0).** Mesma quantidade em todas as classes: até a 1ª habilidade, 1 nó obrigatório (a própria habilidade, no **nível 2**, sem raiz paga antes — 1 ponto na criação e +1 por nível fecham os 2 pontos dela); antes da 2ª, 3 passivos comprados; antes da 3ª, mais 2 (5 no total); antes da 4ª, mais 4 (9 no total). Quais passivos são escolha do jogador entre os caminhos; o obrigatório é a quantidade por trecho, não um caminho forçado.
+- **Árvore enxuta e genealógica (docs v1.9.0).** **15 passivos por classe** (contando as raízes), em quatro caminhos que se ramificam em escolhas opcionais bem distribuídas entre dano, velocidade, defesa e utilidade. Passivo é escolha de estilo, não coleção; sem nó morto nem duplicado, e passivo de regeneração só funciona fora de combate. Bônus da árvore entram no **teto total único raça + item + encantamento + árvore** (valor de calibragem em playtest). **Especialização de habilidade** fica fora do MVP, como proposta pós-MVP. Fichas: [Mago](mago/arvore.md) · [Cavaleiro](cavaleiro/arvore.md) · [Visualizador da árvore](../../relatorio-visual/index.html)
 - **Escolhas dentro das habilidades.** Uma habilidade pode abrir caminhos de melhoria alternativos. Algumas escolhas se excluem e dão origem a builds diferentes.
 - **Estrutura compartilhada.** Todas as classes têm a mesma quantidade de nós até a primeira habilidade e a mesma quantidade em cada trecho correspondente entre habilidades. Um trecho pode ter tamanho diferente de outro. Os efeitos dos nós e as habilidades variam por classe. **Decisão docs v1.0.0 (2026-12-04): os números de nós por trecho ficam mistos — a quantidade é a mesma em todas as classes, trecho a trecho, e os conteúdos dos nós variam por classe. Decisão docs v1.1.0 (2026-12-05): os trechos têm 1, 3, 2 e 4 nós obrigatórios.**
 - **Pré-requisitos dos nós (docs v1.3.0, 2026-12-05, MVP).** Cada nó pede só o nó anterior e o nível do trecho, sem item.
@@ -30,21 +30,21 @@ Cada classe tem seus próprios valores base, uma árvore de habilidades e opçõ
 
 **Decisão docs v1.0.0 (2026-12-04, MVP):** todas as habilidades adquiridas podem ficar equipadas juntas, nos slots de **1 a 9**. Há um mini-inventário para ver as habilidades, equipá-las e equipar itens nos slots de 1 a 9.
 
-A habilidade de movimentação é a exceção: **só uma pode ficar equipada por vez**, podendo ir no **X** e ser trocada.
+A habilidade de movimentação é a exceção: as opções podem ser aprendidas, mas **só uma pode ficar equipada por vez**, podendo ir no **X** e ser trocada. As 4 de combate podem ser todas aprendidas.
 
 ## Ritmo inicial até o nível 40
 
 | Nível de referência | Marco |
 | --- | --- |
-| 1 | Classe-base com básico e pesado do item inicial. [Varinha do Mago](mago.md) · [Espada do Cavaleiro](cavaleiro.md) |
+| 1 | Classe-base com básico e pesado do item inicial. [Ficha do Mago](mago/ficha.md) · [Ficha do Cavaleiro](cavaleiro/ficha.md) |
 | Por volta do 2 | Primeira habilidade desbloqueada na árvore. A do Mago é Orbe Arcano, com custo inicial de referência de 2 pontos. A do Cavaleiro é Guarda e Réplica, aprovada em docs v1.0.0. |
 | Por volta do 4 ou 5 | Primeira melhoria relevante. No exemplo do Orbe, a habilidade e a melhoria custam 2 pontos cada. Um nó menor no caminho pode aumentar o custo total. |
 | Por volta do 15 | Segunda habilidade disponível para adquirir. |
 | Por volta do 25 | Terceira habilidade disponível para adquirir. |
 | Por volta do 35 | Quarta habilidade disponível para adquirir. |
-| 40 | Referência para completar a primeira árvore de classe. |
+| 40 | Referência do MVP para a primeira árvore de classe (50/100 só como pós-MVP explícito). |
 
-Os níveis são alvos de ritmo. O desbloqueio depende dos pontos disponíveis, dos requisitos de nível e do caminho escolhido. O personagem começa com 1 ponto de árvore, então uma habilidade de 2 pontos é comprável no nível 2; se houver um nó obrigatório pago antes, o caminho custa mais.
+Os níveis são alvos de ritmo. O desbloqueio depende dos pontos disponíveis, dos requisitos de nível e dos passivos comprados no trecho. O personagem começa com 1 ponto de árvore, então a primeira habilidade de 2 pontos é comprável no nível 2, sem raiz paga antes.
 
 ## Reset e perda de nível
 
@@ -66,11 +66,11 @@ Mana é um recurso das duas classes-base. O Mago tem mais mana que o Cavaleiro. 
 
 ## Padrão para cada ficha
 
-Para cada classe, especificar papel no encontro, atributos base, mana, item primário de renascimento, básico e pesado, opções de movimento e árvore. Para cada nó, registrar custo, nível, efeito e dependências. Nas escolhas exclusivas, registrar quais opções competem entre si.
+Para cada classe, especificar papel no encontro, atributos base, mana, item inicial, básico e pesado, opções de movimento e árvore. Na morte, os equipados ficam e não há item primário de renascimento. Para cada nó, registrar custo, nível, efeito e dependências. Nas escolhas exclusivas, registrar quais opções competem entre si.
 
 Os valores base, custos finais, cargas de mana e efeito por ponto serão calibrados nas fichas.
 
-[Ficha do Mago](mago.md) · [Rodada 2](../producao/rodada-2-combate-e-classes.md)
+[Mago](mago.md) · [Cavaleiro](cavaleiro.md) · [Rodada 2](../producao/rodada-2-combate-e-classes.md)
 
 ## Ritmo de progressão e habilidades (docs v1.6.0, 2026-12-05)
 

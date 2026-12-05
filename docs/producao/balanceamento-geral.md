@@ -64,7 +64,7 @@ Valores nível 1 em [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inici
 
 ## 8. Onde ainda falta número (sem inventar)
 
-1. **Catálogo gerado** — atributos por raridade pela fórmula, preços e o teto total raça + item + encantamento.
+1. **Catálogo gerado** — atributos por raridade pela fórmula, preços e o valor do teto total raça + item + encantamento + árvore (regra fechada na v1.9.0, valor em playtest).
 2. **Preços da loja/pacotes, custo do item de portal e valor de materiais** — depois do catálogo, em 3 faixas; taxas e quantidades dos pacotes.
 3. **XP exigido exato por nível** dentro da faixa +5–8% e a escala de XP por nível do mundo/distância.
 4. **Crescimento do DPS/HP do jogador por nível** — para acompanhar os +15% por nível do mundo dos inimigos.
@@ -81,3 +81,7 @@ As decisões da pesquisa foram conferidas contra esta tese e **não quebram os n
 ## 10. Revisão v1.8.0 — o que foi conferido
 
 Veredito da revisão: **na reta no desenho; o risco era tamanho do MVP e dois números (XP e poção), corrigidos nesta versão.** O núcleo não muda (hub → portal → bioma ~40 min, meta coletiva, morte com perda, gameplay média-lenta, DPS efetivo sob risco, mecânicas antes de arte, 3 biomas, Mago/Cavaleiro). O que a rodada adiciona é quantidade — 147 bichos, catálogo em todas as raridades, 18 padrões, encantamentos, 5 raças, itens de boss — e as travas para ela não explodir o trabalho são: esqueleto de ataque por família + modificador (com passada bicho por bicho depois), catálogo por fórmula, encantamento dentro do orçamento, raça dentro do teto total e pacotes nem todos no MVP. Contradições corrigidas no lugar: poção fixa antiga → % com cooldown; pacote só cosmético → ofensivo/defensivo gambling + cosméticos com papéis separados; autocura do estandarte → aumento de regeneração fora de combate; raridade maior na compra sem probabilidade → 10%/2% com venda sobre preço pago; README e versionamento ainda em v1.7.0 → atualizados (com a linha da v1.7.1 que faltava no histórico).
+
+## 11. Revisão v1.9.0 (integração do branch do Codex) — o que foi conferido
+
+Enxerto sobre o main, sem merge direto: os números-âncora não mudam. A árvore enxuta (15 passivos/classe, caminhos genealógicos opcionais de dano/velocidade/defesa/utilidade) cabe no orçamento até a referência de nível 40 porque a especialização de habilidade saiu do MVP e os trechos obrigatórios 1/3/2/4 foram remapeados como quantidade de passivos por trecho, com a primeira habilidade no nível 2 sem raiz paga antes. O **teto total único raça + item + encantamento + árvore** fecha a trava que faltava contra empilhamento de bônus (valor numérico é calibragem de playtest, sem número inventado); passivo de regeneração só fora de combate preserva o invariante de que, em combate, cura só de poção. Custos/recargas das fichas conferem com a v1.8.0 e as divergências antigas do main (arma básica de renascimento, DPS igual literal) foram corrigidas no lugar.

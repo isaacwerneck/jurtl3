@@ -16,6 +16,10 @@ A Vercel mantém a `find-skills`. Ela ajuda a procurar skills por tarefa no cat�
 | `doc-coauthoring` | Transformar as mensagens com a ideia em proposta, fichas e especificações revisáveis. | O fluxo cobre coleta de contexto, revisão em etapas e leitura crítica. [Fonte](https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md) |
 | `pixel-art-fundamentals` | Revisar escala, silhueta, contraste, sombreamento e leitura de sprites no tamanho real. | Candidata para quando o estilo for confirmado. O arquivo vincula guias irmãos de paleta, animação e tilesets. A origem e a licença específicas precisam ser confirmadas antes da instalação. [Fonte](https://github.com/ProkStudio/skills/blob/main/skills/game/2d/pixel-art-fundamentals/SKILL.md) |
 
+## Balanceamento de RPG
+
+**RPG Progression and Combat** é a referência para comparar resultados por nível, definir métricas de combate e validar modificadores ao equipar ou remover uma fonte. A leitura orienta a revisão de balanceamento do Jurtl3 (ver [tese de balanceamento geral](../producao/balanceamento-geral.md)). A skill está registrada como candidata a instalação. [Fonte no GitHub](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/genres/rpg/SKILL.md)
+
 ## Revisões instaladas
 
 - `find-skills` instalada na revisão [`48b26c69`](https://github.com/vercel-labs/skills/commit/48b26c69ffee94fe2208b77230204f5200d76a80).

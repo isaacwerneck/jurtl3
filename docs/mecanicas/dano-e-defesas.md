@@ -64,6 +64,6 @@ Janelas e margem foram fechadas em docs v1.6.0 (ver fim desta nota); as curvas p
 - Classes de **suporte, tanque, efeito de grupo e cura têm DPS menor** de propósito; ficam para depois do MVP, com a mecânica anotada para aprofundar.
 - A consolidação com HP/dano dos inimigos, loot, spawn, XP, poções, armadura e curva de nível está na [tese de balanceamento geral](../producao/balanceamento-geral.md).
 
-## Teto total de bônus (docs v1.8.0, 2026-12-05)
+## Teto total de bônus (docs v1.8.0; árvore incluída em docs v1.9.0, 2026-12-05)
 
-Raça, item e encantamento somam dentro de **um teto total**: bônus de raça é pequeno e de utilidade, encantamento entra no orçamento do item e acessório empilhado (anéis, amuleto, cinto, costas, armadura) não decide o DPS sozinho. Passou do teto, quebra o DPS efetivo igual sob risco — é o que a calibragem confere sempre. O valor do teto sai junto com o catálogo, sem número inventado aqui.
+Raça, item, encantamento **e árvore** somam dentro de **um teto total único**: bônus de raça é pequeno e de utilidade, encantamento entra no orçamento do item e acessório empilhado (anéis, amuleto, cinto, costas, armadura) não decide o DPS sozinho. Passou do teto, quebra o DPS efetivo igual sob risco — é o que a calibragem confere sempre. O valor do teto sai junto com o catálogo, sem número inventado aqui.

@@ -12,8 +12,9 @@ Registre quem participa da história e qual é seu papel para o jogador.
 
 - [Classes e personalização](classes-e-personalizacao.md)
 - [Sistema de classes e evolução](sistema-de-classes.md)
-- [Mago](mago.md)
-- [Cavaleiro](cavaleiro.md)
+- [Mago](mago.md) — [ficha](mago/ficha.md) · [árvore](mago/arvore.md) · [habilidades](mago/habilidades.md) · [nós](mago/nos.md)
+- [Cavaleiro](cavaleiro.md) — [ficha](cavaleiro/ficha.md) · [árvore](cavaleiro/arvore.md) · [habilidades](cavaleiro/habilidades.md) · [nós](cavaleiro/nos.md)
+- [Visualizador da árvore](../../relatorio-visual/index.html)
 
 [Voltar ao índice](../indice.md)
 

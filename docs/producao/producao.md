@@ -6,6 +6,7 @@
 - [Pauta de decisões em aberto](decisoes-em-aberto.md) reúne as próximas decisões e os sistemas que dependem delas.
 - [Balanceamento inicial](balanceamento-inicial.md) compara os atributos, as armas e as rotações de Mago e Cavaleiro.
 - [Tese de balanceamento geral](balanceamento-geral.md) consolida DPS, inimigos, loot, spawn, XP, poções, armadura e curva de nível.
+- [Visualizador da árvore](../../relatorio-visual/index.html) simula builds do Mago e do Cavaleiro; baixar nível ali é só planejamento, não simula perda de XP nem reset.
 
 ## Rodadas de decisões
 

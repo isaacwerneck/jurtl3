@@ -32,3 +32,4 @@ O projeto está na etapa de concepção. A [proposta e o contexto](../context.md
 - [Estudo de Realm of the Mad God](referencias/realm-of-the-mad-god.md)
 - [Sensações a preservar](referencias/sensacoes-a-preservar.md)
 - [Pesquisa de skills e referências](referencias/skills.md)
+- [Visualizador da árvore de habilidades](../relatorio-visual/index.html)
