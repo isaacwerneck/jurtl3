@@ -6,7 +6,7 @@ O roadmap acompanha a **definição da documentação de design**. Cada critéri
 
 **81% de definição geral**, com 28,5 pontos em 35 critérios. A coluna de critérios traz as contagens na ordem **definidos / parciais / em aberto**.
 
-Medição atualizada em docs v1.7.0 (2026-12-05), após a pesquisa do Realm of the Mad God e a revisão de balanceamento. **Recontagem v1.7.0: 81% mantidos (28,5/35), sem inflar** — as decisões do Realm (loot por limiar, barra coletiva com minimapa, conjunto-setpiece, boss de evento com fases/telegraph, item único de fonte específica, poção de retorno, DPS efetivo sob risco, spawn por zona, morte com equipados e loja catch-up) refinam critérios que já estavam definidos e não fecham nenhum critério parcial restante: catálogo, XP base, inimigos dos outros biomas do MVP, proteções de morte, preços e arte continuam parciais/em aberto como estavam. Justificativa histórica da recontagem anterior (73% → 81%, v1.6.0):
+Medição atualizada em docs v1.7.0 (2026-12-05), após a pesquisa do Realm of the Mad God e a revisão de balanceamento. Em docs v1.7.1 (2026-12-05) entrou, como trabalho futuro, desenvolver a mecânica de encantamentos — itens podem vir com encantamentos, de vários tipos diferentes, ativos e passivos. É pauta nova em aberto, sem critério novo na medição: **81% mantidos (28,5/35), sem inflar**. **Recontagem v1.7.0: 81% mantidos (28,5/35), sem inflar** — as decisões do Realm (loot por limiar, barra coletiva com minimapa, conjunto-setpiece, boss de evento com fases/telegraph, item único de fonte específica, poção de retorno, DPS efetivo sob risco, spawn por zona, morte com equipados e loja catch-up) refinam critérios que já estavam definidos e não fecham nenhum critério parcial restante: catálogo, XP base, inimigos dos outros biomas do MVP, proteções de morte, preços e arte continuam parciais/em aberto como estavam. Justificativa histórica da recontagem anterior (73% → 81%, v1.6.0):
 
 - **Combate 80% → 90%:** as habilidades do Cavaleiro já estavam fechadas desde a v1.0.0 (o critério parcial estava defasado) e a v1.6.0 fechou janelas de DPS, margem de equivalência, DPS igual entre classes de ataque, duas mãos e o padrão único de armadura. Resta parcial a calibragem fina de combos e pesado.
 - **Itens 70% → 90%:** a fórmula de XP por contribuição fechou o critério parcial; o critério em aberto do catálogo virou parcial (o formato do catálogo está definido — 1 item por categoria, todas as raridades — mas os itens ainda não foram gerados).
@@ -20,7 +20,7 @@ Medição atualizada em docs v1.7.0 (2026-12-05), após a pesquisa do Realm of t
 | [Combate, classes e progressão](../personagens/classes-e-personalizacao.md) | 4/1/0 | **90%** | Calibrar combos e pesado; crescimento do jogador por nível |
 | [Biomas, masmorras e cooperação](../fases/expedicoes-em-biomas.md) | 4/1/0 | **90%** | Inimigos da Floresta Negra, depois o bioma de gelo (MVP com 3 biomas) |
 | [Morte e persistência](../mecanicas/morte-e-retorno.md) | 4/1/0 | **90%** | Proteções de morte além da base nova (equipados ficam, mochila cai, poção de retorno) |
-| [Itens e recompensas](../itens/recompensas-de-combate.md) | 4/1/0 | **90%** | Gerar o catálogo (1 item por categoria, todas as raridades) |
+| [Itens e recompensas](../itens/recompensas-de-combate.md) | 4/1/0 | **90%** | Gerar o catálogo (1 item por categoria, todas as raridades); desenvolver a mecânica de encantamentos (ativos e passivos) |
 | [Hub, economia e social](../mundo/hub-e-vida-social.md) | 2/3/0 | **70%** | Preços e custo do item de portal, depois do catálogo |
 | [Arte, mundo e áudio](../arte/referencias-visuais.md) | 1/3/1 | **50%** | Identidade visual e sonora, depois de fechar as mecânicas |
 
@@ -32,7 +32,7 @@ Os marcos são temas, não sequência — o marco 3 andou antes de o 2 fechar de
 | --- | --- | --- |
 | 1. Ciclo principal | Concluído | Percurso do portal inicial ao destino do primeiro drop, com retorno após a morte. [Exemplo de percurso](percurso.md#exemplo-de-percurso) |
 | 2. Combate e progressão | Quase fechado | Fichas, habilidades, movimentação, árvore, DPS efetivo sob risco e curva de nível definidos; falta calibragem fina. [Rodada 2](rodada-2-combate-e-classes.md) |
-| 3. Dano, loot e equipamentos | Em andamento | Tabela de loot, spawn e fichas com números fechados; falta gerar o catálogo e os preços. [Tese de balanceamento](balanceamento-geral.md) |
+| 3. Dano, loot e equipamentos | Em andamento | Tabela de loot, spawn e fichas com números fechados; falta gerar o catálogo, os preços e desenvolver a mecânica de encantamentos (itens podem vir com encantamentos ativos e passivos). [Tese de balanceamento](balanceamento-geral.md) |
 | 4. Biomas, hub e apresentação | Em andamento | Hub e casa definidos, MVP com 3 biomas; faltam inimigos dos outros biomas do MVP e a arte. |
 
 Arte vem depois de fechar mecânicas, inimigos, itens, balanceamento e biomas. Protótipo, MVP e implementação só depois da arte — nada de implementação por enquanto (docs v1.6.0).

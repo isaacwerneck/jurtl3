@@ -1,12 +1,12 @@
 ---
 estado: em definição
-versao-docs: v1.7.0
+versao-docs: v1.7.1
 data-decisoes: 2026-12-05
 ---
 
 # Pauta de decisões em aberto
 
-Índice puro (docs v1.6.0, atualizado em docs v1.7.0): esta nota só lista o que falta decidir e onde a decisão vai morar quando fechar. Os números e as regras fechadas moram nas notas de cada sistema — aqui não se repete valor nenhum, para não virar segunda fonte da verdade. O progresso por pilar está no [roadmap](roadmap.md) e a consolidação dos números na [tese de balanceamento geral](balanceamento-geral.md).
+Índice puro (docs v1.6.0, atualizado em docs v1.7.1): esta nota só lista o que falta decidir e onde a decisão vai morar quando fechar. Os números e as regras fechadas moram nas notas de cada sistema — aqui não se repete valor nenhum, para não virar segunda fonte da verdade. O progresso por pilar está no [roadmap](roadmap.md) e a consolidação dos números na [tese de balanceamento geral](balanceamento-geral.md).
 
 ## Em aberto
 
@@ -27,6 +27,7 @@ data-decisoes: 2026-12-05
 | Materiais | Valor de venda e chance de queda de cada material; material de upgrade; cinto (confirmar ou não); lista de papéis de embrulho | [Taxonomia de itens](../itens/taxonomia-de-itens.md) |
 | Arte e áudio | Identidade visual e direção sonora — depois de fechar mecânicas, antes da implementação | [Arte](../arte/arte.md) · [Áudio](../audio/audio.md) |
 | Item único e DPS efetivo | Lista de itens únicos por fonte; ponderação dinâmica do DPS efetivo sob risco | [Recompensas](../itens/recompensas-de-combate.md) · [Dano e defesas](../mecanicas/dano-e-defesas.md) |
+| Encantamentos | Desenvolver a mecânica de encantamentos: itens podem vir com encantamentos, de vários tipos diferentes, ativos e passivos | [Taxonomia de itens](../itens/taxonomia-de-itens.md) |
 
 ## Fechado (resumo, sem números)
 
