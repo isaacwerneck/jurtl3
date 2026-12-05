@@ -1,6 +1,6 @@
 # Jurtl3
 
-**Versão da documentação: docs v1.1.0 (2026-12-05) — pré-alfa, só documentação.**
+**Versão da documentação: docs v1.2.0 (2026-12-05) — pré-alfa, só documentação.**
 **Versão do jogo: nenhuma ainda.** Veja o [versionamento](docs/producao/versionamento.md).
 
 Jurtl3 é um RPG de ação online com visão de cima e pixel art 2D. Você cria um personagem, escolhe como evoluir sua classe e parte do hub para biomas procedurais compartilhados. Quanto mais se afasta da entrada, mais perigosos ficam os encontros. Dá para seguir sozinho, encontrar outros jogadores no caminho ou entrar com eles numa masmorra descoberta durante a expedição.
@@ -12,6 +12,7 @@ Você mira e ataca à distância enquanto se move para desviar dos projéteis. D
 - **Progressão com escolhas.** Mago e Cavaleiro são as primeiras classes. Cada uma usa a mesma estrutura de evolução, com habilidades e melhorias próprias. [Sistema de classes](docs/personagens/sistema-de-classes.md)
 - **Risco nas expedições.** Portais levam a biomas temporários com encontros e masmorras. Na regra base, morrer derruba os itens carregados e custa 20% do XP total. [Expedições](docs/fases/expedicoes-em-biomas.md) · [Morte e retorno](docs/mecanicas/morte-e-retorno.md)
 - **Dano total equivalente entre classes.** Builds ofensivas comparáveis têm a mesma meta de DPS por alvo ao longo de uma rotação. Cada classe pode distribuir esse dano de um jeito entre arma, habilidades e outros efeitos. [Regra de DPS](docs/mecanicas/dano-e-defesas.md#regra-de-dps-entre-classes)
+- **Emergência, não script.** Regras simples por sistema (elementos, superfícies, status) se cruzam e o resultado emerge da interação, em vez de cada cenário ser programado à mão. [Sistemas emergentes](docs/mecanicas/sistemas-emergentes.md)
 
 ## Documentação
 

@@ -12,6 +12,23 @@ Um conjunto ocupa um espaço pequeno e reúne cenário e inimigos do mesmo tema.
 
 **Pontos para a meta do chefe (docs v1.1.0, 2026-12-05, MVP).** Completar um conjunto temático vale **15 pontos** e derrotar o chefe de uma masmorra vale **25 pontos** para a meta do chefe final do bioma. A meta total é de 75 pontos por jogador. [Expedições e portais](expedicoes-em-biomas.md)
 
+**Derrotas dentro da masmorra valem metade (docs v1.2.0, 2026-12-05, MVP).** Para a meta do chefe, derrotar inimigos dentro de uma masmorra conta **metade dos pontos** do valor no bioma: inimigo normal tier 1 vale 0,5, tier 2 vale 1, tier 3 vale 1,5; miniboss vale 5. O chefe de masmorra continua valendo **25 pontos**.
+
+## Desenho da masmorra (docs v1.2.0, 2026-12-05, MVP)
+
+A masmorra é um espaço com **progresso linear**: o grupo avança por um caminho, com bichos espalhados pelo caminho, e no final encontra um **boss**, com recompensas e loot.
+
+No decorrer do caminho até o boss há **vasos**, cada um com chance de soltar um destes resultados:
+
+- drop básico;
+- vida;
+- mana;
+- pouco dinheiro;
+- bicho (um inimigo que sai do vaso);
+- armadilha.
+
+Também pode haver **alguns baús e um miniboss** no caminho, dependendo — do que depende ainda está a definir. As probabilidades e quantidades dos vasos ainda não estão definidas.
+
 ## Da descoberta ao retorno
 
 1. Durante a exploração, o jogador encontra um conjunto, como um navio ocupado por piratas.
