@@ -19,7 +19,7 @@ estado: aprovado
 
 O personagem renasce no hub com os itens que estavam equipados. Não recebe item primário básico de renascimento — essa regra foi substituída na v1.7.0, junto com o fim do drop de 100%. O que cai é mochila e inventário; o baú da casa é storage seguro.
 
-**Poção de retorno (docs v1.7.0).** Saída de emergência: todo mundo começa com **3**; pode ser comprada ou craftada (craft meio chatinho, mas vale mais a pena que comprar — receita e preço a definir no catálogo). Só pode tomar **fora de combate**; volta ao hub em **6 segundos**; se tomar dano forte, o efeito cancela na hora.
+**Poção de retorno (docs v1.7.0, confirmada em docs v2.1.0).** Saída de emergência: todo mundo começa com **3**; pode ser comprada ou craftada (craft meio chatinho, mas vale mais a pena que comprar — receita e preço a definir no catálogo). Só pode tomar **fora de combate**; volta ao hub em **6 segundos**; se tomar dano forte, o efeito cancela na hora.
 
 ## Pontos concedidos por nível
 

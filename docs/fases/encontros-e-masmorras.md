@@ -38,7 +38,7 @@ Também pode haver **miniboss** no caminho (docs v1.4.0, 2026-12-05, MVP): só e
 1. Durante a exploração, o jogador encontra um conjunto, como um navio ocupado por piratas.
 2. Ao concluir o encontro, há uma chance de o chefe ou miniboss deixar uma entrada para uma masmorra do mesmo tema.
 3. Dentro da masmorra, o grupo enfrenta os inimigos e o chefe final. A sequência proposta é derrotar o chefe, pegar o loot e liberar a porta de saída.
-4. **Saída em grupo (docs v1.3.0, 2026-12-05, MVP).** Quando o boss cai, a saída abre por **60 segundos**. Quem não sair volta ao hub sozinho quando o tempo acaba, sem perder nada além do que já tinha.
+4. **Saída em grupo (docs v1.3.0, confirmada em docs v2.1.0 — pergunta reaproveitada fechada).** Quando o boss cai, a saída abre por **60 segundos**. Quem não sair volta ao hub sozinho quando o tempo acaba, sem perder nada além do que já tinha.
 
 ## Destino da saída
 
@@ -57,7 +57,7 @@ Substitui o spawn constante em anel em volta do player (v1.6.0) pelo modelo do R
 - **Miniboss dentro do conjunto:** perto 15%, meio 30%, longe 50%.
 - **Respawn:** conjunto limpo respawna **em outro lugar**, nunca no mesmo ponto na hora. Região limpa fica um tempo sem repovoar para aquele jogador; para outro, pode.
 - **Masmorra:** matar o conjunto pode abrir masmorra do mesmo tipo em **35%** dos casos.
-- **Teto de bichos ativos por zona** (docs v1.8.0): a sugestão de 200 por portal vira referência inicial de playtest, não regra — o teto é por zona e calibra no playtest, para não faltar alvo em grupo nem pesar no servidor.
+- **Teto de bichos ativos (docs v2.1.0):** **200 bichos vivos por portal**, como calibragem inicial de playtest (ajusta no teste), para não faltar alvo em grupo nem pesar no servidor. Substitui a leitura anterior de teto só por zona sem número fechado.
 - Nota: miniboss no conjunto é probabilístico, conforme a tabela acima — não é todo conjunto que tem miniboss.
 
 ## Boss de evento, fases e telegraph (docs v1.7.0)

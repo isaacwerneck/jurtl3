@@ -6,7 +6,7 @@ estado: em definição
 
 - **Dano físico, ligado à Força.** A onda da espada do Cavaleiro é o exemplo inicial.
 - **Dano mágico, ligado à Inteligência.** O projétil da varinha do Mago é o exemplo inicial. A relação entre efeitos elementais e dano mágico será definida no catálogo.
-- **Crítico (docs v1.1.0, 2026-12-05, MVP).** Dano base de **1,5×**, chance de **5% + 1% por ponto de Destreza**. A proteção própria contra crítico reduz o dano extra recebido, não a chance de sofrer o crítico.
+- **Crítico (docs v1.1.0, 2026-12-05, MVP).** Dano base de **1,5×**, chance de **5% + 1% por ponto de Destreza**. A proteção própria contra crítico reduz o dano extra recebido, não a chance de sofrer o crítico. **Fechado em docs v2.1.0** (pergunta reaproveitada): a proteção entra dentro do teto total de bônus/redução, sem virar fonte separada de defesa.
 - **Perfis de defesa.** Armaduras de jogadores e inimigos podem proteger mais contra dano físico, mágico ou crítico. Inimigos podem ter resistências ou suscetibilidades próprias e atacar com os tipos de dano do jogo.
 
 As proteções respondem ao tipo do golpe recebido. Uma onda física e um projétil mágico podem ter resultados diferentes contra o mesmo alvo por causa do perfil de defesa dele.

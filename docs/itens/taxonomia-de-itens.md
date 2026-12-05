@@ -145,7 +145,7 @@ Alguns itens só existem numa fonte — um boss ou uma masmorra específica — 
 - **Pacotes ofensivo/defensivo por classe (gambling):** Mago/Cavaleiro ofensivo e defensivo continuam, no estilo "dinheiro sobrando, compro uns pacotes" — item básico de equipamento da classe, raridade aleatória e difícil de vir forte, **item de boss nunca vem**. Alguns itens específicos só vêm em pacote, para motivar a compra. Não é o caminho eficiente de equipar.
 - **Outros pacotes:** kit de poções; cosméticos de textura por classe e mista; mobília por cômodo, papel de parede e chão; itens equipáveis de personalização do boneco. **Nem todos entram no MVP.** Taxas de drop, quantidades e conteúdo fino de cada pacote ficam para definir depois.
 - **Item único de boss:** cada boss tem **3 tipos de item só dele**, com raridades (ex.: boss de gelo com colete que defende dano de gelo, varinha de gelo e escudo de gelo), mais **2 texturas próprias e ~3 cosméticos**; alguns bosses com 1 a menos, dependendo. A lista por boss fica para o catálogo.
-- **Papel de embrulho:** só visual, sem atributo — aplica textura a qualquer equipável (já estava acima; reforçado aqui para não virar fonte de poder).
+- **Papel de embrulho (confirmado em docs v2.1.0):** só visual, sem atributo — aplica textura a qualquer equipável, vindo de drop ou pacote (já estava acima; reforçado aqui para não virar fonte de poder).
 
 ## Rodada docs v2.0.0 (2026-12-05)
 

@@ -69,7 +69,7 @@ Valores nível 1 em [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inici
 3. **XP exigido exato por nível** dentro da faixa +5–8% e a escala de XP por nível do mundo/distância.
 4. **Crescimento do DPS/HP do jogador por nível** — para acompanhar os +15% por nível do mundo dos inimigos.
 5. **Percentuais de armadura** (velocidade e defesa por peso) e degraus de poção acima de Incomum.
-6. **Teto de bichos ativos por zona**, tempo de respawn e curva de HP de miniboss/boss por nº de jogadores.
+6. **Tempo de respawn** (teto de ativos fechado em 200 vivos/portal na v2.1.0) e curva de HP de miniboss/boss por nº de jogadores.
 7. **Encantamentos** — tipos ativo/passivo e % de chance de vir; **ataques bicho por bicho** (distribuição dos 18 padrões e dano, com orçamento por densidade do padrão); fichas/drops da Floresta Negra e do gelo; números de raça; lista de itens únicos/texturas/cosméticos por boss.
 
 [Roadmap](roadmap.md) · [Decisões em aberto](decisoes-em-aberto.md) · [Balanceamento inicial](balanceamento-inicial.md)
@@ -89,3 +89,8 @@ Enxerto sobre o main, sem merge direto: os números-âncora não mudam. A árvor
 ## 12. Revisão v2.0.0 — o que foi conferido
 
 Veredito: **na reta, com escopo do MVP menor e mais seguro.** Floresta Negra e gelo saem do MVP (só Prado), o que corta o maior risco de quantidade sem mudar o núcleo. Armadura leve/média/pesada e defesa por raridade fecham com teto de redução total de 50%; poção acima de Incomum em % com cooldown de 10 s não vira spam nem obsoleta; multiplicadores de atributo/preço e preços base dão conta econômica sem arbitragem (venda sobre preço pago); XP 100 +6%/nível fecha 30–40 em 10–12 h; crescimento só por atributo/item evita ganho escondido; encantamento subdividido, com chance 5–75% por raridade, elemental só no básico e bolsa de runas mandando no elemento, dentro do teto total e sem empatar com habilidade; vampirismo e sorte com teto pequeno; amuletos únicos sem virar obrigatório; botas sem pulo, com mini dash e congelar água. Passada mob a mob do Prado com teto de invocação e dano por padrão. Contradições corrigidas: MVP de 3 biomas → só Prado; 10 anéis → 11 tipos (equipagem 5 numa mão); catálogo/preços/XP/armadura/encantamento em aberto → fechados. Roadmap recontado em 86% (30/35), sem inflar.
+
+
+## 13. Revisão v2.1.0 — o que foi conferido
+
+Rodada de fechamento sem número-âncora novo: o teto de **200 bichos vivos por portal** é calibragem de playtest e conversa com a densidade por zona (perto 3–6, meio 6–12, longe 12–25, conjunto 15–25) sem faltar alvo para a meta de 75 pontos/jogador nem pesar no servidor; se o playtest mostrar zona vazia ou peso, ajusta-se o teto, não a meta. Poção de retorno (3 iniciais, fora de combate, 6 s, dano forte cancela) mantém a saída custosa sem virar fuga de combate. Papel de embrulho só visual não entra em conta de poder. Passivos (15/classe, dano/defesa/velocidade/utilidade) seguem dentro do teto total único, e a defesa contra crítico reduz só o dano extra dentro desse teto. Portal de iniciante fixo com reposição imediata e saída de masmorra em grupo de 60 s fecham as perguntas reaproveitadas sem mudar ritmo. Arte e som ficam para o final. Roadmap recontado e mantido em 86% (30/35), sem inflar.
