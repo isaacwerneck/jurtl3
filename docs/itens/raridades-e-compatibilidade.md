@@ -19,7 +19,7 @@ Cada item tem raridade e tipo. O nome da raridade aparece junto da cor, e o conj
 
 **Escolhas de nomenclatura e cor.** Incomum é o nome proposto para o nível verde. O violeta claro do Mítico diferencia as duas raridades roxas pelo valor da cor. Os tons exatos ficam para o teste visual.
 
-O item primário concedido na criação e no renascimento fica na raridade **Ruim**, com um pequeno ajuste de dano pelo nível atual para permitir a busca de novos equipamentos. O bônus de nível e a raridade são propriedades separadas. [Renascimento](../mecanicas/morte-e-retorno.md#item-primário-no-renascimento)
+O item primário concedido na criação fica na raridade **Ruim**. No renascimento não há item primário básico: os equipados ficam com o personagem e mochila/inventário caem (docs v1.7.0). [Morte e retorno](../mecanicas/morte-e-retorno.md)
 
 Cada item equipável indica suas classes compatíveis. O jogador pode equipá-lo quando sua classe estiver entre elas. Armas, armaduras e acessórios podem ter pequenos efeitos ativos ou passivos vindos de encantamentos. Quando compatíveis, esses efeitos se somam às escolhas de habilidade e equipamento da build. [Armas e equipamentos](../armas/armas-e-equipamentos.md)
 

@@ -6,14 +6,14 @@ estado: em definição
 
 A proposta inclui personalização de armas e maior variedade de armas, armaduras e outros equipamentos. A variedade pode mudar a aparência e também dar origem a comportamentos diferentes no combate.
 
-- **Personalização.** Dar espaço para o jogador deixar a arma com seu estilo. O modo de obter e aplicar essas alterações fica em aberto.
-- **Efeitos e elementos.** Explorar equipamentos com poderes ou comportamentos próprios, como uma arma que solta fogo. Fica em aberto se elementos serão características do item, modificações ou parte das habilidades de classe.
+- **Personalização.** Papel de embrulho aplica textura a qualquer equipável, só visual, de drop ou pacote (docs v2.1.0). [Taxonomia](../itens/taxonomia-de-itens.md)
+- **Efeitos e elementos.** Encantamento ativo/passivo subdividido por item e classe, elemental só no ataque básico e um por item, com a bolsa de runas mandando no elemento (docs v2.0.0). [Taxonomia](../itens/taxonomia-de-itens.md)
 - **Formas de conseguir.** Drops, compras e trocas conectam o equipamento às expedições e ao [uso da moeda e dos itens](../itens/economia-e-itens.md).
 
 ## Famílias de armas
 
 - **Conjuradores.** Varinhas, cajados, livros e magia com as mãos são a base de opções. O mago elemental, o necromante e outras classes desse grupo podem ter diferenças de acesso por classe.
-- **Cavaleiro.** Pode usar espadas grandes de duas mãos ou espadas de uma mão com escudo, entre as variações de espada a definir.
+- **Cavaleiro.** Pode usar espadas grandes de duas mãos ou espadas de uma mão com escudo, espada de uma mão e de duas mãos fechadas no catálogo (docs v2.0.0).
 
 O item em uso pode mudar o ataque básico, o pesado e os combos de uma classe. Alguns itens podem oferecer também uma habilidade própria. [Controles e combate](../mecanicas/controles-e-combate.md)
 

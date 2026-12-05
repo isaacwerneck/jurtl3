@@ -51,8 +51,7 @@ Slime tier 1, mundo 5, perto do spawn: 5% de chance de Incomum. O mesmo slime, m
 
 ## O que a tabela não cobre (ainda)
 
-- **Quanto cura cada poção, quanto vale cada material e com que chance cai** — a tabela de padrões de poções e preços continua pendente.
-- **Geração dos itens** — preços, custo do item de portal e estoque da loja dependem dela.
+- **Poção, material e preço fechados em docs v2.0.0** (poção em % do máximo, valores de material, preços e portal) — números na [taxonomia](taxonomia-de-itens.md#rodada-docs-v200-2026-12-05). Chance de queda de cada material segue na pauta.
 - **Itens por inimigo** — cada bicho tem sua tabela de materiais em [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inicial.md); os outros biomas entram bioma por bioma.
 
 [Voltar a Itens](itens.md) · [Recompensas e saquinhos de loot](recompensas-de-combate.md) · [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inicial.md)

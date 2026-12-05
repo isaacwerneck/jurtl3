@@ -1,12 +1,12 @@
 ---
 estado: em definição
-versao-docs: v2.1.0
+versao-docs: v2.2.0
 data-decisoes: 2026-12-05
 ---
 
 # Pauta de decisões em aberto
 
-Índice puro (docs v1.6.0, atualizado em docs v2.1.0): esta nota só lista o que falta decidir e onde a decisão vai morar quando fechar. Os números e as regras fechadas moram nas notas de cada sistema — aqui não se repete valor nenhum, para não virar segunda fonte da verdade. O progresso por pilar está no [roadmap](roadmap.md) e a consolidação dos números na [tese de balanceamento geral](balanceamento-geral.md).
+Índice puro (docs v1.6.0, atualizado em docs v2.2.0): esta nota só lista o que falta decidir e onde a decisão vai morar quando fechar. Os números e as regras fechadas moram nas notas de cada sistema — aqui não se repete valor nenhum, para não virar segunda fonte da verdade. O progresso por pilar está no [roadmap](roadmap.md) e a consolidação dos números na [tese de balanceamento geral](balanceamento-geral.md).
 
 ## Em aberto
 
@@ -22,6 +22,7 @@ data-decisoes: 2026-12-05
 
 ## Fechado (resumo, sem números)
 
+- Docs v2.2.0: auditoria de organização sem decisão nova (textos velhos corrigidos, roadmap mantido em 86%).
 - Docs v2.1.0: teto de ativos por portal, poção de retorno, papel de embrulho, passivos e as 4 perguntas reaproveitadas (portal de iniciante fixo, saída de masmorra em grupo, defesa contra crítico, revisão fina de habilidades); arte e som para o final.
 
 - Classes, árvore enxuta genealógica (15 passivos/classe), habilidades, movimentação e criação com spin: [Sistema de classes](../personagens/sistema-de-classes.md) · [Mago](../personagens/mago.md) · [Cavaleiro](../personagens/cavaleiro.md) · [Criação de personagem](../personagens/criacao-de-personagem.md) · [Visualizador da árvore](../../relatorio-visual/index.html)

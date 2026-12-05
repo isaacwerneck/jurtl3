@@ -31,7 +31,7 @@ Há dois itens de redistribuição que podem ser encontrados ou comprados. Um de
 - **Detalhe da loja (docs v1.4.0):** poção de vida e de mana em Ruim, Normal e Incomum; poção de velocidade de movimento e de ataque só a partir de Incomum; poção de XP não vende na loja, só dropa. Item avulso: arma e armadura básica Ruim e Normal, material básico de craft e item de portal. Pacote Mago Ofensivo: cajado ou varinha, túnica leve, anel de dano; Mago Defensivo: livro, manto, amuleto de defesa; Cavaleiro Ofensivo: espada, armadura média, anel de dano; Cavaleiro Defensivo: espada e escudo, armadura pesada, amuleto de defesa. Pacote de poções: vida, mana e velocidade em quantidade maior, mais barato que comprar uma por uma.
 - **Chance de raridade maior na compra (docs v1.8.0):** 10% uma raridade acima, 2% duas acima; venda sempre sobre o preço pago, sem lucro de arbitragem. Detalhe na [taxonomia](taxonomia-de-itens.md).
 - **O item de spin NÃO pode ser comprado** — só dropa ou vem em pacotinho. [Criação de personagem](../personagens/criacao-de-personagem.md)
-- **Preços dos itens e custo do item de portal ainda pendentes** — dependem da geração dos itens.
+- **Preços e custo do item de portal fechados em docs v2.0.0** — números na [taxonomia](taxonomia-de-itens.md#rodada-docs-v200-2026-12-05).
 
 ## Primeiro item repetido
 

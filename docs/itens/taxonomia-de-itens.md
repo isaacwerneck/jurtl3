@@ -95,7 +95,7 @@ Tipos, sem lista fechada ainda:
 ## Loja — detalhada (docs v1.4.0, 2026-12-05, MVP)
 
 - **Poção:** poção de vida e de mana em Ruim, Normal e Incomum; poção de velocidade de movimento e de ataque só a partir de Incomum; **poção de XP não vende na loja, só dropa**.
-- **Item avulso:** arma básica Ruim e Normal, armadura básica Ruim e Normal, material básico de craft e item de portal (preço a definir quando os itens forem gerados).
+- **Item avulso:** arma básica Ruim e Normal, armadura básica Ruim e Normal, material básico de craft e item de portal (preço fechado na v2.0.0, ver fim desta nota).
 - **Pacotes por classe — item de pacote só sai no pacote, não vende avulso:**
   - Mago Ofensivo: cajado ou varinha, túnica leve, anel de dano.
   - Mago Defensivo: livro, manto, amuleto de defesa.
@@ -103,7 +103,7 @@ Tipos, sem lista fechada ainda:
   - Cavaleiro Defensivo: espada e escudo, armadura pesada, amuleto de defesa.
 - **Pacote de poções:** poção de vida, poção de mana e poção de velocidade, em quantidade maior e mais barato que comprar uma por uma.
 - **Chance de raridade maior na compra (docs v1.8.0):** 10% de vir uma raridade acima e 2% de vir duas acima. A venda é sempre sobre o **preço pago**, nunca sobre a raridade que veio — sem arbitragem comprar-revender.
-- Preços dos itens e custo do item de portal continuam pendentes — dependem da geração dos itens. Venda na loja: 50% do preço de compra (docs v1.3.0). [Economia e destino dos itens](economia-e-itens.md)
+- Preços e custo do item de portal fechados em docs v2.0.0 (ver fim desta nota). Venda na loja: 50% do preço de compra (docs v1.3.0). [Economia e destino dos itens](economia-e-itens.md)
 
 ## Personalização
 
@@ -122,10 +122,10 @@ Cosmético — não muda dano nem defesa, só a aparência.
 
 ## Decisões docs v1.6.0 (2026-12-05)
 
-- **Catálogo inicial:** gerar **1 item para cada categoria que existe, em todas as raridades**, e balancear a partir daí. Os itens em si (nome, atributos, preço) ainda não foram gerados.
+- **Catálogo inicial:** gerar **1 item para cada categoria que existe, em todas as raridades**, e balancear a partir daí. Atributos por fórmula e preços fechados em docs v2.0.0 (ver fim desta nota).
 - **Duas mãos:** espada de duas mãos dá **+30% de dano**, sem escudo e sem bloqueio; uma mão + escudo mantém o dano normal com bloqueio. O **cajado do Mago é item de duas mãos**.
 - **Armadura — padrão único para todas as classes, sem penalidade de mana** (substitui a regra anterior de peso pesando na mana do Mago): pesado perde velocidade de movimento e de ataque e ganha defesa; leve ganha velocidade e perde defesa; médio é o equilíbrio. Quem diferencia é a build e o item, não a classe. Os percentuais exatos de velocidade/defesa por peso ainda faltam.
-- **Anéis:** **5 anéis, numa mão só, por enquanto**; os 10 (duas mãos) ficam para depois.
+- **Anéis:** equipagem de **5 numa mão só, por enquanto**; 11 tipos fechados na v2.0.0 (ver fim desta nota), duas mãos depois.
 - **Personalização:** **1 slot de costas para equipável** (mochila, aljava, bolsa de runas, estandarte) **+ 2 slots cosméticos difíceis separados** (asa, auréola — só visual raro). Cosmético não compete com poder no mesmo slot.
 - **Poções (docs v1.6.0, valores fixos):** vida Ruim 20 HP, vida Normal 50 HP, mana Ruim 15 — **substituídos em docs v1.8.0** pela poção em % do máximo (ver fim desta nota).
 - **Craft (receitas básicas, na mesa de craft da casa):** poção de vida Ruim = 3 essências verdes; poção de mana Ruim = 3 essências de orvalho; poção de velocidade de movimento = 3 essências amarelas + 1 pele; poção de XP = o craft mais difícil do jogo (essências de todas as cores + item raro de boss).
@@ -137,9 +137,9 @@ Alguns itens só existem numa fonte — um boss ou uma masmorra específica — 
 ## Catálogo inicial, encantamentos e pacotes (docs v1.8.0, 2026-12-05)
 
 - **Composição do catálogo inicial:** 1 item por categoria, em todas as raridades — Mago: cajado, varinha, livro; Cavaleiro: espada de uma mão, espada de duas mãos, escudo; armadura leve/média/pesada por classe em cabeça, peito e parte de baixo; acessórios: algumas botas, aljava e equivalente do Cavaleiro nas costas, 11 anéis, 3 amuletos (mais cinto, acima); consumíveis: vida, mana, velocidade de movimento, velocidade de ataque, elixir, bomba, XP e retorno.
-- **Geração por fórmula:** item comum é gerado por **base × multiplicador de raridade** (nome e atributo derivados), porque ~50 tipos × 8 raridades não fecham à mão. Só o item único de boss é feito à mão. Atributos por raridade e preços ainda faltam — são o próximo passo do catálogo.
-- **Encantamentos:** item pode vir com encantamento **ativo** (o jogador usa) ou **passivo** (funciona sozinho), de vários tipos, com força pela raridade e **% de chance de vir ou não** (probabilidade a definir). O encantamento entra **dentro do orçamento do item**, não soma por cima — senão vira power creep e quebra o DPS efetivo igual. Tipos de encantamento ficam para desenvolver depois, para dar variedade ao catálogo.
-- **Poção em % do máximo (substitui os valores fixos da v1.6.0):** vida Ruim cura **15% da vida máxima**, Normal **30%**, Incomum **50%**; mana igual, em % da mana máxima. **Cooldown de uso** (sugestão inicial de playtest: 10 s) para não virar spam. Em % ela não fica obsoleta quando a vida cresce com o nível. Degraus acima de Incomum seguem a mesma escada, a fechar no catálogo.
+- **Geração por fórmula:** item comum é gerado por **base × multiplicador de raridade** (nome e atributo derivados), porque ~50 tipos × 8 raridades não fecham à mão. Só o item único de boss é feito à mão. Atributos por raridade e preços fechados em docs v2.0.0 (ver fim desta nota).
+- **Encantamentos:** item pode vir com encantamento **ativo** (o jogador usa) ou **passivo** (funciona sozinho), de vários tipos, com força pela raridade e **% de chance de vir ou não** (fechada na v2.0.0: 5–75% por raridade). O encantamento entra **dentro do orçamento do item**, não soma por cima — senão vira power creep e quebra o DPS efetivo igual. Tipos de encantamento ficam para desenvolver depois, para dar variedade ao catálogo.
+- **Poção em % do máximo (substitui os valores fixos da v1.6.0):** vida Ruim cura **15% da vida máxima**, Normal **30%**, Incomum **50%**; mana igual, em % da mana máxima. **Cooldown de uso** (sugestão inicial de playtest: 10 s) para não virar spam. Em % ela não fica obsoleta quando a vida cresce com o nível. Degraus acima de Incomum fechados em docs v2.0.0 (Raro 65%, Épico 80%, Lendário 100%).
 - **Aljava (variações fechadas):** explosiva, venenosa, de lentidão e de espinhos (dano em área que atravessa). **Estandarte de guerra (4 tipos fechados):** atordoamento, empurrão (knockback), dano e **aumento da regeneração base** — regeneração só fora de combate, como a regra geral; **não é autocura em combate**. Balancear o aumento para não quebrar o tempo de recuperação entre lutas.
 - **Loja avulsa só com item de base:** item forte só em masmorra/boss. Pacotes abaixo são a exceção controlada.
 - **Pacotes ofensivo/defensivo por classe (gambling):** Mago/Cavaleiro ofensivo e defensivo continuam, no estilo "dinheiro sobrando, compro uns pacotes" — item básico de equipamento da classe, raridade aleatória e difícil de vir forte, **item de boss nunca vem**. Alguns itens específicos só vêm em pacote, para motivar a compra. Não é o caminho eficiente de equipar.

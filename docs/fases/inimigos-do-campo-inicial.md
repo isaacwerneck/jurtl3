@@ -80,7 +80,7 @@ A geração do bioma é procedural e o respawn é constante, então o Campo Inic
 
 **Essência verde (docs v1.4.0, 2026-12-05, MVP):** material básico de qualidade **Ruim** para craftar alguns itens. Vende por pouquíssimo — item quase sem valor, mas útil para coisas básicas. A poção de vida Ruim cura pouco.
 
-**Balanceamento é a chave.** Os números de drops e poções (quanto cura, quanto vale, com que chance cai) ficam para definir depois, numa **tabela de padrões** para servir de base para todos os inimigos e itens. A tabela de loot padronizada (tier × nível do mundo × distância do spawn) foi fechada em docs v1.5.0 — ver [tabela de loot](../itens/tabela-de-loot.md).
+**Balanceamento é a chave.** Tabela de loot padronizada fechada em docs v1.5.0 e números de poção/material/preço fechados em docs v2.0.0, na [taxonomia](../itens/taxonomia-de-itens.md#rodada-docs-v200-2026-12-05).
 
 ## Goblins
 
@@ -298,9 +298,9 @@ Balanceado contra o DPS de ~20 do jogador nível 1 e o portal de ~40 minutos:
 | Tier 3 (miniboss) | 600 | 20 | −20% |
 | Boss | 3000 | 30 | −30% |
 
-Escala: **+15% de HP e de dano por nível do mundo acima do 1**. A aparição segue o spawn blindado de [Encontros e masmorras](encontros-e-masmorras.md) (pesos por tier, distância e nível do bioma).
+Escala: **+15% de HP e de dano por nível do mundo acima do 1**. A aparição segue o spawn por zona de [Encontros e masmorras](encontros-e-masmorras.md) (pesos por tier, distância e nível do bioma).
 
-Os **ataques de cada bicho serão definidos depois**, um por um: área e formato do melee (sombra no chão), dash, projéteis de gosma e outros padrões, velocidades e telegraphs diferentes para todo mundo, incluindo minibosses e bosses. **Miniboss tem ~3 fases de ataque; boss, ~6 fases.**
+Os **ataques de cada bicho foram definidos na passada mob a mob do Prado (docs v2.0.0, abaixo)**: área e formato do melee (sombra no chão), dash, projéteis e padrões por família. **Miniboss tem ~3 fases de ataque; boss, ~6 fases.**
 
 ## Passada mob a mob do Prado (docs v2.0.0, 2026-12-05)
 

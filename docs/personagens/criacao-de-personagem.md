@@ -20,7 +20,7 @@ Na criação do personagem, **a raça e a classe são sorteadas numa roleta alea
 
 - O **item de spin** dá mais roletadas.
 - **O item de spin NÃO pode ser comprado: só dropa ou vem em pacotinho.**
-- As listas de raças e de classes da roleta, com os buffs e debuffs de cada uma, ficam para definir depois.
+- Listas da roleta fechadas: 5 raças (docs v1.8.0, detalhe na v2.0.0) e classes do MVP Mago/Cavaleiro — ver abaixo.
 
 [Voltar a Sistema de classes](sistema-de-classes.md) · [Taxonomia de itens](../itens/taxonomia-de-itens.md) · [Primeiros dez minutos](../producao/primeiros-dez-minutos.md)
 

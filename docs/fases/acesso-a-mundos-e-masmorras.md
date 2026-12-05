@@ -4,7 +4,7 @@ estado: ideia
 
 # Entrada nos mundos e nas masmorras
 
-O jogador passa pelo hub antes do primeiro combate. De lá, pode ir para um bioma de iniciante com vida, cor e movimento, onde pratica ataque e esquiva cedo. Os mundos seguintes têm bloqueios por nível. A entrada nas masmorras continua em avaliação. [Primeiros dez minutos](../producao/primeiros-dez-minutos.md)
+O jogador passa pelo hub antes do primeiro combate. De lá, pode ir para um bioma de iniciante com vida, cor e movimento, onde pratica ataque e esquiva cedo. Os mundos seguintes têm bloqueios por nível. A entrada nas masmorras segue a regra fechada de [Encontros e masmorras](encontros-e-masmorras.md); esta nota guarda o registro histórico das alternativas. [Primeiros dez minutos](../producao/primeiros-dez-minutos.md)
 
 A proposta atual combina portais abertos por item e portais públicos gerados pelo servidor na área de biomas do hub. O [fluxo das expedições procedurais](expedicoes-em-biomas.md) detalha essa direção. A comparação abaixo registra as alternativas consideradas na etapa anterior.
 
