@@ -1,6 +1,6 @@
 ---
 estado: proposta
-versao-docs: v1.4.0
+versao-docs: v1.5.0
 data-decisoes: 2026-12-05
 ---
 
@@ -40,10 +40,19 @@ Exemplos aprovados:
 ## Acessórios
 
 - **Bota:** várias botas diferentes, com habilidades diferentes.
-- **Item de costas:** mochila, aljava e afins — mesmo que a classe não use flecha, pode usar mochila, por exemplo.
+- **Item de costas:** mochila, aljava e afins — mesmo que a classe não use flecha, pode usar mochila, por exemplo. Cada classe tem um item de costas próprio que dita como o ataque básico funciona — ver abaixo.
+- **Flecha NÃO é item consumível (docs v1.5.0, 2026-12-05, MVP).** O ataque básico de todas as classes é infinito e nunca gasta nada — senão a classe de arqueiro seria uma merda, tendo que gastar flecha o tempo todo.
 - **Anel:** até **10 anéis, um em cada dedo**. No perfil de equipáveis há um menuzinho com a mão, onde se coloca o anel em cada dedo. Os anéis serão criados depois — a ideia é fazer anel para caramba.
 - **Amuleto / cordão:** no pescoço.
 - **Cinto:** não confirmado.
+
+## Itens de costas por classe (docs v1.5.0, 2026-12-05, MVP)
+
+Um por classe, todos no slot de costas. O item dita a velocidade de recarga, a velocidade de ataque e o tipo do tiro do ataque básico — e, em alguns casos, do ataque pesado também. É o mesmo padrão para Mago e Cavaleiro, com os equivalentes de cada um, para ficar balanceado e funcional.
+
+- **Arqueiro — aljava:** dita velocidade de recarga das flechas, velocidade de ataque e o tipo do tiro. Variações a criar, ex.: flecha explosiva, flecha venenosa, flecha que dá lentidão e flecha que solta espinhos em volta, dá dano em área e atravessa os bichos.
+- **Mago — bolsa de runas:** dita velocidade de recarga e o dano elemental das magias (Fogo, Gelo, Raio, Água).
+- **Cavaleiro — estandarte de guerra:** 4 tipos a inventar, ex.: atordoamento e knockback, balanceados para ficar funcional.
 
 ## Consumíveis
 
@@ -109,4 +118,4 @@ Cosmético — não muda dano nem defesa, só a aparência.
 - **Item de casa:** móvel e objeto.
 - **Casa NÃO fica no hub.** No hub você dropa o portal e entra em outro mundinho / sala — lá é a tua casa e você personaliza tudo lá. **Não há decoração no hub**: os personagens e as pessoas não adicionam nada lá. [Casa do jogador](../mundo/casa-do-jogador.md)
 
-[Voltar a Itens](itens.md) · [Economia e destino dos itens](economia-e-itens.md) · [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inicial.md)
+[Voltar a Itens](itens.md) · [Economia e destino dos itens](economia-e-itens.md) · [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inicial.md) · [Tabela de loot](tabela-de-loot.md)

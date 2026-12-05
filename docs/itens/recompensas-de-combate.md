@@ -19,6 +19,10 @@ Atingir o mínimo dá direito ao **XP do inimigo e ao saque individual**. A fór
 
 Um saque individual pode ter mais de um item e combinar equipamento, poções, cosméticos e outras categorias. Os inimigos e chefes terão tabelas próprias. A quantidade de itens além do mínimo e as probabilidades serão detalhadas quando esses encontros forem criados.
 
+## Tabela de loot (docs v1.5.0, 2026-12-05, MVP)
+
+A raridade do drop segue um padrão único para todos os biomas: base por tier do bicho (Tier 1 Ruim 70% / Normal 25% / Incomum 5%; Tier 2 Ruim 50% / Normal 35% / Incomum 13% / Raro 2%; Tier 3 miniboss Normal 40% / Incomum 40% / Raro 18% / Épico 2%; Boss Incomum 40% / Raro 40% / Épico 18% / Lendário 2%), multiplicada pelo nível do mundo (1–10 ×1, 11–20 ×1,5, 21–30 ×2, 31+ ×3) e pela distância do spawn (perto ×1, meio ×1,5, longe ×2). Valores iniciais para playtest. [Tabela de loot](tabela-de-loot.md)
+
 ## XP em party e com outros jogadores (docs v1.3.0, 2026-12-05, MVP)
 
 - O XP é compartilhado em **todos os tipos de bicho**, inclusive bosses e minibosses — mesmo com quem **não está na mesma party** batendo no mesmo bicho.
