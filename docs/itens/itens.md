@@ -16,3 +16,5 @@ Registre como itens entram na sessão e quais decisões eles criam.
 - [Recompensas e saquinhos de loot](recompensas-de-combate.md)
 
 [Voltar ao índice](../indice.md)
+
+- [Tabela de loot](tabela-de-loot.md)

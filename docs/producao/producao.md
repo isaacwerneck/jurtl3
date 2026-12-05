@@ -5,6 +5,7 @@
 - [Roadmap de design](roadmap.md) acompanha os percentuais por pilar e os marcos da documentação.
 - [Pauta de decisões em aberto](decisoes-em-aberto.md) reúne as próximas decisões e os sistemas que dependem delas.
 - [Balanceamento inicial](balanceamento-inicial.md) compara os atributos, as armas e as rotações de Mago e Cavaleiro.
+- [Tese de balanceamento geral](balanceamento-geral.md) consolida DPS, inimigos, loot, spawn, XP, poções, armadura e curva de nível.
 
 ## Rodadas de decisões
 

@@ -1,5 +1,5 @@
 ---
-estado: brainstorm
+estado: ideia
 ---
 
 # Entrada nos mundos e nas masmorras

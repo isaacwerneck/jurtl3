@@ -1,5 +1,5 @@
 ---
-estado: pesquisa
+estado: ideia
 tags:
   - referencia
   - game-design

@@ -1,12 +1,12 @@
 ---
-estado: proposta
-versao-docs: v1.5.0
+estado: aprovado
+versao-docs: v1.6.0
 data-decisoes: 2026-12-05
 ---
 
 # Inimigos do Campo Inicial — Prado Verde
 
-Lista de nomes aprovada em docs v1.4.0 (2026-12-05, MVP) e **fichas resumidas aprovadas em docs v1.5.0 (2026-12-05, MVP)**. Cada ficha traz tier, comportamento no padrão de variações e drops de material. A raridade do drop segue a [tabela de loot](../itens/tabela-de-loot.md): depende do tier do bicho, do nível do mundo e da distância ao spawn. Porcentagens de aparição de cada bicho ficam para depois.
+Lista de nomes aprovada em docs v1.4.0 (2026-12-05, MVP) e **fichas resumidas aprovadas em docs v1.5.0 (2026-12-05, MVP)**. Cada ficha traz tier, comportamento no padrão de variações e drops de material. A raridade do drop segue a [tabela de loot](../itens/tabela-de-loot.md): depende do tier do bicho, do nível do mundo e da distância ao spawn. A aparição segue o spawn blindado (docs v1.6.0).
 
 A geração do bioma é procedural e o respawn é constante, então o Campo Inicial precisa de bastante conteúdo — mesmo que parte seja "preencher linguiça". Cada variação tem que ter uma personalidade própria, ainda que rasa, única pelo menos para aquele momento.
 
@@ -286,3 +286,18 @@ Variação **não é só visual — é modelo de combate**. O padrão abaixo val
 - **Melee:** formato do ataque, velocidade, telegraph com sombra antes ou não, telegraph sonoro.
 
 [Voltar a Biomas](biomas.md) · [Encontros e masmorras](encontros-e-masmorras.md) · [Taxonomia de itens](../itens/taxonomia-de-itens.md) · [Tabela de loot](../itens/tabela-de-loot.md)
+
+## Números por tier e ataques (docs v1.6.0, 2026-12-05 — valores iniciais para playtest)
+
+Balanceado contra o DPS de ~20 do jogador nível 1 e o portal de ~40 minutos:
+
+| Tier | HP (nível 1) | Dano | Defesa |
+| --- | ---: | ---: | ---: |
+| Tier 1 | 60 | 6 | 0% |
+| Tier 2 | 150 | 12 | −10% |
+| Tier 3 (miniboss) | 600 | 20 | −20% |
+| Boss | 3000 | 30 | −30% |
+
+Escala: **+15% de HP e de dano por nível do mundo acima do 1**. A aparição segue o spawn blindado de [Encontros e masmorras](encontros-e-masmorras.md) (pesos por tier, distância e nível do bioma).
+
+Os **ataques de cada bicho serão definidos depois**, um por um: área e formato do melee (sombra no chão), dash, projéteis de gosma e outros padrões, velocidades e telegraphs diferentes para todo mundo, incluindo minibosses e bosses. **Miniboss tem ~3 fases de ataque; boss, ~6 fases.**

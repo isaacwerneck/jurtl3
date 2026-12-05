@@ -1,5 +1,5 @@
 ---
-estado: proposta
+estado: aprovado
 ---
 
 # Recompensas e saquinhos de loot
@@ -8,7 +8,7 @@ estado: proposta
 
 A vida máxima do inimigo é a referência para medir o percentual de dano de cada jogador. **Decisão docs v1.1.0 (2026-12-05, MVP):** o mínimo exigido é **5% da vida máxima** para inimigo normal, **10%** para miniboss e **15%** para boss. A mesma regra se aplica a inimigos comuns e chefes.
 
-Atingir o mínimo dá direito ao **XP do inimigo e ao saque individual**. A fórmula, os valores de recompensa e o tratamento de contribuições muito pequenas serão estudados durante o balanceamento.
+Atingir o mínimo dá direito ao **XP do inimigo e ao saque individual**. A fórmula foi fechada em docs v1.6.0 (ver fim desta nota); os valores de XP base por bicho seguem em aberto.
 
 **Contribuições pequenas (docs v1.3.0, 2026-12-05, MVP).** Quem deu menos que o mínimo não ganha XP nem loot daquele inimigo, mas ganha **1 ponto de participação**, que conta para a meta do chefe se o grupo matar o boss.
 
@@ -21,7 +21,7 @@ Um saque individual pode ter mais de um item e combinar equipamento, poções, c
 
 ## Tabela de loot (docs v1.5.0, 2026-12-05, MVP)
 
-A raridade do drop segue um padrão único para todos os biomas: base por tier do bicho (Tier 1 Ruim 70% / Normal 25% / Incomum 5%; Tier 2 Ruim 50% / Normal 35% / Incomum 13% / Raro 2%; Tier 3 miniboss Normal 40% / Incomum 40% / Raro 18% / Épico 2%; Boss Incomum 40% / Raro 40% / Épico 18% / Lendário 2%), multiplicada pelo nível do mundo (1–10 ×1, 11–20 ×1,5, 21–30 ×2, 31+ ×3) e pela distância do spawn (perto ×1, meio ×1,5, longe ×2). Valores iniciais para playtest. [Tabela de loot](tabela-de-loot.md)
+A raridade do drop segue o padrão único da [tabela de loot](tabela-de-loot.md) — base por tier, multiplicador por nível do mundo e por distância do spawn. Os números moram só lá.
 
 ## XP em party e com outros jogadores (docs v1.3.0, 2026-12-05, MVP)
 
@@ -36,3 +36,7 @@ A raridade do drop segue um padrão único para todos os biomas: base por tier d
 Os itens têm tipo e raridade. Quando pertencerem a um conjunto, exibem essa informação também. Um item azul raro do conjunto dos piratas é um exemplo de classificação. As armas e itens usados por inimigos e seus ataques terão equivalentes jogáveis, para que ver um poder em combate ajude o jogador a decidir o que quer buscar ou trocar. [Armas e equipamentos](../armas/armas-e-equipamentos.md)
 
 [Voltar a Itens](itens.md) · [Expedições em biomas](../fases/expedicoes-em-biomas.md)
+
+## Fórmula de XP por contribuição (docs v1.6.0, 2026-12-05)
+
+**XP individual = XP base do bicho × (dano causado / vida máxima)**, contando só quem passou do mínimo já decidido (5% normal, 10% miniboss, 15% boss). O XP passivo de party (0,5% por jogador, docs v1.3.0) continua como está. O XP base de cada bicho ainda falta — depende da curva de nível (ver [balanceamento geral](../producao/balanceamento-geral.md)).

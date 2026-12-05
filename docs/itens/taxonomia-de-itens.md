@@ -1,6 +1,6 @@
 ---
-estado: proposta
-versao-docs: v1.5.0
+estado: aprovado
+versao-docs: v1.6.0
 data-decisoes: 2026-12-05
 ---
 
@@ -14,7 +14,7 @@ Raridades (8, já definidas no projeto): Ruim, Normal, Incomum, Raro, Épico, Le
 
 - **Mago:** cajado, varinha e livro de magia.
 - **Cavaleiro:** espada de uma mão, espada de duas mãos e escudo.
-- **Mecânica de duas mãos — a definir.** Todos os players e classes conseguem usar itens nas duas mãos; como isso funciona (o que combina com o quê, o que ganha e o que perde) fica para definir depois.
+- **Mecânica de duas mãos — definida em docs v1.6.0** (ver seção no fim desta nota).
 
 ## Armadura
 
@@ -23,8 +23,7 @@ Cabeça, peito e parte de baixo para todas as classes, em **3 pesos** cada: leve
 - **Leve:** mais mobilidade — armadura de malha, armadura de couro e afins.
 - **Médio:** balanceado.
 - **Pesado:** para quem não liga muito para velocidade e quer mais tankar — mais defesa, menos velocidade.
-- **Para o Mago, o peso também pesa na mana:** leve ajuda a regen de mana, pesado ajuda a defesa e atrapalha a mana.
-- **Balanceamento de peso e velocidade por classe fica para depois.**
+- **Peso sem penalidade de mana (docs v1.6.0):** o padrão de velocidade/defesa por peso é o mesmo para todas as classes (ver seção no fim desta nota).
 
 Exemplos aprovados:
 
@@ -42,7 +41,7 @@ Exemplos aprovados:
 - **Bota:** várias botas diferentes, com habilidades diferentes.
 - **Item de costas:** mochila, aljava e afins — mesmo que a classe não use flecha, pode usar mochila, por exemplo. Cada classe tem um item de costas próprio que dita como o ataque básico funciona — ver abaixo.
 - **Flecha NÃO é item consumível (docs v1.5.0, 2026-12-05, MVP).** O ataque básico de todas as classes é infinito e nunca gasta nada — senão a classe de arqueiro seria uma merda, tendo que gastar flecha o tempo todo.
-- **Anel:** até **10 anéis, um em cada dedo**. No perfil de equipáveis há um menuzinho com a mão, onde se coloca o anel em cada dedo. Os anéis serão criados depois — a ideia é fazer anel para caramba.
+- **Anel:** **5 anéis, numa mão só, por enquanto** (docs v1.6.0); os 10, um em cada dedo, ficam para depois. No perfil de equipáveis há um menuzinho com a mão. Os anéis serão criados depois.
 - **Amuleto / cordão:** no pescoço.
 - **Cinto:** não confirmado.
 
@@ -113,9 +112,19 @@ Cosmético — não muda dano nem defesa, só a aparência.
   - Cima: cabelo, chapéu.
   - Meio: camisa, casaco.
   - Baixo: calça, bota, tênis.
-- **2 slots personalizáveis mais difíceis de conseguir** (ex.: asas, auréola e outros a inventar).
+- **2 slots cosméticos difíceis, separados do slot de costas** (docs v1.6.0): asa, auréola e outros a inventar — só visual raro, sem atributo.
 - **Papel de embrulho:** aplica uma textura a **qualquer item equipável** — do anel ao chapéu, da armadura e do capacete à arma. Vários papéis a criar depois; vendidos em pacotes ou dropados.
 - **Item de casa:** móvel e objeto.
 - **Casa NÃO fica no hub.** No hub você dropa o portal e entra em outro mundinho / sala — lá é a tua casa e você personaliza tudo lá. **Não há decoração no hub**: os personagens e as pessoas não adicionam nada lá. [Casa do jogador](../mundo/casa-do-jogador.md)
 
 [Voltar a Itens](itens.md) · [Economia e destino dos itens](economia-e-itens.md) · [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inicial.md) · [Tabela de loot](tabela-de-loot.md)
+
+## Decisões docs v1.6.0 (2026-12-05)
+
+- **Catálogo inicial:** gerar **1 item para cada categoria que existe, em todas as raridades**, e balancear a partir daí. Os itens em si (nome, atributos, preço) ainda não foram gerados.
+- **Duas mãos:** espada de duas mãos dá **+30% de dano**, sem escudo e sem bloqueio; uma mão + escudo mantém o dano normal com bloqueio. O **cajado do Mago é item de duas mãos**.
+- **Armadura — padrão único para todas as classes, sem penalidade de mana** (substitui a regra anterior de peso pesando na mana do Mago): pesado perde velocidade de movimento e de ataque e ganha defesa; leve ganha velocidade e perde defesa; médio é o equilíbrio. Quem diferencia é a build e o item, não a classe. Os percentuais exatos de velocidade/defesa por peso ainda faltam.
+- **Anéis:** **5 anéis, numa mão só, por enquanto**; os 10 (duas mãos) ficam para depois.
+- **Personalização:** **1 slot de costas para equipável** (mochila, aljava, bolsa de runas, estandarte) **+ 2 slots cosméticos difíceis separados** (asa, auréola — só visual raro). Cosmético não compete com poder no mesmo slot.
+- **Poções (valores iniciais):** vida Ruim cura **20 HP**, vida Normal cura **50 HP**, mana Ruim restaura **15 de mana**; preço segue a escada de raridade. Os demais degraus da tabela de poções ainda faltam.
+- **Craft (receitas básicas, na mesa de craft da casa):** poção de vida Ruim = 3 essências verdes; poção de mana Ruim = 3 essências de orvalho; poção de velocidade de movimento = 3 essências amarelas + 1 pele; poção de XP = o craft mais difícil do jogo (essências de todas as cores + item raro de boss).

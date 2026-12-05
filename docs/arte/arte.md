@@ -1,3 +1,9 @@
+---
+estado: em definição
+versao-docs: v1.6.0
+data-decisoes: 2026-12-05
+---
+
 # Arte
 
 Registre a direção visual. Se a proposta usar pixel art, descreva como os sprites vão manter consistência no jogo.
@@ -28,3 +34,7 @@ Cosmético — não muda dano nem defesa, só a aparência. Skin de personagem p
 - [Referências visuais para a direção de arte](referencias-visuais.md)
 
 [Voltar ao índice](../indice.md)
+
+## Ordem de trabalho (docs v1.6.0, 2026-12-05)
+
+Primeiro fecham-se **mecânicas, inimigos, itens, balanceamento e biomas** — tudo do jogo definido. **Depois** vem a direção de arte (identidade visual e sonora), e só depois da arte se pensa em implementação. Sem protótipo nem MVP por enquanto.

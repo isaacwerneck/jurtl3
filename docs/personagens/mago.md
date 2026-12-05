@@ -1,6 +1,6 @@
 ---
-estado: rascunho
-versao-docs: v1.1.0
+estado: aprovado
+versao-docs: v1.6.0
 data-decisoes: 2026-12-05
 ---
 

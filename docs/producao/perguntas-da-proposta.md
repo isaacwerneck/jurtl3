@@ -1,5 +1,5 @@
 ---
-estado: brainstorm
+estado: aprovado
 ---
 
 # Perguntas para fechar a primeira proposta
@@ -19,7 +19,9 @@ A rodada original está registrada. As perguntas seguintes estão na [pauta de d
 - **7. Desvios e risco no mapa.** Dentro do bioma, a distância do ponto central de entrada aumenta o desafio e a frequência de conjuntos temáticos, que podem abrir masmorras. A travessia entre mundos tem bloqueio por nível, com eventual requisito adicional em aberto. [Encontros temáticos e masmorras](../fases/encontros-e-masmorras.md)
 - **8. Primeiro retorno.** Inspecionar um item repetido para ver valor e raridade, decidir entre vender e trocar e encontrar o hub em atividade, com conversas, festas, ofertas e compras. [Economia e itens](../itens/economia-e-itens.md) · [Hub e vida social](../mundo/hub-e-vida-social.md)
 
-## Perguntas da rodada
+## Perguntas da rodada — todas respondidas (registro histórico)
+
+As 8 perguntas abaixo foram respondidas na rodada original (respostas acima) e desdobradas nas versões seguintes; a tabela fica como registro, não como pauta aberta.
 
 | Nº | Pergunta | Próximo passo com a resposta |
 | --- | --- | --- |

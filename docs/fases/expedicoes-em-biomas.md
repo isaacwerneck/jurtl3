@@ -1,5 +1,5 @@
 ---
-estado: brainstorm
+estado: aprovado
 ---
 
 # Expedições procedurais e portais

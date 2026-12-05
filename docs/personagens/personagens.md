@@ -16,3 +16,5 @@ Registre quem participa da história e qual é seu papel para o jogador.
 - [Cavaleiro](cavaleiro.md)
 
 [Voltar ao índice](../indice.md)
+
+- [Criação de personagem — spin de raça e classe](criacao-de-personagem.md)

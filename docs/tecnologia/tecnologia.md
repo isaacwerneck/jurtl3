@@ -1,6 +1,6 @@
 ---
-estado: proposta
-versao-docs: v1.3.0
+estado: aprovado
+versao-docs: v1.6.0
 data-decisoes: 2026-12-05
 ---
 
@@ -50,3 +50,7 @@ A pesquisa completa que embasou a decisão (tabela comparativa, MCPs verificados
 A identidade visual fica para destrinchar depois, na hora de criar.
 
 [Voltar ao índice](../indice.md)
+
+## Sem implementação por enquanto (docs v1.6.0, 2026-12-05)
+
+A stack está decidida, mas **não se trabalha em protótipo nem MVP agora**. Primeiro definem-se mecânicas, porcentagens, balanceamento, inimigos, itens e taxas de drop; depois vem a arte do jogo; só então a implementação do MVP.

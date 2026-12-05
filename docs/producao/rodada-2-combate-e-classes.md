@@ -1,5 +1,5 @@
 ---
-estado: aberta
+estado: aprovado
 ---
 
 # Rodada 2 — Combate, classes e progressão
@@ -18,7 +18,9 @@ A primeira rodada fechou o percurso entre hub, bioma, recompensa e retorno. Nest
 - Todas as classes atacam à distância. O Cavaleiro causa dano pela onda da espada e muda de papel conforme as melhorias escolhidas. Os trechos da árvore têm o mesmo número de nós entre classes, com efeitos específicos em cada ficha.
 - As escolhas também diferenciam builds dentro do Mago. As subclasses ganham ramificações próprias depois. Dano, bônus e melhorias escalam em percentuais por nível, atributo e proficiência. O [DPS total](balanceamento-inicial.md#dps-total-por-rotação) compara a soma de básicos, pesados e habilidades.
 
-## Para quando retomarmos
+## Para quando retomarmos — rodada fechada (docs v1.0.0–v1.1.0, registro histórico)
+
+Os três itens abaixo foram fechados: caminho e custos da árvore, habilidades equipadas e movimentação, e as quatro habilidades do Cavaleiro. A pauta atual está em [Decisões em aberto](decisoes-em-aberto.md).
 
 A etapa atual é a [ficha do Cavaleiro](perguntas-cavaleiro.md), usando a [base de balanceamento das duas classes](balanceamento-inicial.md). Depois voltam as escolhas pendentes na árvore e nos recursos do Mago.
 

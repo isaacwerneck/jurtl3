@@ -26,6 +26,7 @@ O projeto está na etapa de concepção. A [proposta e o contexto](../context.md
 - [Tecnologia](tecnologia/tecnologia.md)
 - [Produção e documentação](producao/producao.md)
 - [Roadmap de design](producao/roadmap.md)
+- [Tese de balanceamento geral](producao/balanceamento-geral.md)
 - [Pauta de decisões em aberto](producao/decisoes-em-aberto.md)
 - [Modelos de nota](modelos/modelos.md)
 - [Estudo de Realm of the Mad God](referencias/realm-of-the-mad-god.md)

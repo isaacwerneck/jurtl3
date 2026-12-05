@@ -1,5 +1,5 @@
 ---
-estado: brainstorm
+estado: aprovado
 ---
 
 # Casa, visitas e festas
@@ -20,3 +20,12 @@ A casa guarda itens que o jogador quer deixar fora da expedição. Depois de [mo
 O que pode ser personalizado, como funcionam as ampliações e quem pode entrar por uma porta publicada ficam em aberto.
 
 [Voltar a Mundo](mundo.md)
+
+## Casa detalhada (docs v1.6.0, 2026-12-05)
+
+- A casa é um **quadrado pequeno, próprio do jogador** — entrou, aquele lugar é dele; pode chamar amigos.
+- O **item de portal de casa é grátis: todo mundo já começa com ele**. Dá para dropar o portal na área específica do hub **e durante a run** (no bioma ou na masmorra) e entrar todo mundo junto. A **duração do portal sobe com o nível** do jogador.
+- A casa começa vazia. Com a moeda do jogo compra-se: **móveis cosméticos, papel de parede, iluminação, piso e expansão da casa** — a loja tem uma **seção só de casa** (além das seções de pacotes e de itens).
+- **Baú** para guardar itens na casa e **guarda-roupa** para guardar e trocar roupas/cosméticos.
+- **Mesa de craft (crafting table):** os materiais do jogo servem para craftar consumíveis (poções e coisinhas de buff temporário) — receitas básicas em [Taxonomia de itens](../itens/taxonomia-de-itens.md).
+- **Maquinários que farmam na casa** (automação) ficam **para depois do MVP** — o foco do MVP não é a casa nem automação.

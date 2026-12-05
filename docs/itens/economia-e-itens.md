@@ -1,5 +1,5 @@
 ---
-estado: brainstorm
+estado: em definição
 ---
 
 # Economia e destino dos itens
@@ -15,7 +15,7 @@ Uma expedição pode render XP, dinheiro e itens que o jogador já tem ou que se
 
 Os pacotes foram propostos com dinheiro do jogo. Equipamentos mais caros dão uma meta para juntar moeda e criam motivo para negociar. Fica em aberto se alguma aquisição exigirá troca ou se negociar será uma maneira de chegar nela. O [item que abre uma expedição](../fases/expedicoes-em-biomas.md) também entra como gasto em moeda do jogo, com a intenção de ser acessível e ainda ter peso na escolha.
 
-Também ficam em aberto os locais de venda, a elegibilidade de itens específicos e a expansão da mochila.
+A elegibilidade de troca foi fechada em docs v1.6.0 (tudo, sem exceção — ver fim desta nota); a expansão da mochila segue em aberto.
 
 O jogador pode guardar itens na casa antes de partir. A [regra de morte na masmorra](../mecanicas/morte-e-retorno.md) explica a perda do que ele carrega e as opções de proteção propostas.
 
@@ -44,3 +44,11 @@ As ofertas são **item por item**. A moeda do jogo é intransferível e circula 
 As categorias previstas para negociar incluem cosméticos, itens de casa, itens feitos para vender, armas, armaduras e outros equipamentos. O valor mostrado pela loja serve de referência. A equivalência entre as duas ofertas é uma decisão dos jogadores.
 
 [Voltar a Itens](itens.md) · [Hub e trocas](../mundo/hub-e-vida-social.md)
+
+## Loja rotativa e troca (docs v1.6.0, 2026-12-05)
+
+- A loja é um **NPC com menu**, com seções de **casa, pacotes e itens**.
+- **Itens avulsos giram de 12 em 12 horas** no servidor; **pacotes são fixos**. Cada rotação garante **2–3 poções, pelo menos 2 armas, 3–4 equipáveis e 2–3 materiais**.
+- **Vender qualquer coisa, sempre** (a 50% do preço de compra, docs v1.3.0).
+- **Preços e custo do item de portal:** definir depois do catálogo, em 3 faixas (barato, médio, caro) para o Isaac escolher. Sem catálogo, fixar número seria inventar.
+- **Troca entre jogadores: tudo, sem exceção** (docs v1.6.0 — substitui a elegibilidade parcial anterior). A moeda continua intransferível: a troca é item por item.

@@ -1,5 +1,5 @@
 ---
-estado: brainstorm
+estado: ideia
 ---
 
 # Referências visuais para a direção de arte

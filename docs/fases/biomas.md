@@ -1,6 +1,6 @@
 ---
-estado: proposta
-versao-docs: v1.4.0
+estado: aprovado
+versao-docs: v1.6.0
 data-decisoes: 2026-12-05
 ---
 
@@ -35,3 +35,7 @@ As regras de ambiente de Brasa, Geada e Pântano já estavam detalhadas em [Sist
 - Quais biomas entram em cada mundo e em que ordem de progressão — depende da liberação de mundos por nível. [Expedições e portais](expedicoes-em-biomas.md)
 
 [Voltar a Fases e mapas](fases.md) · [Expedições e portais](expedicoes-em-biomas.md) · [Sistemas emergentes](../mecanicas/sistemas-emergentes.md)
+
+## Escopo do MVP (docs v1.6.0, 2026-12-05)
+
+O MVP terá **só 3 biomas: Prado Verde (Campo Inicial), Floresta Negra e um bioma de gelo** (a Geada da lista acima). Os outros biomas aprovados (Cavernas Cavernosas, Pântano Molhado, Deserto Árido, Brasa) ficam para depois. Inimigos dos outros biomas entram **um bioma por vez, começando pela Floresta Negra**, reutilizando o padrão de variações.

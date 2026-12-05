@@ -4,41 +4,49 @@ O roadmap acompanha a **definição da documentação de design**. Cada critéri
 
 ## Situação atual
 
-**73% de definição geral**, com 25,5 pontos em 35 critérios. A coluna de critérios traz as contagens na ordem **definidos / parciais / em aberto**.
+**81% de definição geral**, com 28,5 pontos em 35 critérios. A coluna de critérios traz as contagens na ordem **definidos / parciais / em aberto**.
 
-Medição atualizada em docs v1.5.0 (2026-12-05): fichas resumidas de todos os inimigos do Campo Inicial fechadas e tabela de loot padronizada (tier × nível do mundo × distância do spawn). Nenhum critério muda de faixa nesta versão — o catálogo de itens gerados continua em aberto no pilar de Itens e recompensas — então a medição geral segue **73% (25,5/35)**.
+Medição atualizada em docs v1.6.0 (2026-12-05), após a segunda passada de leitura de todos os arquivos, a arrumação e as decisões das Listas A e B. Justificativa da recontagem (73% → 81%):
+
+- **Combate 80% → 90%:** as habilidades do Cavaleiro já estavam fechadas desde a v1.0.0 (o critério parcial estava defasado) e a v1.6.0 fechou janelas de DPS, margem de equivalência, DPS igual entre classes de ataque, duas mãos e o padrão único de armadura. Resta parcial a calibragem fina de combos e pesado.
+- **Itens 70% → 90%:** a fórmula de XP por contribuição fechou o critério parcial; o critério em aberto do catálogo virou parcial (o formato do catálogo está definido — 1 item por categoria, todas as raridades — mas os itens ainda não foram gerados).
+- **Hub 50% → 70%:** layout quadrado do hub e casa detalhada fecharam dois critérios; seguem parciais o fluxo social fino, os preços e o estoque (composição definida, preços após o catálogo).
+- **Arte 40% → 50%:** a premissa genérica foi anotada, saindo de em aberto para parcial; identidade visual e direção sonora seguem para depois das mecânicas.
+- Primeira sessão, Biomas e Morte seguem em 90%: a v1.6.0 detalhou fluxo, spawn e escala do item básico, mas os critérios parciais restantes (conteúdo inicial fino, inimigos dos outros biomas do MVP e proteções de morte) continuam parciais — sem inflar a conta.
 
 | Pilar | Critérios | Progresso | Próxima decisão que faz avançar |
 | --- | --- | --- | --- |
-| [Primeira sessão](primeiros-dez-minutos.md) | 4/1/0 | **90%** | Detalhar o percurso da primeira expedição no Campo Inicial |
-| [Combate, classes e progressão](../personagens/classes-e-personalizacao.md) | 3/2/0 | **80%** | Calibrar pesado com carga e mana, DPS e combos |
-| [Biomas, masmorras e cooperação](../fases/expedicoes-em-biomas.md) | 4/1/0 | **90%** | Inimigos e drops dos outros biomas, bioma por bioma (Campo Inicial fechado em docs v1.5.0) |
-| [Morte e persistência](../mecanicas/morte-e-retorno.md) | 4/1/0 | **90%** | Proteções de morte e escala do item básico por nível |
-| [Itens e recompensas](../itens/recompensas-de-combate.md) | 3/1/1 | **70%** | Gerar os itens (primeiro catálogo), com preços e custo do item de portal; tabela de padrões de poções e preços (a de loot foi fechada em docs v1.5.0) |
-| [Hub, economia e social](../mundo/hub-e-vida-social.md) | 1/3/1 | **50%** | Preços e primeiro estoque da loja quando os itens forem gerados |
-| [Arte, mundo e áudio](../arte/referencias-visuais.md) | 1/2/2 | **40%** | Identidade visual a destrinchar na hora de criar (docs v1.3.0) |
+| [Primeira sessão](primeiros-dez-minutos.md) | 4/1/0 | **90%** | XP base por bicho e XP por nível, para a curva virar conta |
+| [Combate, classes e progressão](../personagens/classes-e-personalizacao.md) | 4/1/0 | **90%** | Calibrar combos e pesado; crescimento do jogador por nível |
+| [Biomas, masmorras e cooperação](../fases/expedicoes-em-biomas.md) | 4/1/0 | **90%** | Inimigos da Floresta Negra, depois o bioma de gelo (MVP com 3 biomas) |
+| [Morte e persistência](../mecanicas/morte-e-retorno.md) | 4/1/0 | **90%** | Proteções de morte: quais entram e como se combinam |
+| [Itens e recompensas](../itens/recompensas-de-combate.md) | 4/1/0 | **90%** | Gerar o catálogo (1 item por categoria, todas as raridades) |
+| [Hub, economia e social](../mundo/hub-e-vida-social.md) | 2/3/0 | **70%** | Preços e custo do item de portal, depois do catálogo |
+| [Arte, mundo e áudio](../arte/referencias-visuais.md) | 1/3/1 | **50%** | Identidade visual e sonora, depois de fechar as mecânicas |
 
 ## Marcos de documentação
 
+Os marcos são temas, não sequência — o marco 3 andou antes de o 2 fechar de vez, e isso é o estado real do projeto.
+
 | Marco | Situação | Entrega que fecha a etapa |
 | --- | --- | --- |
-| 1. Ciclo principal | Concluído na primeira rodada | Um percurso documentado do portal inicial até o destino do primeiro drop, com um caminho de retorno após a morte. [Exemplo de percurso](percurso.md#exemplo-de-percurso) |
-| 2. Combate e progressão | Em andamento | Fichas de Mago e Cavaleiro, habilidades, movimentação e estrutura compartilhada da árvore. [Rodada 2](rodada-2-combate-e-classes.md) |
-| 3. Dano, loot e equipamentos | Após o marco 2 | Tipos de dano e defesa, escala de armas e inimigos, recompensas por contribuição e catálogo inicial. |
-| 4. Biomas, hub e apresentação | Após o marco 3 | Regras de acesso, encontros e portais, fluxo do hub, comércio, casas, direção visual e sonora. |
+| 1. Ciclo principal | Concluído | Percurso do portal inicial ao destino do primeiro drop, com retorno após a morte. [Exemplo de percurso](percurso.md#exemplo-de-percurso) |
+| 2. Combate e progressão | Quase fechado | Fichas, habilidades, movimentação, árvore, DPS igual e curva de nível definidos; falta calibragem fina. [Rodada 2](rodada-2-combate-e-classes.md) |
+| 3. Dano, loot e equipamentos | Em andamento | Tabela de loot, spawn e fichas com números fechados; falta gerar o catálogo e os preços. [Tese de balanceamento](balanceamento-geral.md) |
+| 4. Biomas, hub e apresentação | Em andamento | Hub e casa definidos, MVP com 3 biomas; faltam inimigos dos outros biomas do MVP e a arte. |
 
-Planejamento técnico, prototipagem e implementação ficam para a etapa seguinte, depois de fechar as definições do jogo.
+Arte vem depois de fechar mecânicas, inimigos, itens, balanceamento e biomas. Protótipo, MVP e implementação só depois da arte — nada de implementação por enquanto (docs v1.6.0).
 
 ## Critérios usados na medição
 
 | Pilar | Definidos | Parciais | Em aberto |
 | --- | --- | --- | --- |
-| Primeira sessão | Fluxo de criação e visita ao hub · Primeira expedição por portal público · Volta ao hub com item repetido e referência de preço · Oferta de portal elegível para iniciantes quando a média do servidor estiver alta (portal de iniciante fixo, docs v1.1.0; Campo Inicial e primeira vitória, docs v1.3.0) | Percurso de jogo e conteúdo inicial em definição | — |
-| Combate, classes e progressão | Comandos de movimento, mira, básico, pesado e habilidades · Esquiva por posicionamento e escolha de movimentação por classe · Pontos e atributos definidos, com custos e pré-requisitos da árvore fechados (docs v1.3.0) | Pesado com carga e mana, com DPS, tempos e combos a calibrar · Itens iniciais e ataques das duas fichas definidos, com habilidades do Cavaleiro a fechar | — |
-| Biomas, masmorras e cooperação | Rotação pública, portal por item e teto de entrada · Dificuldade por distância e encontros temáticos · Duração, fim da instância e destino do retorno · Regra completa de liberação de mundos e entrada em grupo (nível individual ou média da party, docs v1.1.0; XP de party, docs v1.3.0) | Meta coletiva, geração dos encontros e gatilho dos 60 segundos em grupo | — |
-| Morte e persistência | Perda de itens e XP no bioma e na masmorra · Histórico e reversão de pontos por nível · Renascimento com item básico da classe e bônus pelo nível restante · Destino da moeda na morte e duração do saque público (docs v1.1.0) | Proteções de morte e escala do item básico por nível | — |
-| Itens e recompensas | Saque público, saque individual e condições de XP · Tipo, raridade, conjuntos e equivalentes dos ataques inimigos · Famílias, efeitos e fontes previstas para equipamentos — taxonomia fechada em docs v1.4.0 (arma primária, armadura com pesos, acessórios, consumíveis, materiais, especiais, craftáveis e personalização); tabela de loot padronizada em docs v1.5.0 | Cálculo de contribuição por dano | Primeiro catálogo com itens e tabela de drops de um encontro (a tabela de loot padronizada foi fechada em docs v1.5.0; falta o catálogo de itens gerados) |
-| Hub, economia e social | Valor oficial, venda à loja e troca entre jogadores só por itens | Áreas e fluxo de retorno no hub · Casa, armazenamento e visitas · Interações sociais, comércio e regras de troca | Layout, preços e primeiro estoque da loja |
-| Arte, mundo e áudio | Direção de sprites em pixel art 2D e referência principal | Escala de leitura com câmera, zoom e rotação · Cena de referência, tema e paleta do primeiro bioma | Premissa do mundo e personagens do primeiro trecho · Direção sonora para combate, loot e ambientes |
+| Primeira sessão | Fluxo de criação e visita ao hub · Primeira expedição por portal público · Volta ao hub com item repetido e referência de preço · Portal de iniciante fixo e primeira vitória | Percurso fino e XP base por bicho | — |
+| Combate, classes e progressão | Comandos e habilidades equipadas · Movimentação por classe · Pontos, árvore e pré-requisitos · DPS igual, janelas e margem, duas mãos e armadura padrão único (v1.6.0) | Calibragem de combos, pesado e crescimento por nível | — |
+| Biomas, masmorras e cooperação | Portais e teto de entrada · Dificuldade por distância e conjuntos · Duração e retorno · Liberação de mundos, spawn blindado e masmorra (v1.6.0) | Inimigos e drops da Floresta Negra e do bioma de gelo | — |
+| Morte e persistência | Perda de itens e XP · Histórico de pontos · Renascimento com item básico que escala com o nível (v1.6.0) · Moeda e duração do saque | Proteções de morte | — |
+| Itens e recompensas | Saques e condições de XP · Fórmula de XP por contribuição (v1.6.0) · Taxonomia, tabela de loot e craft básico · Loja rotativa, pacotes e troca de tudo (v1.6.0) | Catálogo gerado e preços | — |
+| Hub, economia e social | Valor oficial, venda e troca item por item · Layout quadrado do hub e casa detalhada (v1.6.0) | Fluxo social fino · Preços e custo do portal · Maquinários da casa (pós-MVP) | — |
+| Arte, mundo e áudio | Direção de sprites em pixel art 2D e referência principal | Escala de leitura com câmera · Cena e paleta do primeiro bioma · Premissa genérica anotada (v1.6.0) | Direção sonora |
 
-[Pauta de decisões em aberto](decisoes-em-aberto.md) · [Percurso de jogo](percurso.md) · [Voltar à produção](producao.md)
+[Pauta de decisões em aberto](decisoes-em-aberto.md) · [Tese de balanceamento geral](balanceamento-geral.md) · [Voltar à produção](producao.md)

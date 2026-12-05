@@ -1,3 +1,9 @@
+---
+estado: ideia
+versao-docs: v1.6.0
+data-decisoes: 2026-12-05
+---
+
 # Áudio
 
 Registre o papel de música, ambiência e efeitos no ritmo e no feedback.

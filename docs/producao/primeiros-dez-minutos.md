@@ -1,5 +1,5 @@
 ---
-estado: brainstorm
+estado: aprovado
 ---
 
 # Primeiros dez minutos
@@ -15,3 +15,7 @@ O começo oferece tempo para pensar na criação e liberdade para chegar rápido
 No primeiro retorno com um item repetido, o jogador pode inspecionar valor e raridade e decidir se vende ou negocia. Pelo caminho, vê pessoas conversando, oferecendo itens, comprando no comércio e abrindo portas para festas em casa. O formato do catálogo segue em aberto. [Primeiro item repetido](../itens/economia-e-itens.md#primeiro-item-repetido)
 
 [Voltar à produção](producao.md)
+
+## Fluxo e primeiro objetivo (docs v1.6.0, 2026-12-05)
+
+Criar personagem (spin de raça e classe) → nascer no centro do hub → portal de iniciante (canto superior direito) → Campo Inicial: matar bichos, ir para longe, ficar forte, testar habilidades e pegar loot maneiro já nos primeiros minutos. Aí o jogador escolhe: voltar para casa para guardar/vender, ou continuar explorando — e talvez morrer. O **primeiro objetivo** é farmar itens, vender, juntar dinheiro, **comprar um baú e começar a guardar itens**, evoluindo aos poucos. A curva de nível é média para lenta (ver [Sistema de classes](../personagens/sistema-de-classes.md)).

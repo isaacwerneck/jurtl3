@@ -1,5 +1,5 @@
 ---
-estado: proposta
+estado: aprovado
 ---
 
 # Morte, perdas e retorno
@@ -43,3 +43,7 @@ Encantamentos, acessórios como colares e anéis e possíveis perks entram na di
 - Como escolher os itens perdidos na perda parcial, como as proteções se combinam e se alguma delas é consumida ao ativar.
 
 [Voltar a Mecânicas](mecanicas.md) · [Classes e atributos](../personagens/classes-e-personalizacao.md)
+
+## Perder nível de mundo (docs v1.6.0, 2026-12-05)
+
+Ao cair de nível e ficar abaixo do exigido, **o mundo tranca de novo, mas o progresso fica salvo** — ao recuperar o nível, o mundo reabre sem refazer o caminho. O item primário básico de renascimento **escala com o nível atual** do personagem (arma Ruim daquele nível, não sempre nível 1); o valor exato do bônus segue no balanceamento.

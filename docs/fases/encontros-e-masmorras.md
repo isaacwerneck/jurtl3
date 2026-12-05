@@ -1,5 +1,5 @@
 ---
-estado: proposta
+estado: aprovado
 ---
 
 # Encontros temáticos e masmorras
@@ -8,7 +8,7 @@ estado: proposta
 
 O ponto central de entrada é a referência para a distância. A geração procedural usa essa distância e o nível do [bioma](expedicoes-em-biomas.md) para decidir a dificuldade dos inimigos dispersos e dos encontros. Mais longe do centro, os conjuntos tendem a aparecer com maior frequência, trazer inimigos mais fortes e oferecer loot melhor.
 
-Um conjunto ocupa um espaço pequeno e reúne cenário e inimigos do mesmo tema. Todo conjunto tem ao menos um miniboss ou um chefe. Pode reunir os dois ou ter vários minibosses. Alguns conjuntos também podem ter baús. Os temas disponíveis dependem do bioma. Navio pirata, elfos, goblins, cavernas e vampiros são exemplos a desenvolver.
+Um conjunto ocupa um espaço pequeno e reúne cenário e inimigos do mesmo tema. O conjunto pode ter miniboss ou chefe, com a chance definida no spawn blindado (docs v1.6.0, fim desta nota). Alguns conjuntos também podem ter baús. Os temas disponíveis dependem do bioma. Navio pirata, elfos, goblins, cavernas e vampiros são exemplos a desenvolver.
 
 **Pontos para a meta do chefe (docs v1.1.0, 2026-12-05, MVP).** Completar um conjunto temático vale **15 pontos** e derrotar o chefe de uma masmorra vale **25 pontos** para a meta do chefe final do bioma. A meta total é de 75 pontos por jogador. [Expedições e portais](expedicoes-em-biomas.md)
 
@@ -46,3 +46,17 @@ Também pode haver **miniboss** no caminho (docs v1.4.0, 2026-12-05, MVP): só e
 - **Bioma encerrado.** Se a expedição acabar enquanto o jogador estiver na masmorra, a masmorra encerra junto e ele volta direto ao hub, mesmo se ainda estiver no meio do encontro. O [encerramento do bioma](expedicoes-em-biomas.md#duração-e-acesso) tem prioridade sobre a contagem de 60 segundos.
 
 [Voltar a Fases e mapas](fases.md)
+
+## Spawn blindado (docs v1.6.0, 2026-12-05 — valores iniciais para playtest)
+
+- Spawn **constante num anel em volta do player, fora do campo de visão** — o jogador nunca fica em paz; à frente sempre há bicho.
+- **Teto de bichos ativos por player** (valor a calibrar no playtest, para não pesar no servidor).
+- **Grupo normal: 3–12 bichos**, tiers misturados. **Conjunto: 15–25 bichos do mesmo tipo**, às vezes com construção em volta (acampamento, cerca, tocha).
+- **Chance de conjunto por grupo que nasce:** perto do spawn 25%, meio 40%, longe 55%. O nível do mundo **não** define conjunto — só a distância.
+- **Miniboss dentro do conjunto:** perto 15%, meio 30%, longe 50%.
+- **Construção em volta do conjunto:** 60%. **Abrir masmorra ao matar o conjunto:** 35%.
+- **Tier dentro do grupo:** perto T1 80% / T2 20% / T3 0%; meio 60/35/5; longe 40/45/15.
+- A **quantidade total** de bichos sobe com a distância e com o nível do bioma (multiplicadores de dificuldade): tier 1 continua aparecendo bastante — não é troca, entram mais tier 2 e tier 3 junto.
+- **Região limpa** fica um tempo sem respawnar para aquele jogador; para outro jogador, pode spawnar.
+- Nota: isto atualiza a regra antiga de que todo conjunto tem miniboss ou chefe — agora o miniboss no conjunto é probabilístico, conforme a tabela acima.
+- Task futura anotada: estudar Realm of the Mad God (gameplay e wiki) para padrões de spawn, loot e morte.

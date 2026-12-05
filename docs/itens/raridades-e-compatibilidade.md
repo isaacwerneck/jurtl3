@@ -1,5 +1,5 @@
 ---
-estado: proposta
+estado: em definição
 ---
 
 # Raridades e compatibilidade

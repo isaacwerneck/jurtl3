@@ -1,5 +1,5 @@
 ---
-estado: brainstorm
+estado: ideia
 tags:
   - referencia
   - game-design

@@ -52,6 +52,14 @@ Depois de definir o funcionamento de dano, resistência e crítico, documentar o
 
 **Resultados a registrar.** Calcule a janela curta de explosão e o DPS sustentado em janelas próprias, com duração igual para todas as classes em cada cenário. Registre o dano por alvo e o total em área, informando quantos alvos foram atingidos. Registre também o valor de defesa e controle para interpretar builds que investem nesses papéis.
 
-A margem numérica de equivalência, as durações de referência para o catálogo e as curvas por nível continuam em definição. Os valores de Mago e Cavaleiro são a primeira aplicação da regra. [DPS total por rotação](../producao/balanceamento-inicial.md#dps-total-por-rotação) · [Regeneração fora de combate](#regeneração-fora-de-combate)
+Janelas e margem foram fechadas em docs v1.6.0 (ver fim desta nota); as curvas por nível continuam em definição. Os valores de Mago e Cavaleiro são a primeira aplicação da regra. [DPS total por rotação](../producao/balanceamento-inicial.md#dps-total-por-rotação) · [Regeneração fora de combate](#regeneração-fora-de-combate)
 
 [Voltar a Mecânicas](mecanicas.md)
+
+## Janelas, margem e DPS igual (docs v1.6.0, 2026-12-05)
+
+- **Janela curta de 8 s** (rotação completa) e **janela sustentada de 30 s** (básico e habilidades), iguais para todas as classes em cada cenário.
+- **Margem de equivalência: ±10%.** Se uma classe de ataque der mais de 10% de DPS que outra em condições comparáveis, está desbalanceada e se ajusta.
+- **Todas as classes de ataque têm o mesmo DPS base e o mesmo DPS máximo** no nível máximo com os melhores itens — só mudam o estilo de jogo e a distribuição do dano entre básico, pesado e habilidades.
+- Classes de **suporte, tanque, efeito de grupo e cura têm DPS menor** de propósito; ficam para depois do MVP, com a mecânica anotada para aprofundar.
+- A consolidação com HP/dano dos inimigos, loot, spawn, XP, poções, armadura e curva de nível está na [tese de balanceamento geral](../producao/balanceamento-geral.md).

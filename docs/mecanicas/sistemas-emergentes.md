@@ -1,3 +1,9 @@
+---
+estado: aprovado
+versao-docs: v1.6.0
+data-decisoes: 2026-12-05
+---
+
 # Sistemas emergentes do Jurtl3 — elementos, superfícies e status
 
 **Status:** aprovado pelo Isaac para o MVP, na noite de 2026-12-04 (00:08 de 2026-12-05, horário de Brasília).
@@ -190,3 +196,14 @@ Biomas procedurais (via portais do hub) devem diferir *só* na mistura padrão d
 - DataField — Ch. 9, Key Takeaways: https://datafield.dev/video-game-design/part-02/chapter-09/key-takeaways.html
 - Sirlin — Balancing Multiplayer Games, Pt 2 (Yomi Layer 3): https://www.sirlin.net/articles/balancing-multiplayer-games-part-2-viable-options
 - Página com simulador (referência externa, fora deste repositório): artefato `Sistemas Emergentes do Jurtl3`.
+
+## 10. Escopo e travas de desempenho (docs v1.6.0, 2026-12-05)
+
+Decisão do Isaac: o sistema de elementos é **tempero, não o centro do jogo**. Poucas classes usam elemento — basicamente o **Mago** (e, no futuro, um druida ou um cavaleiro elemental); também aparece em **inimigos elementais, biomas elementais** (fogo, água, gelo) **e bosses**. Se todo mundo tiver elemento, tira a graça.
+
+Travas para não pesar com muita gente jogando em vários biomas ao mesmo tempo:
+
+- A simulação roda **só em volta do player / do que ele enxerga**, nunca no bioma inteiro.
+- Superfície só nasce num **raio pequeno**, dura **poucos segundos** e **espalha no máximo 1 vez** — fogo não consome a floresta inteira: pega num pedaço e para, mesmo com grama do lado.
+- **Teto de tiles ativos por portal** (valor a calibrar no playtest).
+- Se pesar no teste, corta-se o escopo sem dó — a decisão de manter é condicional ao desempenho.

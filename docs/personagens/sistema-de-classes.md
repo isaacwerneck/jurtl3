@@ -1,6 +1,6 @@
 ---
-estado: proposta
-versao-docs: v1.3.0
+estado: aprovado
+versao-docs: v1.6.0
 data-decisoes: 2026-12-05
 ---
 
@@ -71,3 +71,10 @@ Para cada classe, especificar papel no encontro, atributos base, mana, item prim
 Os valores base, custos finais, cargas de mana e efeito por ponto serão calibrados nas fichas.
 
 [Ficha do Mago](mago.md) · [Rodada 2](../producao/rodada-2-combate-e-classes.md)
+
+## Ritmo de progressão e habilidades (docs v1.6.0, 2026-12-05)
+
+- Gameplay **média para lenta**: em **10–12 horas** de jogo, o personagem chega a cerca do **nível 30–35, talvez 40**.
+- Curva: **níveis 1–10 rápido** (aprender), **10–25 médio**, **25–40 lento** (farmando item e baú no caminho). Se fica divertido assim, só o playtest diz.
+- O MVP tem **4 habilidades por classe**; depois, a intenção é **pelo menos 10 habilidades por classe**, com mais biomas e mais itens.
+- Classes de suporte/tanque/cura (DPS menor) ficam para depois do MVP — ver [Dano e defesas](../mecanicas/dano-e-defesas.md).

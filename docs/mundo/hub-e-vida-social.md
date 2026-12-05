@@ -1,5 +1,5 @@
 ---
-estado: brainstorm
+estado: aprovado
 ---
 
 # Hub, trocas e vida social
@@ -22,3 +22,13 @@ No primeiro retorno, o hub deve mostrar atividades acontecendo ao mesmo tempo. E
 O desenho do hub, o formato das trocas e o papel dos hubs avançados ficam em aberto. [Perguntas para a próxima rodada](../producao/perguntas-sobre-biomas-e-hub.md)
 
 [Voltar a Mundo](mundo.md)
+
+## Layout do hub (docs v1.6.0, 2026-12-05)
+
+Hub **quadrado, com limites**:
+
+- **Centro:** spawn dos jogadores.
+- **Canto superior direito:** área de portais (portais públicos e portais dropados pela rapaziada).
+- **Canto superior esquerdo:** loja.
+- **Embaixo:** área da casa, com um **mini parque** para conversar; é onde fica o portal para a própria casa, e em qualquer lugar ali o jogador pode dropar o portal da casa dele, que **expira depois de um tempo**.
+- **Canto inferior direito:** área de **trade** (não é área social).

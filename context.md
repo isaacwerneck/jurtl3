@@ -43,3 +43,5 @@ O retorno ao hub faz parte da expedição. Um equipamento que sobrou pode virar 
 ## Decisões técnicas
 
 **Decisão docs v1.3.0 (2026-12-05, MVP):** PC primeiro, Phaser 4 + Colyseus + Node/TypeScript + MongoDB, tudo gratuito e open source; arte no Aseprite; construção 100% com IA, pedacinho por pedacinho. [Tecnologia](docs/tecnologia/tecnologia.md)
+
+**Atualização docs v1.6.0 (2026-12-05).** MVP com 3 biomas (Prado Verde, Floresta Negra e um de gelo); spawn blindado com porcentagens por distância; números de inimigo por tier; DPS igual entre classes de ataque, com janelas e margem fechadas; gameplay média para lenta (nível ~30–40 em 10–12 horas); loja rotativa, troca de tudo, hub quadrado e casa detalhada com portal grátis; sistemas emergentes como tempero, com travas de desempenho. Arte depois de fechar as mecânicas; sem protótipo nem implementação por enquanto. Consolidação em [tese de balanceamento geral](docs/producao/balanceamento-geral.md) e pauta em [decisões em aberto](docs/producao/decisoes-em-aberto.md).

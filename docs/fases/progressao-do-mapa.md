@@ -1,5 +1,5 @@
 ---
-estado: brainstorm
+estado: em definição
 ---
 
 # Progressão do mapa

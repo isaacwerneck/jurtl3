@@ -15,3 +15,5 @@ Registre o que o jogador pode fazer e como o jogo responde.
 - [Morte, perdas e retorno](morte-e-retorno.md)
 
 [Voltar ao índice](../indice.md)
+
+- [Sistemas emergentes](sistemas-emergentes.md)

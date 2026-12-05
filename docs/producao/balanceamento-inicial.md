@@ -1,5 +1,5 @@
 ---
-estado: referência aprovada
+estado: aprovado
 ---
 
 # Balanceamento inicial das classes
@@ -42,39 +42,9 @@ O orçamento compara o dano dos básicos, dos pesados e da habilidade na **mesma
 
 A diferença desse cenário é de cerca de **0,7% por alvo**. O Mago concentra dano numa explosão. O Cavaleiro precisa manter o alvo na área para acertar os quatro pulsos. A comparação usa uma janela curta. As próximas rotações devem aplicar também as condições de DPS sustentado da [regra de DPS entre classes](../mecanicas/dano-e-defesas.md#regra-de-dps-entre-classes).
 
-## Custos e recargas das habilidades — docs v1.1.0 (2026-12-05, MVP)
+## Custos, recargas, crítico e regeneração — donos dos números
 
-Custos e recargas aprovados para o MVP. O Cavaleiro já tinha os valores na ficha; o Mago fecha agora.
-
-| Classe | Habilidade | Mana | Recarga |
-| --- | --- | ---: | ---: |
-| Mago | Orbe Arcano | 12 | 8 s |
-| Mago | Barreira Arcana | 10 | 12 s |
-| Mago | Selo de Contenção | 8 | 10 s |
-| Mago | Marca Arcana | 8 | 12 s |
-| Cavaleiro | Guarda e Réplica | 8 | 7 s |
-| Cavaleiro | Estocada Perfurante | 10 | 5 s |
-| Cavaleiro | Desafio | 8 | 10 s |
-| Cavaleiro | Giro de Ondas | 12 | 8 s |
-
-Na rotação de 8 s, o Mago gasta 60% da mana e o Cavaleiro 80% — uma rotação cheia e depois só básicos, sem quebrar a equivalência de DPS.
-
-## Movimentação — docs v1.1.0 (2026-12-05, MVP)
-
-| Classe | Opção | Mana | Recarga |
-| --- | --- | ---: | ---: |
-| Mago | Teleporte | 6 | 6 s |
-| Mago | Magia de velocidade | 6 | 8 s, duração 3 s |
-| Cavaleiro | Arrancada Curta | 6 | 6 s |
-| Cavaleiro | Passo Lateral | 4 | 5 s |
-| Cavaleiro | Avanço em Guarda | 6 | 8 s |
-
-Distâncias exatas ficam para o playtest; nenhum valor de tile ou distância foi inventado aqui.
-
-## Crítico e regeneração — docs v1.1.0 (2026-12-05, MVP)
-
-- **Crítico:** dano base de **1,5×**, chance de **5% + 1% por ponto de Destreza**. A proteção contra crítico reduz o dano extra, não a chance. [Tipos de dano e defesas](../mecanicas/dano-e-defesas.md)
-- **Regeneração:** só fora de combate, após 5 s sem causar nem receber dano. Vida: Mago 1%/s, Cavaleiro 1,5%/s do máximo. Mana: Mago 3%/s, Cavaleiro 1,5%/s do máximo. Em combate a regen é zero. [Regeneração fora de combate](../mecanicas/dano-e-defesas.md#regeneração-fora-de-combate)
+Para não duplicar número em dois lugares: custos e recargas das habilidades e da movimentação moram nas fichas de [Mago](../personagens/mago.md) e [Cavaleiro](../personagens/cavaleiro.md); crítico e regeneração moram em [Dano e defesas](../mecanicas/dano-e-defesas.md). Esta nota guarda só a comparação de DPS do nível 1. A consolidação do jogo inteiro está na [tese de balanceamento geral](balanceamento-geral.md).
 
 ## Âncora do catálogo
 
