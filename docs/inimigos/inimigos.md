@@ -17,3 +17,7 @@ O inimigo usa os mesmos padrões de ataque contra qualquer classe. O tipo de dan
 [Voltar ao índice](../indice.md)
 
 - [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inicial.md) — fichas do Prado Verde, com números por tier (docs v1.6.0).
+
+## Estado atual (docs v1.8.0)
+
+147 bichos nos 3 biomas do MVP (38 normais + 10 minibosses + 1 boss por bioma): [Campo Inicial](../fases/inimigos-do-campo-inicial.md) com fichas, [Floresta Negra e gelo](../fases/biomas.md) com listas de famílias aprovadas. Ataques seguem os 18 padrões com esqueleto por família + modificador por variação, em [Encontros e masmorras](../fases/encontros-e-masmorras.md); distribuição e dano vêm na passada bicho por bicho.

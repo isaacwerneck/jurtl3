@@ -59,5 +59,5 @@ Slime tier 1, mundo 5, perto do spawn: 5% de chance de Incomum. O mesmo slime, m
 
 ## Atualização docs v1.6.0 (2026-12-05)
 
-- Poções ganharam os primeiros valores (vida Ruim 20 HP, vida Normal 50 HP, mana Ruim 15) e receitas básicas de craft — ver [taxonomia de itens](taxonomia-de-itens.md). Quanto vale cada material e a chance de queda de cada material continuam em aberto.
+- Poções: valores fixos da v1.6.0 substituídos em docs v1.8.0 por % do máximo com cooldown — ver [taxonomia de itens](taxonomia-de-itens.md). Receitas básicas de craft seguem lá. Quanto vale cada material e a chance de queda de cada material continuam em aberto.
 - O catálogo inicial será **1 item por categoria, em todas as raridades**; preços e custo do item de portal vêm depois dele, em 3 faixas.

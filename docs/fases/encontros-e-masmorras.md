@@ -51,13 +51,13 @@ Também pode haver **miniboss** no caminho (docs v1.4.0, 2026-12-05, MVP): só e
 
 Substitui o spawn constante em anel em volta do player (v1.6.0) pelo modelo do Realm of the Mad God, aprovado pelo Isaac: **população por zona + conjunto com respawn em outro lugar**. Densidade e tier sobem com a distância do spawn/centro; a recompensa é ancorada na geografia, não farmável parado no mesmo ponto.
 
-- **População por zona:** cada faixa de distância tem densidade e mistura de tiers próprias. Grupo normal: **3–12 bichos**, tiers misturados. Tier dentro do grupo: perto T1 80% / T2 20% / T3 0%; meio 60/35/5; longe 40/45/15. A quantidade total sobe com a distância e com o nível do bioma — tier 1 continua aparecendo bastante, entram mais tier 2 e tier 3 junto (não é troca).
+- **População por zona (densidade detalhada em docs v1.8.0):** perto do spawn grupo pequeno de **3–6 bichos**, quase só tier 1; meio do mapa **6–12**, tier 1 e 2; longe **12–25**, tier 2 e 3 aparecendo. Grupo normal segue de 3–12 na faixa perto/meio, tiers misturados. Tier dentro do grupo: perto T1 80% / T2 20% / T3 0%; meio 60/35/5; longe 40/45/15. A quantidade total sobe com a distância e com o nível do bioma — tier 1 continua aparecendo bastante, entram mais tier 2 e tier 3 junto (não é troca).
 - **Conjunto como setpiece:** identidade e lugar reconhecíveis — acampamento de goblin, ninho de besouro, clareira de elfo, toca de lobo, poça de slime. **15–25 bichos do mesmo tipo**, construção em volta em **60%** dos casos. Marca no minimapa ao aproximar ou ao virar evento.
 - **Chance de conjunto** (por encontro que nasce na zona): perto 25%, meio 40%, longe 55%. O nível do mundo não define conjunto — só a distância.
 - **Miniboss dentro do conjunto:** perto 15%, meio 30%, longe 50%.
 - **Respawn:** conjunto limpo respawna **em outro lugar**, nunca no mesmo ponto na hora. Região limpa fica um tempo sem repovoar para aquele jogador; para outro, pode.
 - **Masmorra:** matar o conjunto pode abrir masmorra do mesmo tipo em **35%** dos casos.
-- **Teto de bichos ativos** por player/zona: valor a calibrar no playtest, para não pesar no servidor nem inundar a meta.
+- **Teto de bichos ativos por zona** (docs v1.8.0): a sugestão de 200 por portal vira referência inicial de playtest, não regra — o teto é por zona e calibra no playtest, para não faltar alvo em grupo nem pesar no servidor.
 - Nota: miniboss no conjunto é probabilístico, conforme a tabela acima — não é todo conjunto que tem miniboss.
 
 ## Boss de evento, fases e telegraph (docs v1.7.0)
@@ -66,4 +66,15 @@ Substitui o spawn constante em anel em volta do player (v1.6.0) pelo modelo do R
 - **Fases por % de HP:** miniboss tem **3 fases** (muda em 66% e 33% de HP); boss tem **6 fases**. Cada fase muda o padrão de ataque — shotgun, radial, espiral, dash e afins.
 - **Teto de adds vivos:** miniboss até **6**, boss até **12**. Morreu um add, pode nascer outro, sem passar do teto.
 - **Telegraph:** ataque forte sempre avisa antes — sombra no chão mostrando onde vai bater, ou som. Dá tempo de sair da área.
-- O ataque de cada bicho e de cada boss (formato, sombra, velocidade, padrão) será detalhado depois, um por um.
+- O ataque de cada bicho e de cada boss (formato, sombra, velocidade, padrão, dano) será detalhado depois, **bicho por bicho**, definindo e revisando tudo de cada um (docs v1.8.0).
+
+## Padrões de ataque e esqueleto por família (docs v1.8.0, 2026-12-05)
+
+Inspiração: Undertale, Deltarune, The Binding of Isaac, Enter the Gungeon, Mario e afins. **18 padrões aprovados**, com tempos, velocidades e tamanhos variados:
+
+- Reto (mira no player) · Leque (3–5 projéteis em arco) · Radial (círculo para todo lado) · Espiral (girando) · Ricochete (bate na parede e volta) · Divide (um projétil vira vários) · Persegue (curva atrás do player) · Chuva (cai do céu com sombra no chão) · Onda no chão (avança em linha) · Pulo com sombra (cai onde o player estava)
+- Lento e grande (projétil enorme devagar) · Rápido e pequeno (rajada veloz) · Carregado (segura e solta forte) · Atrasado (para no ar e depois acelera) · Zigue-zague · Bumerangue (vai e volta) · Mina no chão (explode depois) · Raio em linha (aviso fino e depois dano)
+
+**Esqueleto por família + modificador por variação:** cada família tem um ataque base e a variação muda um detalhe (ex.: aranha base joga teia, venenosa joga teia com veneno, mãe bota ovo) — variedade sem desenhar 147 ataques únicos. Quem fica com qual padrão e o dano de cada um ficam para a passada bicho por bicho. Regra de orçamento a respeitar nessa passada: padrão denso (radial, espiral, chuva) pede dano por projétil menor, senão vira bullet hell contra 80–90 HP.
+
+**HP de miniboss/boss escala com o nº de jogadores** (docs v1.8.0): sem escala, boss feito para ~3,5 min solo cairia em menos de 1 min com 5 jogadores. A curva de escala é calibragem de playtest.

@@ -1,6 +1,6 @@
 ---
 estado: aprovado
-versao-docs: v1.6.0
+versao-docs: v1.8.0
 data-decisoes: 2026-12-05
 ---
 
@@ -39,3 +39,25 @@ As regras de ambiente de Brasa, Geada e Pântano já estavam detalhadas em [Sist
 ## Escopo do MVP (docs v1.6.0, 2026-12-05)
 
 O MVP terá **só 3 biomas: Prado Verde (Campo Inicial), Floresta Negra e um bioma de gelo** (a Geada da lista acima). Os outros biomas aprovados (Cavernas Cavernosas, Pântano Molhado, Deserto Árido, Brasa) ficam para depois. Inimigos dos outros biomas entram **um bioma por vez, começando pela Floresta Negra**, reutilizando o padrão de variações.
+
+## Inimigos da Floresta Negra e do bioma de gelo (docs v1.8.0, 2026-12-05)
+
+Quantidade igual à do Prado nos 3 biomas do MVP: **38 normais, 10 minibosses (2 por família) e 1 boss por bioma — 147 bichos no total**. Listas de nomes/famílias aprovadas; fichas, drops e ataques ficam para a passada bicho por bicho.
+
+**Floresta Negra**
+
+- Aranha (9): comum, venenosa, mãe, veloz, vermelha, prateada, tanque, saltadora, tecelã — mecânica própria: joga teia que deixa lento, põe armadilha no chão, bota ovos que eclodem com o tempo em filhotes que andam em conjunto, várias pequenininhas enchendo o saco.
+- Morcego (7): comum, veloz, vampiro, grande, gordo, bombardeiro, sombrio.
+- Cogumelo (8): comum, explosivo, curandeiro, tanque, veloz, maior, venenoso, ancião.
+- Corvo (8): jovem, cinzento, alfa, branco, sombrio, veloz, tanque, caçador.
+- Treant (6): de floresta, blindado, voador, tanque, veloz, bombardeiro.
+- Minibosses: 10, 2 por família. Boss: **Treant Ancião**.
+
+**Bioma de gelo (Geada)**
+
+- Pinguim (9): comum, veloz, mãe, tanque, vermelho, prateado, saltador, escorregadio, rei pequeno.
+- Urso polar (7): jovem, grande, gordo, caçador, tanque, veloz, ancião.
+- Esquimó (8): jovem, caçador, lanceiro, xamã, maior, tanque, veloz, ancião.
+- Golem de gelo (8): comum, blindado, maior, tanque, veloz, explosivo, curandeiro, ancião.
+- Monstro congelado (6): de gelo, blindado, voador, tanque, veloz, bombardeiro — cada um fazendo coisa diferente.
+- Minibosses: 10, 2 por família. Boss: **Rei do Gelo**.

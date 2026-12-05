@@ -29,7 +29,7 @@ Há dois itens de redistribuição que podem ser encontrados ou comprados. Um de
 - **Pacotes aprovados (5):** Mago Ofensivo, Mago Defensivo, Cavaleiro Ofensivo, Cavaleiro Defensivo e Poções.
 - Os itens individuais da loja são **poções e itens avulsos**.
 - **Detalhe da loja (docs v1.4.0):** poção de vida e de mana em Ruim, Normal e Incomum; poção de velocidade de movimento e de ataque só a partir de Incomum; poção de XP não vende na loja, só dropa. Item avulso: arma e armadura básica Ruim e Normal, material básico de craft e item de portal. Pacote Mago Ofensivo: cajado ou varinha, túnica leve, anel de dano; Mago Defensivo: livro, manto, amuleto de defesa; Cavaleiro Ofensivo: espada, armadura média, anel de dano; Cavaleiro Defensivo: espada e escudo, armadura pesada, amuleto de defesa. Pacote de poções: vida, mana e velocidade em quantidade maior, mais barato que comprar uma por uma.
-- **Chance de raridade maior na compra (docs v1.4.0, mecânica a aprofundar depois):** ao comprar na loja, há uma chance aleatória de vir uma raridade maior do que a comprada (ex.: comprou uma poção Ruim, pode vir Normal ou Incomum).
+- **Chance de raridade maior na compra (docs v1.8.0):** 10% uma raridade acima, 2% duas acima; venda sempre sobre o preço pago, sem lucro de arbitragem. Detalhe na [taxonomia](taxonomia-de-itens.md).
 - **O item de spin NÃO pode ser comprado** — só dropa ou vem em pacotinho. [Criação de personagem](../personagens/criacao-de-personagem.md)
 - **Preços dos itens e custo do item de portal ainda pendentes** — dependem da geração dos itens.
 
@@ -57,3 +57,7 @@ As categorias previstas para negociar incluem cosméticos, itens de casa, itens 
 
 - A loja rotativa de 12 horas é **catch-up e cosmético**: ajuda quem está atrasado com item básico e cosmético, mas **item forte só dropa de boss e masmorra** — a loja não substitui o loot direcionado, senão ninguém precisa farmar.
 - **Poção de retorno** pode ser comprada na loja ou craftada (craft meio chatinho, mas vale mais a pena); todo mundo começa com 3. Regra de uso em [Morte e retorno](../mecanicas/morte-e-retorno.md); receita e preço ficam para o catálogo.
+
+## Pacotes e loja de base (docs v1.8.0, 2026-12-05)
+
+Vale a definição de hoje, que resolve o conflito entre "pacote cosmético" e "pacote ofensivo/defensivo": **os dois existem, com papéis diferentes**. Loja avulsa só vende item de base; item forte só dropa de masmorra/boss. Pacote ofensivo/defensivo por classe é gambling com item básico e raridade aleatória (difícil vir forte, item de boss nunca), com alguns itens só de pacote; kit de poções, pacotes cosméticos de textura, de mobília e de personalização completam a lista, nem todos no MVP. Taxas e quantidades ficam para depois. A regra completa mora na [taxonomia de itens](taxonomia-de-itens.md) — aqui fica só o papel econômico: pacote é gasto de moeda sobrando, não substitui farm.

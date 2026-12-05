@@ -1,6 +1,6 @@
 ---
 estado: aprovado
-versao-docs: v1.6.0
+versao-docs: v1.8.0
 data-decisoes: 2026-12-05
 ---
 
@@ -26,5 +26,15 @@ Na criação do personagem, **a raça e a classe são sorteadas numa roleta alea
 
 ## Mínimo jogável da roleta (docs v1.6.0, 2026-12-05)
 
-- **4 raças**, cada uma com buffs e debuffs (a lista em si ainda falta).
+- **4 raças** (lista fechada em docs v1.8.0 com 5 — ver abaixo).
 - No MVP, o **spin de classe sorteia só entre Mago e Cavaleiro**.
+
+## As 5 raças (docs v1.8.0, 2026-12-05)
+
+- **Humano:** equilibrado, sem buff nem debuff.
+- **Elfo:** mais velocidade e destreza, menos vida.
+- **Anão:** mais vida e defesa, menos velocidade.
+- **Orc:** mais força, menos inteligência.
+- **Fada:** muita inteligência e mana, pouca vida e força — a raça de magia.
+
+Regra de equilíbrio: bônus **pequeno e de utilidade**, com **buff/debuff por classe** (ex.: Fada buffa Mago e debuffa Cavaleiro; Orc o contrário), tudo dentro de um **teto total somando raça + item + encantamento**. Raça muda estilo, não decide DPS nem trava a escolha de classe — Fada Cavaleiro e Orc Mago continuam viáveis. Números exatos ficam para o balanceamento, conferidos contra o DPS efetivo sob risco.

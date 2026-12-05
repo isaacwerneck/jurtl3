@@ -1,12 +1,12 @@
 ---
 estado: em definição
-versao-docs: v1.7.0
+versao-docs: v1.8.0
 data-decisoes: 2026-12-05
 ---
 
 # Tese de balanceamento geral
 
-Consolidação (docs v1.6.0; revisada em docs v1.7.0, 2026-12-05, após a pesquisa do Realm of the Mad God) de como as peças já aprovadas se encaixam. Esta nota **não cria número novo**: ela junta os números que moram nas notas de cada sistema, mostra as contas que eles implicam e aponta onde ainda falta número. Valores marcados como iniciais são para playtest.
+Consolidação (docs v1.6.0; revisada em docs v1.7.0 após a pesquisa do Realm of the Mad God e em docs v1.8.0, 2026-12-05, após a rodada de catálogo/XP/poção/biomas/raças) de como as peças já aprovadas se encaixam. Esta nota **não cria número novo**: ela junta os números que moram nas notas de cada sistema, mostra as contas que eles implicam e aponta onde ainda falta número. Valores marcados como iniciais são para playtest.
 
 **Objetivo de ritmo:** gameplay média para lenta. Portal de ~40 minutos, meta do chefe em ~30 minutos focados com ~10 de folga, e nível ~30–35 (talvez 40) em 10–12 horas de jogo.
 
@@ -14,7 +14,7 @@ Consolidação (docs v1.6.0; revisada em docs v1.7.0, 2026-12-05, após a pesqui
 
 - Âncora nível 1: básico de arma Ruim ≈ **20 DPS por alvo** (Mago 19,36; Cavaleiro 19,80). Rotação de 8 s: Mago 21,48 DPS, Cavaleiro 21,63 DPS — diferença de ~0,7%. Números em [Balanceamento inicial](balanceamento-inicial.md).
 - Regra (v1.7.0, substitui a igualdade literal): **mesmo DPS efetivo base e máximo sob risco comparável** — alcance, exposição e tempo em alcance entram na conta. A âncora de ~20 DPS nível 1 continua valendo como ordem de grandeza; o que muda é que DPS de planilha igual com alcance diferente **não** é mais o critério, porque a classe segura dominaria. A ponderação dinâmica fica para a calibragem, sem número novo aqui. Janela curta de **8 s**, sustentada de **30 s**, margem de equivalência **±10%**. Suporte/tanque/cura têm DPS menor, pós-MVP. [Dano e defesas](../mecanicas/dano-e-defesas.md)
-- Consequência: nenhum item do catálogo futuro pode quebrar o teto — item melhor muda *como* o dano sai (área, ritmo, efeito), e o orçamento total continua o mesmo entre classes comparáveis. É isso que o catálogo (1 item por categoria, todas as raridades) precisa respeitar ao ser gerado.
+- Consequência: nenhum item do catálogo futuro pode quebrar o teto — item melhor muda *como* o dano sai (área, ritmo, efeito), e o orçamento total continua o mesmo entre classes comparáveis. Catálogo comum gerado por fórmula (base × multiplicador de raridade), item único de boss à mão, encantamento dentro do orçamento do item e bônus de raça pequeno: tudo dentro de **um teto total raça + item + encantamento** (docs v1.8.0).
 
 ## 2. HP e dano dos inimigos contra esse DPS
 
@@ -29,6 +29,7 @@ Valores nível 1 em [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inici
 
 - Leitura: tier 1 é retorno rápido (3 s), tier 2 pede compromisso, miniboss é um evento de ~40 s solo (menos em grupo, que é o desenho — a primeira vitória é um miniboss), e o boss solo é longo de propósito: ele foi feito para grupo e para a meta coletiva, não para farm solo rápido.
 - Do outro lado: o jogador nível 1 tem 80 HP (Mago) ou 90 HP (Cavaleiro). Um tier 1 tira 6 por golpe (~7% da vida do Mago), um tier 2 tira 12 (~15%), o boss tira 30 (~38%). Sem regeneração em combate, 3–4 golpes de tier 2 sem poção já colocam o Mago em risco — o risco aparece cedo, como pede a primeira sessão.
+- **HP de miniboss/boss escala com o nº de jogadores** (docs v1.8.0) — sem isso, o boss de ~3,5 min solo cai em menos de 1 min com 5 jogadores. Curva de escala é calibragem de playtest.
 - Escala: **+15% de HP e dano por nível do mundo acima do 1**. Para o tempo de matar não explodir, o DPS do jogador precisa crescer em ritmo parecido via nível, atributo e item — essa curva de crescimento do jogador **ainda não tem número** (ver §8).
 
 ## 3. Spawn e meta do chefe no portal de 40 minutos
@@ -36,7 +37,7 @@ Valores nível 1 em [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inici
 - **População por zona + conjunto-setpiece com respawn em outro lugar** (v1.7.0, substitui o spawn constante em anel): grupos de 3–12, conjuntos de 15–25 com chance de 25%/40%/55% (perto/meio/longe), miniboss no conjunto 15%/30%/50%, masmorra ao matar conjunto 35%. [Encontros e masmorras](../fases/encontros-e-masmorras.md)
 - Meta: **75 pontos por jogador** (T1=1, T2=2, T3=3, miniboss=10, conjunto=15, chefe de masmorra=25; dentro da masmorra, metade, exceto o chefe).
 - Conta de sanidade: os pontos e os tempos de matar **não mudaram** na v1.7.0, então a ordem de grandeza continua — 75 em ~30 minutos focados, com conjuntos (15) e minibosses (10) acelerando. O que muda é a **fonte** dos bichos: sem spawn em anel, a densidade por zona precisa entregar bicho suficiente no caminho; se a zona for rala demais, a meta atrasa por falta de alvo, não por risco. Por isso densidade por zona e teto de ativos viram os dois números a calibrar no playtest, e a barra coletiva com marcos (25/50/75/100%) dá leitura do ritmo sem exigir alvo específico.
-- O que falta calibrar: densidade por zona, teto de bichos ativos por player/zona e tempo de respawn da região limpa/conjunto. Sem eles, a conta acima é ordem de grandeza, não garantia.
+- Densidade detalhada em docs v1.8.0: perto 3–6 quase só T1, meio 6–12 T1/T2, longe 12–25 T2/T3, conjunto 15–25; teto de ativos é por zona (200/portal era só referência inicial). O gargalo da meta é achar bicho, não matar — falta calibrar teto por zona e tempo de respawn no playtest, sem o que a conta acima é ordem de grandeza, não garantia.
 
 ## 4. Loot: raridade sobe com risco, não com sorte solta
 
@@ -47,32 +48,36 @@ Valores nível 1 em [Inimigos do Campo Inicial](../fases/inimigos-do-campo-inici
 ## 5. XP e curva de nível
 
 - Fórmula: **XP individual = XP base × (dano / vida máxima)**, só acima do mínimo (5%/10%/15%); passivo de party de 0,5% por jogador. [Recompensas](../itens/recompensas-de-combate.md)
-- Curva alvo: **1–10 rápido, 10–25 médio, 25–40 lento**, chegando a ~30–35 em 10–12 horas. Isso dá, em média, ~20 minutos por nível no trecho médio e bem mais no trecho lento — compatível com portais de 40 minutos rendendo poucos níveis no começo e fração de nível depois.
-- **Falta o número que liga os dois:** o XP base de cada bicho e o XP exigido por nível. Sem eles, a curva é intenção, não conta fechada. É o próximo número a definir, junto com o catálogo.
+- **XP base fechado em docs v1.8.0:** T1 10, T2 30, miniboss 150, boss 1000, escalando moderado com nível do mundo/distância. Conta de sanidade: portal focado solo (30 T1 + 15 T2 + 2 minibosses) rende ~1.050 XP antes da escala.
+- **Curva suave +5% a +8% por nível** (docs v1.8.0) para fechar ~30–40 em 10–12 horas, mantendo o desenho 1–10 rápido, 10–25 médio, 25–40 lento. A sugestão de +20%/nível foi descartada na revisão: pediria ~98 mil XP acumulados até o nível 30 e levaria dezenas de horas. O XP exigido exato por nível sai dessa faixa na calibragem — é o que ainda falta para a conta fechar no detalhe.
 
 ## 6. Poções, regeneração e armadura
 
-- Poção de vida Ruim cura 20 HP = **25% da vida do Mago nível 1**; Normal, 50 HP = 62%. Mana Ruim restaura 15 = 25% da mana do Mago (60) e 37% da do Cavaleiro (40). [Taxonomia de itens](../itens/taxonomia-de-itens.md)
-- Como a regeneração é zero em combate e volta após 5 s sem dano, a poção é a única cura dentro da luta — e 25% por poção Ruim significa que ela salva de um erro, não sustenta uma luta inteira. O craft básico (3 essências) mantém a poção Ruim acessível sem virar recurso infinito, porque essência também é material de outras coisas.
+- **Poção em % do máximo (docs v1.8.0, substitui os valores fixos):** vida Ruim 15%, Normal 30%, Incomum 50% da vida máxima; mana igual em %; cooldown de uso (sugestão inicial 10 s). A revisão pegou os dois extremos: 20/50 HP fixos ficariam obsoletos com o crescimento de HP, e o corte pela metade (10 HP) era menos que um golpe de tier 2 (12) — poção ignorável. Em % com cooldown ela salva de um erro sem virar spam nem sustentar a luta inteira. [Taxonomia de itens](../itens/taxonomia-de-itens.md)
+- Como a regeneração é zero em combate e volta após 5 s sem dano, a poção continua a única cura dentro da luta — o estandarte de regeneração (docs v1.8.0) só aumenta a regeneração base fora de combate, sem autocura em combate. O craft básico (3 essências) mantém a poção Ruim acessível sem virar recurso infinito.
 - Armadura: padrão único de velocidade/defesa por peso, sem penalidade de mana. **Faltam os percentuais** de velocidade e defesa de leve/médio/pesado — sem eles, não dá para conferir se o pesado compensa a perda de velocidade de ataque no DPS sustentado de 30 s.
 
 ## 7. Economia: o que já fecha e o que não fecha
 
-- Fecha: venda a 50%, loja rotativa de 12 em 12 horas como **catch-up/cosmético** (item forte só de boss/masmorra, v1.7.0), pacotes fixos, troca de tudo item por item, moeda intransferível e que não se perde na morte. Morte mais leve (equipados ficam, mochila cai) reduz a destruição de itens da economia — compensado pela queda da mochila, pela perda de 20% de XP e pelo custo da poção de retorno; se o estoque inflar, o ajuste é preço/craft, não voltar ao drop de 100%.
+- Fecha: venda a 50% **sobre o preço pago** (raridade maior na compra 10%/2% sem arbitragem, docs v1.8.0), loja avulsa só de item de base como catch-up (item forte só de boss/masmorra), pacotes ofensivo/defensivo gambling por classe + poções/cosméticos/mobília/personalização (nem todos no MVP, taxas depois), troca de tudo item por item, moeda intransferível e que não se perde na morte. Morte mais leve (equipados ficam, mochila cai) reduz a destruição de itens da economia — compensado pela queda da mochila, pela perda de 20% de XP e pelo custo da poção de retorno; se o estoque inflar, o ajuste é preço/craft, não voltar ao drop de 100%.
 - Não fecha: **preços, custo do item de portal e valor dos materiais**. A decisão foi definir depois do catálogo, em 3 faixas — então hoje não existe conta de "quantas expedições pagam um baú", que é justamente o primeiro objetivo do jogador. Esse é o buraco econômico principal.
 
 ## 8. Onde ainda falta número (sem inventar)
 
-1. **Catálogo gerado** (1 item por categoria, todas as raridades) — atributos por raridade e o teto de DPS máximo.
-2. **Preços da loja, custo do item de portal e valor de materiais** — depois do catálogo, em 3 faixas.
-3. **XP base por bicho e XP por nível** — para a curva 30–40 em 10–12 h virar conta.
+1. **Catálogo gerado** — atributos por raridade pela fórmula, preços e o teto total raça + item + encantamento.
+2. **Preços da loja/pacotes, custo do item de portal e valor de materiais** — depois do catálogo, em 3 faixas; taxas e quantidades dos pacotes.
+3. **XP exigido exato por nível** dentro da faixa +5–8% e a escala de XP por nível do mundo/distância.
 4. **Crescimento do DPS/HP do jogador por nível** — para acompanhar os +15% por nível do mundo dos inimigos.
-5. **Percentuais de armadura** (velocidade e defesa por peso) e os degraus restantes da tabela de poções.
-6. **Densidade por zona, teto de bichos ativos** e tempo de respawn da região limpa/conjunto.
-7. **Chance de raridade maior na compra** — mecânica aprovada, probabilidades a aprofundar.
+5. **Percentuais de armadura** (velocidade e defesa por peso) e degraus de poção acima de Incomum.
+6. **Teto de bichos ativos por zona**, tempo de respawn e curva de HP de miniboss/boss por nº de jogadores.
+7. **Encantamentos** — tipos ativo/passivo e % de chance de vir; **ataques bicho por bicho** (distribuição dos 18 padrões e dano, com orçamento por densidade do padrão); fichas/drops da Floresta Negra e do gelo; números de raça; lista de itens únicos/texturas/cosméticos por boss.
 
 [Roadmap](roadmap.md) · [Decisões em aberto](decisoes-em-aberto.md) · [Balanceamento inicial](balanceamento-inicial.md)
 
 ## 9. Revisão v1.7.0 (Realm of the Mad God) — o que foi conferido
 
 As decisões da pesquisa foram conferidas contra esta tese e **não quebram os números-âncora**: DPS ~20 nível 1, tempos de matar por tier, meta de 75 pontos em portal de ~40 min, loot por risco e curva lenta (nível 30–40 em 10–12 h) continuam como estavam. O que mudou foi regra, não número: DPS virou efetivo sob risco, spawn virou população por zona, morte ficou mais leve (equipados ficam) com poção de retorno como saída custosa, e o loot pessoal ganhou limiar sem escalada de chance. Os riscos novos são de calibragem — densidade por zona, garantia de item por elegível em grupo grande e inflação por morte mais leve — e estão apontados nas seções 3, 4 e 7, sem número inventado.
+
+## 10. Revisão v1.8.0 — o que foi conferido
+
+Veredito da revisão: **na reta no desenho; o risco era tamanho do MVP e dois números (XP e poção), corrigidos nesta versão.** O núcleo não muda (hub → portal → bioma ~40 min, meta coletiva, morte com perda, gameplay média-lenta, DPS efetivo sob risco, mecânicas antes de arte, 3 biomas, Mago/Cavaleiro). O que a rodada adiciona é quantidade — 147 bichos, catálogo em todas as raridades, 18 padrões, encantamentos, 5 raças, itens de boss — e as travas para ela não explodir o trabalho são: esqueleto de ataque por família + modificador (com passada bicho por bicho depois), catálogo por fórmula, encantamento dentro do orçamento, raça dentro do teto total e pacotes nem todos no MVP. Contradições corrigidas no lugar: poção fixa antiga → % com cooldown; pacote só cosmético → ofensivo/defensivo gambling + cosméticos com papéis separados; autocura do estandarte → aumento de regeneração fora de combate; raridade maior na compra sem probabilidade → 10%/2% com venda sobre preço pago; README e versionamento ainda em v1.7.0 → atualizados (com a linha da v1.7.1 que faltava no histórico).
