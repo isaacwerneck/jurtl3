@@ -1,12 +1,12 @@
 ---
 estado: aprovado
-versao-docs: v2.3.0
-data-decisoes: 2026-12-05
+versao-docs: v2.4.0
+data-decisoes: 2026-12-06
 ---
 
 # Book de identidade visual e sonora
 
-Manual técnico de arte e som do Jurtl3 (docs v2.3.0, 2026-12-05). É a fonte única das regras abaixo: [Arte](arte.md), [Referências visuais](referencias-visuais.md) e [Áudio](../audio/audio.md) apontam para cá em vez de repetir os valores. Referência de formato: Realm of the Mad God e a imagem de sprites enviada pelo Isaac (personagens icônicos por cor e formato, animação simples) — inspiração de leitura, sem copiar sprite, paleta ou UI.
+Manual técnico de arte e som do Jurtl3 (docs v2.4.0, 2026-12-06; regras-base fechadas em docs v2.3.0). É a fonte única das regras abaixo: [Arte](arte.md), [Referências visuais](referencias-visuais.md) e [Áudio](../audio/audio.md) apontam para cá em vez de repetir os valores. Referência de formato: Realm of the Mad God e a imagem de sprites enviada pelo Isaac (personagens icônicos por cor e formato, animação simples) — inspiração de leitura, sem copiar sprite, paleta ou UI.
 
 ## Norte
 
@@ -23,6 +23,18 @@ Pixel art top-down legível sob pressão: jogo vivo e colorido por fora, perigos
 - **Contorno escuro de 1px** em todo sprite (gerado no pipeline, truque do Realm), para ler no meio dos projéteis.
 - Silhueta distinta por família e por classe, reconhecível em miniatura e numa cor só, antes do sombreamento: redondo para slime, angular para goblin, fino para elfo; Mago e Cavaleiro distinguíveis num relance, inimigo diferente de aliado.
 - Detalhe focal único por sprite pequeno; detalhe menor que 2px vira ruído e sai.
+
+## Referência de escala e leitura (screenshots, 2026-12-06)
+
+Isaac reforçou com screenshots que quer o Jurtl3 parecido com a referência em **escala, leitura e sensação**, não em cópia de asset: personagens/inimigos pequenos com muita área visível; identificação por forma e cor; chão de baixo contraste recuando; mapa irregular cercado por vazio/preto; props esparsos e icônicos; HUD escura separada do mundo, com minimapa, HP/MP, equipamentos e inventário em grade; cor como informação (loot saturado, HP verde, MP azul, raridade/números coloridos). No Prado, o chão claro/vivo recua por valor e saturação controlada, sem copiar o piso escuro da referência. Silhuetas, paleta, ícones, molduras e layout continuam próprios.
+
+## Estado da primeira leva e método atual
+
+- Primeira leva fechada em **só Mago, Cavaleiro e Slime**.
+- Todas as tentativas de **silhueta isolada** foram descartadas por Isaac; **nenhuma silhueta está aprovada**.
+- O método pivotou para explorar primeiro o **Mago colorido e pequeno** e extrair a silhueta depois só para conferir em preto. A cor dessa exploração **não** vira decisão final antes da conferência de leitura.
+- A última variante colorida do Mago foi achada interessante, mas meio “gordinha”. Ajuste aceito para quando retomar: manter a ideia e a cabeça grande, estreitar aba do chapéu e manto em cerca de 2px, subir um pouco o chapéu, estreitar a base do manto, criar separação leve cabeça-corpo e manter o cajado sem ficar grudado no corpo.
+- Cavaleiro e Slime não avançaram para aprovação nesta rodada; não tratar rascunho descartado como direção.
 
 ## Cor e paleta
 
@@ -48,6 +60,7 @@ Pixel art top-down legível sob pressão: jogo vivo e colorido por fora, perigos
 - Projétil inimigo diferente do aliado **por forma**, não só por cor.
 - Efeito **variando** de tamanho conforme a importância mecânica: contido no comum, grande só no que precisa impressionar sem tampar a tela.
 - Telegraph: a **sombra desenha a área real do dano** no chão, a forma muda por tipo de perigo e o som avisa antes (ver Som).
+- Efeitos de elemento podem usar a skill local `pixelfx` apenas como **protótipo/referência recolorida** para a paleta do Jurtl3, nunca como arte final crua; sem a parte do Patch, sem scripts instalados e sem fonte fora da licença. Procedência e limites em [Pesquisa de skills](../referencias/skills.md).
 
 ## UI/HUD
 
@@ -67,9 +80,10 @@ Pixel art top-down legível sob pressão: jogo vivo e colorido por fora, perigos
 ## Mapa de ações
 
 1. Book fechado (este documento).
-2. Folha de referência e stylesheets mínimas.
-3. Rascunhos de teste (Mago, Cavaleiro e um inimigo do Prado).
-4. Cena-teste de leitura e ajuste.
-5. Produção dos assets no fluxo do Aseprite (ver [Arte](arte.md#fluxo-de-criação-de-arte)).
+2. **Pausa registrada em 2026-12-06** — ver [Pausa e retomada](../producao/pausa-e-retomada.md).
+3. Ao retomar, sem pressão: ajustar a variante colorida do Mago pelo ajuste aceito acima e conferir a silhueta extraída em preto; só então Cavaleiro e Slime.
+4. Folha de referência e stylesheets mínimas dos aprovados.
+5. Cena-teste de leitura e ajuste.
+6. Produção dos assets no fluxo do Aseprite (ver [Arte](arte.md#fluxo-de-criação-de-arte)).
 
 [Voltar a Arte](arte.md) · [Áudio](../audio/audio.md) · [Índice](../indice.md)

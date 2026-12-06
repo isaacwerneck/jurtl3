@@ -12,7 +12,7 @@ Este documento reúne a proposta e as regras que orientam o projeto. As fichas e
 | Experiência que o jogo deve oferecer | Criar um personagem com o seu estilo, sentir que está ficando mais forte a cada trecho e encontrar surpresas pelo caminho. Veja as [sensações a preservar](docs/referencias/sensacoes-a-preservar.md). |
 | Gênero, perspectiva e plataforma | RPG de ação online em 2D, top-down, com movimento em WASD, zoom ajustável e rotação da câmera em Q/E. PC primeiro (docs v1.3.0, 2026-12-05). |
 | Referências e aspectos de interesse | [Realm of the Mad God](docs/referencias/realm-of-the-mad-god.md) é a referência inicial para variedade de escolhas, progressão perceptível durante a exploração e cooperação espontânea. |
-| Direção visual e sonora | Pixel art 2D guiada pela primeira imagem de referência, com silhuetas distintas, cores próprias por personagem e variações de tom. Movimento com ciclo curto de dois quadros como alvo e ataques rápidos com preparação visível. Paleta de ambiente e áudio em aberto. [Referências visuais](docs/arte/referencias-visuais.md) |
+| Direção visual e sonora | Pixel art 2D pequena e legível sob pressão, com silhuetas distintas, cor-dona por personagem/família, chão de baixo contraste e HUD escura separada do mundo. Regras fechadas no [book](docs/arte/book-identidade-visual.md); screenshots de referência entram só por princípios de escala/leitura, sem copiar sprites, paleta ou UI. |
 
 ## Ciclo de jogo
 
@@ -51,3 +51,5 @@ O retorno ao hub faz parte da expedição. Um equipamento que sobrou pode virar 
 **Atualização docs v2.0.0 (2026-12-05).** Substitui o escopo de 3 biomas no MVP: Floresta Negra e gelo ficam para depois do MVP e o MVP fica só com o Prado (Campo Inicial), com passada mob a mob aprovada. Catálogo, preços, XP exato, crescimento, armadura, poções, encantamentos, anéis, amuletos, botas, costas, raças e pacotes fechados nos documentos de cada sistema. Roadmap 86% (30/35).
 
 **Atualização docs v2.2.0 (2026-12-05).** Auditoria de organização antes de arte e som, sem decisão nova: contradições de texto velho corrigidas nos documentos de cada sistema. Roadmap mantido em 86% (30/35).
+
+**Atualização docs v2.4.0 (2026-12-06).** Projeto pausado por Isaac, sem cancelamento definitivo: pixel art está difícil e consumindo muito token/tempo agora; ele pretende voltar depois, aprender/fazer as pixel arts ele mesmo no tempo livre e sem pressão, focando neste momento em outros projetos prioritários. Nenhuma silhueta da primeira leva (Mago, Cavaleiro e Slime) foi aprovada. Ponto exato de retomada em [Pausa e retomada](docs/producao/pausa-e-retomada.md). Roadmap mantido em 89% (31/35).

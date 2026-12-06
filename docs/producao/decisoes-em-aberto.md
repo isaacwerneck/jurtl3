@@ -1,12 +1,12 @@
 ---
 estado: em definição
-versao-docs: v2.3.0
-data-decisoes: 2026-12-05
+versao-docs: v2.4.0
+data-decisoes: 2026-12-06
 ---
 
 # Pauta de decisões em aberto
 
-Índice puro (docs v1.6.0, atualizado em docs v2.3.0): esta nota só lista o que falta decidir e onde a decisão vai morar quando fechar. Os números e as regras fechadas moram nas notas de cada sistema — aqui não se repete valor nenhum, para não virar segunda fonte da verdade. O progresso por pilar está no [roadmap](roadmap.md) e a consolidação dos números na [tese de balanceamento geral](balanceamento-geral.md).
+Índice puro (docs v1.6.0, atualizado em docs v2.4.0): esta nota só lista o que falta decidir e onde a decisão vai morar quando fechar. Os números e as regras fechadas moram nas notas de cada sistema — aqui não se repete valor nenhum, para não virar segunda fonte da verdade. O progresso por pilar está no [roadmap](roadmap.md) e a consolidação dos números na [tese de balanceamento geral](balanceamento-geral.md).
 
 ## Em aberto
 
@@ -17,11 +17,12 @@ data-decisoes: 2026-12-05
 | Loja e pacotes | Taxas e quantidades finas dos pacotes; quais pacotes entram no MVP | [Economia e itens](../itens/economia-e-itens.md) |
 | Proteções de morte | Quais proteções entram além da base v1.7.0 e como se combinam; receita e preço da poção de retorno | [Morte e retorno](../mecanicas/morte-e-retorno.md) |
 | Materiais | Chance de queda de cada material; nome/chance do material de upgrade; lista de papéis de embrulho | [Taxonomia de itens](../itens/taxonomia-de-itens.md) |
-| Arte e áudio | Produzir stylesheets mínimas e rascunhos e passar na cena-teste; cores exatas da paleta e timbres finos no teste | [Book de identidade visual e sonora](../arte/book-identidade-visual.md) |
+| Arte e áudio | Pausado: nenhuma silhueta aprovada; retomar pelo ajuste aceito da variante colorida do Mago, conferir silhueta extraída em preto, depois Cavaleiro/Slime, stylesheets, cena-teste, cores exatas e timbres finos | [Book](../arte/book-identidade-visual.md) · [Pausa e retomada](pausa-e-retomada.md) |
 | Item único e DPS efetivo | Lista dos 3 itens/texturas/cosméticos por boss; ponderação dinâmica do DPS efetivo sob risco | [Recompensas](../itens/recompensas-de-combate.md) · [Dano e defesas](../mecanicas/dano-e-defesas.md) |
 
 ## Fechado (resumo, sem números)
 
+- Docs v2.4.0: fechamento para pausa sem mecânica/número novo; referência de escala/leitura registrada por princípios, estado real da primeira leva e ponto de retomada documentados; roadmap mantido em 89%.
 - Docs v2.3.0: book técnico de arte e som fechado (tamanhos, contorno, paleta, animação, HUD, telegraph, cena-teste e stylesheets).
 - Docs v2.2.0: auditoria de organização sem decisão nova (textos velhos corrigidos, roadmap mantido em 86%).
 - Docs v2.1.0: teto de ativos por portal, poção de retorno, papel de embrulho, passivos e as 4 perguntas reaproveitadas (portal de iniciante fixo, saída de masmorra em grupo, defesa contra crítico, revisão fina de habilidades); arte e som para o final.

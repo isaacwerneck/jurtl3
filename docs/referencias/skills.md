@@ -42,4 +42,9 @@ As quatro skills ficam na pasta de skills do Codex. Os verificadores opcionais d
 - **Pixel art.** Registre o tamanho dos sprites, a densidade de pixels e a paleta. Confira se a silhueta e o contraste funcionam no tamanho em que o jogador vai enxergar o sprite. [Pixel Art Fundamentals](https://github.com/ProkStudio/skills/blob/main/skills/game/2d/pixel-art-fundamentals/SKILL.md)
 - **Documentação.** Mantenha a proposta no contexto e dê uma nota própria a cada regra ou elemento que ganhe detalhes. Conecte as notas com links e use os modelos para começar com os campos de que precisa. [Links internos no Obsidian](https://obsidian.md/help/links) · [Coautoria de documentos](https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md)
 
+## Skills locais registradas depois da pesquisa inicial (docs v2.4.0)
+
+- **`direcao-arte-jurtl3`** (local, criada em 2026-12-06): skill operacional da direção de arte do projeto. Guarda o estado de cada decisão (combinado, direção para testar ou em aberto), roteia para o [book](../arte/book-identidade-visual.md), monta brief/ficha curta e aplica os critérios de aceite. Não substitui o book nem transforma exploração em aprovação.
+- **`pixelfx`** (local, adaptada em 2026-12-06 pelo método seguro): fonte `patch-gg/pixelfx` (MIT), lida só no `SKILL.md`, sem clone, sem instalador e sem scripts copiados. A parte de publicação na plataforma Patch foi removida de propósito e a fonte fora da licença MIT não entra. Uso no Jurtl3: apenas protótipo/referência recolorida para efeitos de elemento, nunca arte final crua; qualquer código da biblioteca só com aprovação explícita futura.
+
 [Voltar ao índice](../indice.md)
